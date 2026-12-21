@@ -1,5 +1,5 @@
-// trout-stocking service worker, build 20261221064919
-const SHELL_CACHE = "shell-20261221064919";
+// trout-stocking service worker, build 20261221065437
+const SHELL_CACHE = "shell-20261221065437";
 const PAGE_CACHE = "pages-v1";
 const SHELL = ["/trout-stocking/", "/trout-stocking/offline/", "/trout-stocking/assets/style.css", "/trout-stocking/manifest.webmanifest", "/trout-stocking/assets/icon-192.png", "/trout-stocking/assets/icon-512.png"];
 const OFFLINE = "/trout-stocking/offline/";

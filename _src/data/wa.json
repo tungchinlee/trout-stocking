@@ -557,12 +557,12 @@
    "lifestage": "Legals"
   },
   {
-   "id": "299c51ec50d0504e",
+   "id": "1a9d94cad02b1391",
    "state": "WA",
    "water": "SACHEEN LK (PEND)",
    "county": "Pend Oreille",
    "species": [
-    "Eastern Brook Trout"
+    "Brook Trout"
    ],
    "date": "2026-11-24",
    "quantity": 200,
@@ -602,12 +602,12 @@
    "lifestage": "Legals"
   },
   {
-   "id": "0622c6e1bdb41824",
+   "id": "91307bcf641a5dbf",
    "state": "WA",
    "water": "LIBERTY LK (SPOK) (57)",
    "county": "Spokane",
    "species": [
-    "Eastern Brook Trout"
+    "Brook Trout"
    ],
    "date": "2026-11-24",
    "quantity": 1229,
@@ -677,12 +677,12 @@
    "lifestage": "Legals"
   },
   {
-   "id": "f6fab60da60e7502",
+   "id": "48dda55c65b32262",
    "state": "WA",
    "water": "DEER LK (STEV)",
    "county": "Stevens",
    "species": [
-    "Eastern Brook Trout"
+    "Brook Trout"
    ],
    "date": "2026-11-24",
    "quantity": 600,
@@ -31533,10 +31533,10 @@
   }
  ],
  "meta": {
-  "last_attempt": "2026-12-21T06:54:30+00:00",
+  "last_attempt": "2026-12-21T07:52:32+00:00",
   "status": "ok",
   "error": null,
-  "last_success": "2026-12-21T06:54:30+00:00",
+  "last_success": "2026-12-21T07:52:32+00:00",
   "fetched_rows": 91,
   "requests": 1
  },

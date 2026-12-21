@@ -91,6 +91,16 @@ def target_for(link: str, page: Path, out: Path) -> Path | None:
     return t / "index.html" if path.endswith("/") or path == "" else t
 
 
+def _has_null(v) -> bool:
+    if v is None:
+        return True
+    if isinstance(v, dict):
+        return any(_has_null(x) for x in v.values())
+    if isinstance(v, list):
+        return any(_has_null(x) for x in v)
+    return False
+
+
 def check_html(out: Path, errors: list[str]) -> int:
     n = 0
     for page in site_files(out, "*.html"):
@@ -115,9 +125,18 @@ def check_html(out: Path, errors: list[str]) -> int:
             errors.append(f"{rel}: CSP allows unexpected hosts {sorted(hosts)}")
         for raw in p.jsonld:
             try:
-                json.loads(raw)
+                ld = json.loads(raw)
             except ValueError as exc:
                 errors.append(f"{rel}: bad JSON-LD ({exc})")
+                continue
+            if _has_null(ld):
+                errors.append(f"{rel}: JSON-LD has null values")
+            # Google Dataset docs: name and description required, description 50-5000 characters
+            if ld.get("@type") == "Dataset":
+                if not ld.get("name"):
+                    errors.append(f"{rel}: Dataset without name")
+                if not 50 <= len(ld.get("description", "")) <= 5000:
+                    errors.append(f"{rel}: Dataset description must be 50-5000 characters")
         for link in p.links:
             if link.startswith("mailto:"):
                 errors.append(f"{rel}: email link {link}")
@@ -351,6 +370,71 @@ def check_map(out: Path, errors: list[str]) -> dict:
     return info
 
 
+# Search/answer crawlers named in their operators' docs (Google, OpenAI, Perplexity, Anthropic).
+AI_SEARCH_BOTS = ["Googlebot", "OAI-SearchBot", "PerplexityBot", "Claude-SearchBot", "Claude-User"]
+
+
+def check_robots(txt: str) -> list[str]:
+    """Each search/answer bot has a group that allows / and disallows nothing (named groups replace *,
+    they are not merged with it), and the Sitemap line is an absolute URL."""
+    errs, groups, cur, last_ua = [], [], None, False
+    for raw in txt.splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line or ":" not in line:
+            continue
+        key, val = (x.strip() for x in line.split(":", 1))
+        key = key.lower()
+        if key == "user-agent":
+            if not last_ua:
+                cur = {"agents": [], "rules": []}
+                groups.append(cur)
+            cur["agents"].append(val.lower())
+            last_ua = True
+        else:
+            last_ua = False
+            if key in ("allow", "disallow") and cur is not None:
+                cur["rules"].append((key, val))
+    for bot in AI_SEARCH_BOTS + ["*"]:
+        g = next((g for g in groups if bot.lower() in g["agents"]), None)
+        if g is None:
+            errs.append(f"robots.txt: no group for {bot}")
+            continue
+        if ("allow", "/") not in g["rules"]:
+            errs.append(f"robots.txt: {bot} is not allowed /")
+        if any(k == "disallow" and v for k, v in g["rules"]):
+            errs.append(f"robots.txt: {bot} has a Disallow rule")
+    if f"Sitemap: {config.BASE_URL}/sitemap.xml" not in txt.splitlines():
+        errs.append("robots.txt: no absolute Sitemap line")
+    return errs
+
+
+def check_llms(txt: str, out: Path) -> list[str]:
+    """llms.txt (llmstxt.org): H1 first, a "> " summary, "- [name](url)" lists, every link under BASE_URL resolves."""
+    errs = []
+    lines = txt.split("\n")
+    if not re.match(r"# \S", lines[0] if lines else ""):
+        errs.append("llms.txt: first line must be an H1")
+    if not any(re.match(r"> \S", x) for x in lines):
+        errs.append("llms.txt: no blockquote summary")
+    links = re.findall(r"^- \[[^\]]+\]\(([^)\s]+)\)", txt, re.M)
+    if len(links) < 3:
+        errs.append(f"llms.txt: only {len(links)} links")
+    for link in links:
+        t = target_for(link, out / "llms.txt", out)
+        if t is not None and not t.exists():
+            errs.append(f"llms.txt: broken link {link}")
+    return errs
+
+
+def check_ai_files(out: Path, errors: list[str]) -> None:
+    for name, fn in (("robots.txt", lambda t: check_robots(t)), ("llms.txt", lambda t: check_llms(t, out))):
+        f = out / name
+        if not f.exists():
+            errors.append(f"{name} missing")
+            continue
+        errors.extend(fn(f.read_text(encoding="utf-8")))
+
+
 def validate(out: Path, data_dir: Path = config.DATA_DIR) -> tuple[list[str], dict]:
     errors: list[str] = []
     stats = {"states": {}}
@@ -373,6 +457,7 @@ def validate(out: Path, data_dir: Path = config.DATA_DIR) -> tuple[list[str], di
     stats["ics_files"] = len(cals)
     stats["ics_events"] = sum(check_ics(f, errors) for f in cals)
     stats["sitemap_urls"] = check_sitemap(out, errors)
+    check_ai_files(out, errors)
     stats.update(check_pwa(out, errors))
     stats.update(check_map(out, errors))
     return errors, stats

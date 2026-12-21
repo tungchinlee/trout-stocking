@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T07:52:41+00:00",
+ "generated": "2026-12-21T08:31:58+00:00",
  "states": {
   "VA": {
    "status": "ok",
@@ -18,7 +18,7 @@
    "warnings": [],
    "entries": 2102,
    "waters": 711,
-   "this_week": 11,
+   "this_week": 8,
    "newest_stocking": "2026-12-17",
    "last_success": "2026-12-21T07:52:32+00:00",
    "last_attempt": "2026-12-21T07:52:32+00:00"

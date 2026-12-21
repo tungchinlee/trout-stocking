@@ -218,6 +218,30 @@ class SiteTests(unittest.TestCase):
         self.assertIn("tungchinlee.github.io/coloring-pages/", h)
         self.assertIn("AFFILIATE PLACEHOLDER", h)
 
+    def test_robots_and_llms_txt(self):
+        robots = (self.out / "robots.txt").read_text()
+        self.assertEqual(validate.check_robots(robots), [])
+        self.assertIn("no group for OAI-SearchBot", " ".join(validate.check_robots(robots.replace("User-agent: OAI-SearchBot\n", ""))))
+        self.assertIn("Disallow", " ".join(validate.check_robots(robots.replace("Allow: /\n\nUser-agent: *", "Allow: /\nDisallow: /va/\n\nUser-agent: *"))))
+        llms = (self.out / "llms.txt").read_text()
+        self.assertEqual(validate.check_llms(llms, self.out), [])
+        for k in ("va", "wa", "ct"):
+            self.assertIn(f"{build.config.BASE_URL}/{k}/this-week/", llms)
+        d = self.fresh_copy()
+        shutil.rmtree(d / "about")
+        self.assertTrue(any("llms.txt: broken link" in e for e in validate.check_llms(llms, d)))
+        (d / "robots.txt").unlink()
+        errors, _ = validate.validate(d, self.data)
+        self.assertIn("robots.txt missing", errors)
+
+    def test_state_page_answers_first_and_jsonld_has_no_nulls(self):
+        h = (self.out / "va" / "index.html").read_text()
+        self.assertRegex(h, r"</h1><p class=\"answer\">\d+ trout stockings? reported in Virginia in the last 7 days\. Most recent: <a ")
+        for f in self.out.rglob("*.html"):
+            self.assertNotIn(": null", f.read_text(), f)
+        self.assertTrue(validate._has_null({"a": [{"b": None}]}))
+        self.assertFalse(validate._has_null({"name": "Conconully Lake"}))
+
     def test_this_week(self):
         h = (self.out / "va" / "this-week" / "index.html").read_text()
         self.assertIn("North River (Gorge)", h)  # Dec 18 is within Dec 15-21

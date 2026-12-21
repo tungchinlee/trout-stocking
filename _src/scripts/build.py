@@ -141,12 +141,25 @@ CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' 
        "base-uri 'self'; form-action 'none'")
 
 
+def drop_nulls(v):
+    """Leave unknown values out of JSON-LD instead of emitting null (e.g. dateModified before the first fetch)."""
+    if isinstance(v, dict):
+        return {k: drop_nulls(x) for k, x in v.items() if x is not None}
+    if isinstance(v, list):
+        return [drop_nulls(x) for x in v if x is not None]
+    return v
+
+
+def ld_json(j) -> str:
+    # "<" escaped so a value can never close the <script> element
+    return json.dumps(drop_nulls(j), ensure_ascii=False).replace("<", "\\u003c")
+
+
 def page(title: str, description: str, path: str, body: str, jsonld: list | None = None,
          feeds: list[tuple[str, str]] | None = None, mapui: bool = False, full: bool = False) -> str:
     links = "".join(f'<link rel="alternate" type="application/rss+xml" title="{E(t)}" href="{E(abs_url(h))}">'
                     for t, h in (feeds or []))
-    ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>'
-                 for j in (jsonld or []))
+    ld = "".join(f'<script type="application/ld+json">{ld_json(j)}</script>' for j in (jsonld or []))
     cur = path.strip("/").split("/")[0]
     here = ' aria-current="page"'
     nav = "".join(f'<a href="{url("/" + k + "/")}"{here if k == cur else ""}>{config.STATES[k]["code"]}</a>'
@@ -467,7 +480,13 @@ def build_state(st: State, out: Path, year: int) -> list[str]:
     title = f"{code} Trout Stocking Schedule {year}, updated daily"
     desc = (f"Which {name} waters were stocked with trout recently: {len(week)} stockings in the last 7 days. "
             f"Data from {st.cfg['agency']}, checked daily.")
-    body = (f"<h1>{E(name)} ({code}) Trout Stocking Schedule {year}</h1>{updated_line(st)}{disclaimer(st)}"
+    answer = ""
+    if st.entries:
+        e0 = st.entries[0]
+        answer = (f'<p class="answer">{len(week)} trout stocking{"" if len(week) == 1 else "s"} reported in {E(name)} '
+                  f'in the last 7 days. Most recent: <a href="{st.water_url(e0)}">{E(st.display(e0))}</a> '
+                  f'({E(e0["county"])}) on {fmt_date(e0["date"])}.</p>')
+    body = (f"<h1>{E(name)} ({code}) Trout Stocking Schedule {year}</h1>{answer}{updated_line(st)}{disclaimer(st)}"
             + map_app([st], f"<h>{E(name)} on the map</h>", full=False, lock=k) +
             f'<p><strong><a href="{url(p + "this-week/")}">{len(week)} stockings this week</a></strong> '
             f'({fmt_date(st.week_start.isoformat())} &ndash; {fmt_date(st.today.isoformat())}) &middot; '
@@ -521,7 +540,7 @@ def build_state(st: State, out: Path, year: int) -> list[str]:
         dn = w["display"]
         label = f"{dn} ({w['county']}, {code})"
         title = f"{label} Trout Stocking History {year}"
-        desc = (f"{len(es)} reported trout stockings for {dn} in {w['county']}, {name}. "
+        desc = (f"{len(es)} reported trout stocking{'' if len(es) == 1 else 's'} for {dn} in {w['county']}, {name}. "
                 f"Last stocked {fmt_date(es[0]['date'])}.")
         extra = ""
         if es[0].get("water_type") or es[0].get("town"):
@@ -699,6 +718,39 @@ def sitemap(paths: list[str], lastmod: str) -> str:
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{items}</urlset>\n')
 
 
+# Search/answer crawlers named in their operators' docs: Google Search, OpenAI (ChatGPT search), Perplexity, Anthropic.
+# Crawlers only read robots.txt at the host root, so on a github.io project site this file states intent;
+# the file that takes effect is https://tungchinlee.github.io/robots.txt.
+AI_SEARCH_BOTS = ["Googlebot", "OAI-SearchBot", "PerplexityBot", "Claude-SearchBot", "Claude-User"]
+
+
+def robots_txt() -> str:
+    return ("# Search and answer-engine crawlers are welcome.\n"
+            "# Note: crawlers only read robots.txt at the host root (https://tungchinlee.github.io/robots.txt).\n"
+            + "".join(f"User-agent: {b}\n" for b in AI_SEARCH_BOTS) + "Allow: /\n\n"
+            "User-agent: *\nAllow: /\n\n"
+            f"Sitemap: {abs_url('/sitemap.xml')}\n")
+
+
+def llms_txt(states: list) -> str:
+    """llms.txt per llmstxt.org: H1, blockquote summary, details, then H2 sections of [name](url): notes links."""
+    names = ", ".join(st.name for st in states)
+    lines = [f"# {config.SITE_NAME}", "",
+             f"> Recent trout stockings in {names} (USA), republished from each state's official wildlife agency data "
+             "and checked once a day. One page per state, a this-week page, and a page per water with its stocking history.", "",
+             "Not affiliated with any agency. Agencies post stockings after the fact and sometimes move or cancel them, "
+             "so verify with the agency before a trip. Each state and each water has RSS and iCalendar feeds.", ""]
+    for st in states:
+        k, n = st.key, st.name
+        lines += [f"## {n} ({st.code})", "",
+                  f"- [{n} trout stocking schedule]({abs_url('/' + k + '/')}): map and stockings from the last {STATE_RECENT_DAYS} days",
+                  f"- [{n} trout stocked this week]({abs_url('/' + k + '/this-week/')}): stockings from the last 7 days",
+                  f"- [{n} stocked waters A-Z]({abs_url('/' + k + '/waters/')}): {len(st.waters)} waters, each with its own history page",
+                  f"- [Source: {st.cfg['agency']}]({st.cfg['source_page']}): the official data this site republishes", ""]
+    lines += ["## About", "", f"- [About, sources and method]({abs_url('/about/')}): where the data comes from, update schedule, map locations, limits", ""]
+    return "\n".join(lines)
+
+
 def copy_src(out: Path) -> None:
     """Ship the source inside the deploy repo so the GitHub Action can rebuild it."""
     src = out / "_src"
@@ -842,6 +894,8 @@ def build(out: Path = config.DEFAULT_OUT, data_dir: Path = config.DATA_DIR, now:
     map_stats = write_map_data(states, out)
     pwa(out, now.strftime("%Y%m%d%H%M%S"))
     write(out / "sitemap.xml", sitemap(paths, now.date().isoformat()))
+    write(out / "robots.txt", robots_txt())
+    write(out / "llms.txt", llms_txt(states))
     rep = health(states, now)
     write(out / "health.json", json.dumps(rep, indent=1) + "\n")
     if ship_src:

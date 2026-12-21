@@ -1,0 +1,30 @@
+# Trout Stocking Schedules
+
+> Recent trout stockings in Virginia, Washington, Connecticut (USA), republished from each state's official wildlife agency data and checked once a day. One page per state, a this-week page, and a page per water with its stocking history.
+
+Not affiliated with any agency. Agencies post stockings after the fact and sometimes move or cancel them, so verify with the agency before a trip. Each state and each water has RSS and iCalendar feeds.
+
+## Virginia (VA)
+
+- [Virginia trout stocking schedule](https://tungchinlee.github.io/trout-stocking/va/): map and stockings from the last 120 days
+- [Virginia trout stocked this week](https://tungchinlee.github.io/trout-stocking/va/this-week/): stockings from the last 7 days
+- [Virginia stocked waters A-Z](https://tungchinlee.github.io/trout-stocking/va/waters/): 209 waters, each with its own history page
+- [Source: Virginia Department of Wildlife Resources (DWR)](https://dwr.virginia.gov/fishing/trout-stocking-schedule/): the official data this site republishes
+
+## Washington (WA)
+
+- [Washington trout stocking schedule](https://tungchinlee.github.io/trout-stocking/wa/): map and stockings from the last 120 days
+- [Washington trout stocked this week](https://tungchinlee.github.io/trout-stocking/wa/this-week/): stockings from the last 7 days
+- [Washington stocked waters A-Z](https://tungchinlee.github.io/trout-stocking/wa/waters/): 711 waters, each with its own history page
+- [Source: Washington Department of Fish and Wildlife (WDFW)](https://data.wa.gov/d/6fex-3r7d): the official data this site republishes
+
+## Connecticut (CT)
+
+- [Connecticut trout stocking schedule](https://tungchinlee.github.io/trout-stocking/ct/): map and stockings from the last 120 days
+- [Connecticut trout stocked this week](https://tungchinlee.github.io/trout-stocking/ct/this-week/): stockings from the last 7 days
+- [Connecticut stocked waters A-Z](https://tungchinlee.github.io/trout-stocking/ct/waters/): 255 waters, each with its own history page
+- [Source: Connecticut Department of Energy and Environmental Protection (DEEP)](https://portal.ct.gov/deep/fishing/general-information/trout-stocking-maps): the official data this site republishes
+
+## About
+
+- [About, sources and method](https://tungchinlee.github.io/trout-stocking/about/): where the data comes from, update schedule, map locations, limits

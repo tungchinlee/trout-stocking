@@ -5634,18 +5634,4 @@ URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-ida-chel-chela
  n/
 TRANSP:TRANSPARENT
 END:VEVENT
-BEGIN:VEVENT
-UID:WA-e4a8b6268f0982fa@trout-stocking
-DTSTAMP:20261221T075232Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:Stocked: Lost Lake (Cutthroat Trout\, 630 fish)
-LOCATION:Lost Lake\, Lewis\, Washington
-DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
- Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
- r/lost-lk-lewi-lewis/
-URL:https://tungchinlee.github.io/trout-stocking/wa/water/lost-lk-lewi-lewi
- s/
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

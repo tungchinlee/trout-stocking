@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK KI (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Lake Ki (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-21598b8600b348cd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: LK KI (SNOH) (Rainbow Trout\, 864 fish)
-LOCATION:LK KI (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Ki (Rainbow Trout\, 864 fish)
+LOCATION:Lake Ki\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-ki-snoh-snohomish/
@@ -25,8 +25,8 @@ UID:WA-6011c2399a897a13@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: LK KI (SNOH) (Rainbow Trout\, 2\,115 fish)
-LOCATION:LK KI (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Ki (Rainbow Trout\, 2\,115 fish)
+LOCATION:Lake Ki\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-ki-snoh-snohomish/
@@ -39,8 +39,8 @@ UID:WA-3b95f4697c239707@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: LK KI (SNOH) (Rainbow Trout\, 1\,200 fish)
-LOCATION:LK KI (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Ki (Rainbow Trout\, 1\,200 fish)
+LOCATION:Lake Ki\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-ki-snoh-snohomish/
@@ -53,8 +53,8 @@ UID:WA-35a91faf69d29188@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: LK KI (SNOH) (Rainbow Trout\, 1\,404 fish)
-LOCATION:LK KI (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Ki (Rainbow Trout\, 1\,404 fish)
+LOCATION:Lake Ki\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-ki-snoh-snohomish/
@@ -67,8 +67,8 @@ UID:WA-b1fd43c7f98042eb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: LK KI (SNOH) (Rainbow Trout\, 2\,916 fish)
-LOCATION:LK KI (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Ki (Rainbow Trout\, 2\,916 fish)
+LOCATION:Lake Ki\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-ki-snoh-snohomish/

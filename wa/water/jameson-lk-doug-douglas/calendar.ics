@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:JAMESON LK (DOUG) (Douglas\, WA) trout stocking
+X-WR-CALNAME:Jameson Lake (Douglas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-628dfbb2dbf34400@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
-SUMMARY:Stocked: JAMESON LK (DOUG) (Rainbow Trout\, 52\,400 fish)
-LOCATION:JAMESON LK (DOUG)\, Douglas\, Washington
+SUMMARY:Stocked: Jameson Lake (Rainbow Trout\, 52\,400 fish)
+LOCATION:Jameson Lake\, Douglas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jameson-lk-doug-douglas/
@@ -25,8 +25,8 @@ UID:WA-89627fe85bcbcb65@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
-SUMMARY:Stocked: JAMESON LK (DOUG) (Rainbow Trout\, 57\,600 fish)
-LOCATION:JAMESON LK (DOUG)\, Douglas\, Washington
+SUMMARY:Stocked: Jameson Lake (Rainbow Trout\, 57\,600 fish)
+LOCATION:Jameson Lake\, Douglas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jameson-lk-doug-douglas/
@@ -39,8 +39,8 @@ UID:WA-484d7dba2fcd7601@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: JAMESON LK (DOUG) (Rainbow Trout\, 400 fish)
-LOCATION:JAMESON LK (DOUG)\, Douglas\, Washington
+SUMMARY:Stocked: Jameson Lake (Rainbow Trout\, 400 fish)
+LOCATION:Jameson Lake\, Douglas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jameson-lk-doug-douglas/
@@ -53,8 +53,8 @@ UID:WA-96aa12af071618c6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: JAMESON LK (DOUG) (Rainbow Trout\, 3\,070 fish)
-LOCATION:JAMESON LK (DOUG)\, Douglas\, Washington
+SUMMARY:Stocked: Jameson Lake (Rainbow Trout\, 3\,070 fish)
+LOCATION:Jameson Lake\, Douglas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jameson-lk-doug-douglas/
@@ -67,8 +67,8 @@ UID:WA-ba2fd78c7d98f060@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
-SUMMARY:Stocked: JAMESON LK (DOUG) (Rainbow Trout\, 3\,430 fish)
-LOCATION:JAMESON LK (DOUG)\, Douglas\, Washington
+SUMMARY:Stocked: Jameson Lake (Rainbow Trout\, 3\,430 fish)
+LOCATION:Jameson Lake\, Douglas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jameson-lk-doug-douglas/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SPRING CR 30.0106 (Klickitat\, WA) trout stocking
+X-WR-CALNAME:Spring Creek 30.0106 (Klickitat\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-074492d8554b32e2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
-SUMMARY:Stocked: SPRING CR 30.0106 (Rainbow Trout\, 496 fish)
-LOCATION:SPRING CR 30.0106\, Klickitat\, Washington
+SUMMARY:Stocked: Spring Creek 30.0106 (Rainbow Trout\, 496 fish)
+LOCATION:Spring Creek 30.0106\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spring-cr-30-0106-klickitat/
@@ -25,8 +25,8 @@ UID:WA-2b965d44fb7a7872@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
-SUMMARY:Stocked: SPRING CR 30.0106 (Rainbow Trout\, 1\,125 fish)
-LOCATION:SPRING CR 30.0106\, Klickitat\, Washington
+SUMMARY:Stocked: Spring Creek 30.0106 (Rainbow Trout\, 1\,125 fish)
+LOCATION:Spring Creek 30.0106\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spring-cr-30-0106-klickitat/
@@ -39,8 +39,8 @@ UID:WA-e8f8dc10313cdf81@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
-SUMMARY:Stocked: SPRING CR 30.0106 (Rainbow Trout\, 1\,500 fish)
-LOCATION:SPRING CR 30.0106\, Klickitat\, Washington
+SUMMARY:Stocked: Spring Creek 30.0106 (Rainbow Trout\, 1\,500 fish)
+LOCATION:Spring Creek 30.0106\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spring-cr-30-0106-klickitat/

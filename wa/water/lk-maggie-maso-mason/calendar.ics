@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK MAGGIE (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Lake Maggie (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b5e7b54d942c156f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: LK MAGGIE (MASO) (Rainbow Trout\, 900 fish)
-LOCATION:LK MAGGIE (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lake Maggie (Rainbow Trout\, 900 fish)
+LOCATION:Lake Maggie\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-maggie-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-46e43f22bf1f4212@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260128
 DTEND;VALUE=DATE:20260129
-SUMMARY:Stocked: LK MAGGIE (MASO) (Rainbow Trout\, 25 fish)
-LOCATION:LK MAGGIE (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lake Maggie (Rainbow Trout\, 25 fish)
+LOCATION:Lake Maggie\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-maggie-maso-mason/

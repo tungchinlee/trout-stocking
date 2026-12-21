@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WAPATO LK (CHEL) (Chelan\, WA) trout stocking
+X-WR-CALNAME:Wapato Lake (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-a5240a8b3e0d2c10@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
-SUMMARY:Stocked: WAPATO LK (CHEL) (Rainbow Trout\, 31\,300 fish)
-LOCATION:WAPATO LK (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: Wapato Lake (Rainbow Trout\, 31\,300 fish)
+LOCATION:Wapato Lake\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wapato-lk-chel-chelan/
@@ -25,8 +25,8 @@ UID:WA-8f0190e7bea2b94c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: WAPATO LK (CHEL) (Rainbow Trout\, 12\,500 fish)
-LOCATION:WAPATO LK (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: Wapato Lake (Rainbow Trout\, 12\,500 fish)
+LOCATION:Wapato Lake\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wapato-lk-chel-chelan/
@@ -39,8 +39,8 @@ UID:WA-c07a5830defceb87@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
-SUMMARY:Stocked: WAPATO LK (CHEL) (Rainbow Trout\, 13\,600 fish)
-LOCATION:WAPATO LK (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: Wapato Lake (Rainbow Trout\, 13\,600 fish)
+LOCATION:Wapato Lake\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wapato-lk-chel-chelan/
@@ -53,8 +53,8 @@ UID:WA-435365c2b8dcb7c9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
-SUMMARY:Stocked: WAPATO LK (CHEL) (Rainbow Trout\, 47\,600 fish)
-LOCATION:WAPATO LK (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: Wapato Lake (Rainbow Trout\, 47\,600 fish)
+LOCATION:Wapato Lake\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wapato-lk-chel-chelan/
@@ -67,8 +67,8 @@ UID:WA-2c92970d4c91d789@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: WAPATO LK (CHEL) (Rainbow Trout\, 3\,000 fish)
-LOCATION:WAPATO LK (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: Wapato Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Wapato Lake\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wapato-lk-chel-chelan/

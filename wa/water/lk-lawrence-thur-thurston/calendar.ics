@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK LAWRENCE (THUR) (Thurston\, WA) trout stocking
+X-WR-CALNAME:Lake Lawrence (Thurston\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-9f49b060abf78494@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-SUMMARY:Stocked: LK LAWRENCE (THUR) (Rainbow Trout\, 1\,260 fish)
-LOCATION:LK LAWRENCE (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Lawrence (Rainbow Trout\, 1\,260 fish)
+LOCATION:Lake Lawrence\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lawrence-thur-thurston/
@@ -25,8 +25,8 @@ UID:WA-9e318bbf72b6bea1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:Stocked: LK LAWRENCE (THUR) (Rainbow Trout\, 5\,000 fish)
-LOCATION:LK LAWRENCE (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Lawrence (Rainbow Trout\, 5\,000 fish)
+LOCATION:Lake Lawrence\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lawrence-thur-thurston/
@@ -39,8 +39,8 @@ UID:WA-14aa10249612ccb3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
-SUMMARY:Stocked: LK LAWRENCE (THUR) (Rainbow Trout\, 20\,000 fish)
-LOCATION:LK LAWRENCE (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Lawrence (Rainbow Trout\, 20\,000 fish)
+LOCATION:Lake Lawrence\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lawrence-thur-thurston/
@@ -53,8 +53,8 @@ UID:WA-4679547b88f62a05@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
-SUMMARY:Stocked: LK LAWRENCE (THUR) (Rainbow Trout\, 250 fish)
-LOCATION:LK LAWRENCE (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Lawrence (Rainbow Trout\, 250 fish)
+LOCATION:Lake Lawrence\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lawrence-thur-thurston/
@@ -67,8 +67,8 @@ UID:WA-09fcd159e071188e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260212
 DTEND;VALUE=DATE:20260213
-SUMMARY:Stocked: LK LAWRENCE (THUR) (Rainbow Trout\, 236 fish)
-LOCATION:LK LAWRENCE (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Lawrence (Rainbow Trout\, 236 fish)
+LOCATION:Lake Lawrence\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lawrence-thur-thurston/
@@ -81,8 +81,8 @@ UID:WA-c401b0fbf1c6f27f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260205
 DTEND;VALUE=DATE:20260206
-SUMMARY:Stocked: LK LAWRENCE (THUR) (Rainbow Trout\, 90 fish)
-LOCATION:LK LAWRENCE (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Lawrence (Rainbow Trout\, 90 fish)
+LOCATION:Lake Lawrence\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lawrence-thur-thurston/
@@ -95,8 +95,8 @@ UID:WA-4726ccd2d10508fa@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251124
 DTEND;VALUE=DATE:20251125
-SUMMARY:Stocked: LK LAWRENCE (THUR) (Rainbow Trout\, 1\,425 fish)
-LOCATION:LK LAWRENCE (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Lawrence (Rainbow Trout\, 1\,425 fish)
+LOCATION:Lake Lawrence\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lawrence-thur-thurston/

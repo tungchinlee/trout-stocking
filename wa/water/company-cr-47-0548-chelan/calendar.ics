@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:COMPANY CR 47.0548 (Chelan\, WA) trout stocking
+X-WR-CALNAME:Company Creek 47.0548 (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-a94d288bc921965a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260821
-SUMMARY:Stocked: COMPANY CR 47.0548 (Cutthroat Trout\, 60\,000 fish)
-LOCATION:COMPANY CR 47.0548\, Chelan\, Washington
+SUMMARY:Stocked: Company Creek 47.0548 (Cutthroat Trout\, 60\,000 fish)
+LOCATION:Company Creek 47.0548\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/company-cr-47-0548-chelan/

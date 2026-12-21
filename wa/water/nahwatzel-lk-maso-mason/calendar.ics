@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:NAHWATZEL LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Nahwatzel Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-c18aa96f5a110507@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
-SUMMARY:Stocked: NAHWATZEL LK (MASO) (Rainbow Trout\, 500 fish)
-LOCATION:NAHWATZEL LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Nahwatzel Lake (Rainbow Trout\, 500 fish)
+LOCATION:Nahwatzel Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/nahwatzel-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-694d7b4a5254e63c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
-SUMMARY:Stocked: NAHWATZEL LK (MASO) (Rainbow Trout\, 500 fish)
-LOCATION:NAHWATZEL LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Nahwatzel Lake (Rainbow Trout\, 500 fish)
+LOCATION:Nahwatzel Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/nahwatzel-lk-maso-mason/
@@ -39,8 +39,8 @@ UID:WA-77f1cbc1538372e0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
-SUMMARY:Stocked: NAHWATZEL LK (MASO) (Rainbow Trout\, 2\,000 fish)
-LOCATION:NAHWATZEL LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Nahwatzel Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Nahwatzel Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/nahwatzel-lk-maso-mason/
@@ -53,8 +53,8 @@ UID:WA-4a195f671a85559e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
-SUMMARY:Stocked: NAHWATZEL LK (MASO) (Rainbow Trout\, 5\,361 fish)
-LOCATION:NAHWATZEL LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Nahwatzel Lake (Rainbow Trout\, 5\,361 fish)
+LOCATION:Nahwatzel Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/nahwatzel-lk-maso-mason/
@@ -67,8 +67,8 @@ UID:WA-711e98eb56c2239d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: NAHWATZEL LK (MASO) (Rainbow Trout\, 200 fish)
-LOCATION:NAHWATZEL LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Nahwatzel Lake (Rainbow Trout\, 200 fish)
+LOCATION:Nahwatzel Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/nahwatzel-lk-maso-mason/
@@ -81,8 +81,8 @@ UID:WA-b630ed7c5a4349ac@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: NAHWATZEL LK (MASO) (Rainbow Trout\, 400 fish)
-LOCATION:NAHWATZEL LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Nahwatzel Lake (Rainbow Trout\, 400 fish)
+LOCATION:Nahwatzel Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/nahwatzel-lk-maso-mason/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ISLAND LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Island Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-684d3c9d000fa812@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
-SUMMARY:Stocked: ISLAND LK (MASO) (Rainbow Trout\, 2\,218 fish)
-LOCATION:ISLAND LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Island Lake (Rainbow Trout\, 2\,218 fish)
+LOCATION:Island Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/island-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-293268508cca9020@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
-SUMMARY:Stocked: ISLAND LK (MASO) (Rainbow Trout\, 4\,380 fish)
-LOCATION:ISLAND LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Island Lake (Rainbow Trout\, 4\,380 fish)
+LOCATION:Island Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/island-lk-maso-mason/
@@ -39,8 +39,8 @@ UID:WA-5aba73bfc3f95aed@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
-SUMMARY:Stocked: ISLAND LK (MASO) (Rainbow Trout\, 2\,000 fish)
-LOCATION:ISLAND LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Island Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Island Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/island-lk-maso-mason/
@@ -53,8 +53,8 @@ UID:WA-76fdf77c0dc37094@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
-SUMMARY:Stocked: ISLAND LK (MASO) (Rainbow Trout\, 4\,360 fish)
-LOCATION:ISLAND LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Island Lake (Rainbow Trout\, 4\,360 fish)
+LOCATION:Island Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/island-lk-maso-mason/
@@ -67,8 +67,8 @@ UID:WA-a8e4dab3376e10f5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: ISLAND LK (MASO) (Rainbow Trout\, 2\,195 fish)
-LOCATION:ISLAND LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Island Lake (Rainbow Trout\, 2\,195 fish)
+LOCATION:Island Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/island-lk-maso-mason/

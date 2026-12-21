@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK ERIE (SKAG) (Skagit\, WA) trout stocking
+X-WR-CALNAME:Lake Erie (Skagit\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-162fbae384b4bf88@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: LK ERIE (SKAG) (Rainbow Trout\, 2\,880 fish)
-LOCATION:LK ERIE (SKAG)\, Skagit\, Washington
+SUMMARY:Stocked: Lake Erie (Rainbow Trout\, 2\,880 fish)
+LOCATION:Lake Erie\, Skagit\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-erie-skag-skagit/
@@ -25,8 +25,8 @@ UID:WA-3ec1db903bcdb859@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: LK ERIE (SKAG) (Rainbow Trout\, 5\,040 fish)
-LOCATION:LK ERIE (SKAG)\, Skagit\, Washington
+SUMMARY:Stocked: Lake Erie (Rainbow Trout\, 5\,040 fish)
+LOCATION:Lake Erie\, Skagit\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-erie-skag-skagit/
@@ -39,8 +39,8 @@ UID:WA-c63569e10d077e3c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: LK ERIE (SKAG) (Rainbow Trout\, 3\,240 fish)
-LOCATION:LK ERIE (SKAG)\, Skagit\, Washington
+SUMMARY:Stocked: Lake Erie (Rainbow Trout\, 3\,240 fish)
+LOCATION:Lake Erie\, Skagit\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-erie-skag-skagit/

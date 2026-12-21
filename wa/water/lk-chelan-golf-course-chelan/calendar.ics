@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK CHELAN @ GOLF COURSE (Chelan\, WA) trout stocking
+X-WR-CALNAME:Lake Chelan @ Golf Course (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-11c87ba52e8575db@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:Stocked: LK CHELAN @ GOLF COURSE (Cutthroat Trout\, 11\,745 fish)
-LOCATION:LK CHELAN @ GOLF COURSE\, Chelan\, Washington
+SUMMARY:Stocked: Lake Chelan @ Golf Course (Cutthroat Trout\, 11\,745 fish)
+LOCATION:Lake Chelan @ Golf Course\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-chelan-golf-course-chelan/
@@ -25,8 +25,8 @@ UID:WA-3f95ae42c7eca33c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: LK CHELAN @ GOLF COURSE (Cutthroat Trout\, 22\,620 fish)
-LOCATION:LK CHELAN @ GOLF COURSE\, Chelan\, Washington
+SUMMARY:Stocked: Lake Chelan @ Golf Course (Cutthroat Trout\, 22\,620 fish)
+LOCATION:Lake Chelan @ Golf Course\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-chelan-golf-course-chelan/

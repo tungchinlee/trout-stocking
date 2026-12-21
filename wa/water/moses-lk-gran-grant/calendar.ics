@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MOSES LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Moses Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-5893aff9545b8c8f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
-SUMMARY:Stocked: MOSES LK (GRAN) (Rainbow Trout\, 23\,628 fish)
-LOCATION:MOSES LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Moses Lake (Rainbow Trout\, 23\,628 fish)
+LOCATION:Moses Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/moses-lk-gran-grant/
@@ -25,8 +25,8 @@ UID:WA-1d5eab14191aed82@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:Stocked: MOSES LK (GRAN) (Rainbow Trout\, 1\,200 fish)
-LOCATION:MOSES LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Moses Lake (Rainbow Trout\, 1\,200 fish)
+LOCATION:Moses Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/moses-lk-gran-grant/

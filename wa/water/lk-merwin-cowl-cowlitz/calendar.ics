@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK MERWIN (COWL) (Cowlitz\, WA) trout stocking
+X-WR-CALNAME:Lake Merwin (Cowlitz\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-d13bd0df90dc1665@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Stocked: LK MERWIN (COWL) (Kokanee\, 49\,921 fish)
-LOCATION:LK MERWIN (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Lake Merwin (Kokanee\, 49\,921 fish)
+LOCATION:Lake Merwin\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-merwin-cowl-cowlitz/
@@ -25,8 +25,8 @@ UID:WA-31ba5d2ee5c09a58@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
-SUMMARY:Stocked: LK MERWIN (COWL) (Kokanee\, 45\,000 fish)
-LOCATION:LK MERWIN (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Lake Merwin (Kokanee\, 45\,000 fish)
+LOCATION:Lake Merwin\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-merwin-cowl-cowlitz/
@@ -39,8 +39,8 @@ UID:WA-820b9132b974cd94@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
-SUMMARY:Stocked: LK MERWIN (COWL) (Rainbow Trout\, 1\,732 fish)
-LOCATION:LK MERWIN (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Lake Merwin (Rainbow Trout\, 1\,732 fish)
+LOCATION:Lake Merwin\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-merwin-cowl-cowlitz/
@@ -53,8 +53,8 @@ UID:WA-1e6a7a7040cc1090@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
-SUMMARY:Stocked: LK MERWIN (COWL) (Rainbow Trout\, 821 fish)
-LOCATION:LK MERWIN (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Lake Merwin (Rainbow Trout\, 821 fish)
+LOCATION:Lake Merwin\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-merwin-cowl-cowlitz/
@@ -67,8 +67,8 @@ UID:WA-990aa056cf8e942e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
-SUMMARY:Stocked: LK MERWIN (COWL) (Rainbow Trout\, 1\,732 fish)
-LOCATION:LK MERWIN (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Lake Merwin (Rainbow Trout\, 1\,732 fish)
+LOCATION:Lake Merwin\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-merwin-cowl-cowlitz/
@@ -81,8 +81,8 @@ UID:WA-4598154772e94432@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
-SUMMARY:Stocked: LK MERWIN (COWL) (Rainbow Trout\, 826 fish)
-LOCATION:LK MERWIN (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Lake Merwin (Rainbow Trout\, 826 fish)
+LOCATION:Lake Merwin\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-merwin-cowl-cowlitz/
@@ -95,8 +95,8 @@ UID:WA-af988b6e2dc89676@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
-SUMMARY:Stocked: LK MERWIN (COWL) (Kokanee\, 5\,710 fish)
-LOCATION:LK MERWIN (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Lake Merwin (Kokanee\, 5\,710 fish)
+LOCATION:Lake Merwin\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-merwin-cowl-cowlitz/

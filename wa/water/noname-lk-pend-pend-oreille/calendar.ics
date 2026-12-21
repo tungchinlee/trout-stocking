@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:NONAME LK (PEND) (Pend Oreille\, WA) trout stocking
+X-WR-CALNAME:Noname Lake (Pend Oreille\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-a6548c0ace19b3a6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
-SUMMARY:Stocked: NONAME LK (PEND) (Cutthroat Trout\, 7\,175 fish)
-LOCATION:NONAME LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Noname Lake (Cutthroat Trout\, 7\,175 fish)
+LOCATION:Noname Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/noname-lk-pend-pend-oreille/

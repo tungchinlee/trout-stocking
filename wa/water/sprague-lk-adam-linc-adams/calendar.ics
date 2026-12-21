@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SPRAGUE LK (ADAM/LINC) (Adams\, WA) trout stocking
+X-WR-CALNAME:Sprague Lake (Adams\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-f9d823554bd4611a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
-SUMMARY:Stocked: SPRAGUE LK (ADAM/LINC) (Cutthroat Trout\, 42\,000 fish)
-LOCATION:SPRAGUE LK (ADAM/LINC)\, Adams\, Washington
+SUMMARY:Stocked: Sprague Lake (Cutthroat Trout\, 42\,000 fish)
+LOCATION:Sprague Lake\, Adams\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sprague-lk-adam-linc-adams/
@@ -25,8 +25,8 @@ UID:WA-fc096a77564aec22@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:Stocked: SPRAGUE LK (ADAM/LINC) (Rainbow Trout\, 74\,928 fish)
-LOCATION:SPRAGUE LK (ADAM/LINC)\, Adams\, Washington
+SUMMARY:Stocked: Sprague Lake (Rainbow Trout\, 74\,928 fish)
+LOCATION:Sprague Lake\, Adams\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sprague-lk-adam-linc-adams/
@@ -39,8 +39,8 @@ UID:WA-365f50a483c09c50@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
-SUMMARY:Stocked: SPRAGUE LK (ADAM/LINC) (Rainbow Trout\, 79\,665 fish)
-LOCATION:SPRAGUE LK (ADAM/LINC)\, Adams\, Washington
+SUMMARY:Stocked: Sprague Lake (Rainbow Trout\, 79\,665 fish)
+LOCATION:Sprague Lake\, Adams\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sprague-lk-adam-linc-adams/
@@ -53,8 +53,8 @@ UID:WA-bd2a77a3c6ab4974@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
-SUMMARY:Stocked: SPRAGUE LK (ADAM/LINC) (Rainbow Trout\, 4\,000 fish)
-LOCATION:SPRAGUE LK (ADAM/LINC)\, Adams\, Washington
+SUMMARY:Stocked: Sprague Lake (Rainbow Trout\, 4\,000 fish)
+LOCATION:Sprague Lake\, Adams\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sprague-lk-adam-linc-adams/
@@ -67,8 +67,8 @@ UID:WA-661933fff488cdcb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
-SUMMARY:Stocked: SPRAGUE LK (ADAM/LINC) (Rainbow Trout\, 1\,832 fish)
-LOCATION:SPRAGUE LK (ADAM/LINC)\, Adams\, Washington
+SUMMARY:Stocked: Sprague Lake (Rainbow Trout\, 1\,832 fish)
+LOCATION:Sprague Lake\, Adams\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sprague-lk-adam-linc-adams/
@@ -81,8 +81,8 @@ UID:WA-a3d9fe54bc3049b0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260302
 DTEND;VALUE=DATE:20260303
-SUMMARY:Stocked: SPRAGUE LK (ADAM/LINC) (Rainbow Trout\, 12\,168 fish)
-LOCATION:SPRAGUE LK (ADAM/LINC)\, Adams\, Washington
+SUMMARY:Stocked: Sprague Lake (Rainbow Trout\, 12\,168 fish)
+LOCATION:Sprague Lake\, Adams\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sprague-lk-adam-linc-adams/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:COWBELL LK (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Cowbell Lake (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-de6b8967295988e9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
-SUMMARY:Stocked: COWBELL LK (SNOH) (Cutthroat Trout\, 200 fish)
-LOCATION:COWBELL LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Cowbell Lake (Cutthroat Trout\, 200 fish)
+LOCATION:Cowbell Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/cowbell-lk-snoh-snohomish/

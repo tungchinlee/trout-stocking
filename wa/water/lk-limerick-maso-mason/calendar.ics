@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK LIMERICK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Lake Limerick (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-1b5142a93d6e5d7b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: LK LIMERICK (MASO) (Rainbow Trout\, 2\,000 fish)
-LOCATION:LK LIMERICK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lake Limerick (Rainbow Trout\, 2\,000 fish)
+LOCATION:Lake Limerick\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-limerick-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-dbfbf47f40467e87@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: LK LIMERICK (MASO) (Rainbow Trout\, 3\,160 fish)
-LOCATION:LK LIMERICK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lake Limerick (Rainbow Trout\, 3\,160 fish)
+LOCATION:Lake Limerick\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-limerick-maso-mason/

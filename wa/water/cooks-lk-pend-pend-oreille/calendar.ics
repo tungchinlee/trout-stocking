@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:COOKS LK (PEND) (Pend Oreille\, WA) trout stocking
+X-WR-CALNAME:Cooks Lake (Pend Oreille\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-4b982d3c76222aba@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: COOKS LK (PEND) (Rainbow Trout\, 250 fish)
-LOCATION:COOKS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Cooks Lake (Rainbow Trout\, 250 fish)
+LOCATION:Cooks Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/cooks-lk-pend-pend-oreille/
@@ -25,8 +25,8 @@ UID:WA-5c02c0b6e312c421@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:Stocked: COOKS LK (PEND) (Rainbow Trout\, 500 fish)
-LOCATION:COOKS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Cooks Lake (Rainbow Trout\, 500 fish)
+LOCATION:Cooks Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/cooks-lk-pend-pend-oreille/

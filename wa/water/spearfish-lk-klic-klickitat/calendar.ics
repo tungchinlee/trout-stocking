@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SPEARFISH LK (KLIC) (Klickitat\, WA) trout stocking
+X-WR-CALNAME:Spearfish Lake (Klickitat\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-624fda8936678694@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 40 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 40 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -25,8 +25,8 @@ UID:WA-a661cd8646e16b29@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 75 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 75 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -39,8 +39,8 @@ UID:WA-7b75e0995c74e3be@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -53,8 +53,8 @@ UID:WA-3e833dad488cc0cc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 450 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 450 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -67,8 +67,8 @@ UID:WA-c81a8c4f598f58d5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -81,8 +81,8 @@ UID:WA-64662a2088ee5cdc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -95,8 +95,8 @@ UID:WA-7a5b53f24eb17916@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -109,8 +109,8 @@ UID:WA-0811fb5d5be87c98@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260127
 DTEND;VALUE=DATE:20260128
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 1\,400 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 1\,400 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -123,8 +123,8 @@ UID:WA-f9721cf4633f8c89@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260127
 DTEND;VALUE=DATE:20260128
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 1\,100 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 1\,100 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -137,8 +137,8 @@ UID:WA-1291fac84512ce88@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251205
 DTEND;VALUE=DATE:20251206
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 75 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 75 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/
@@ -151,8 +151,8 @@ UID:WA-14c9e1a5084c5d99@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251205
 DTEND;VALUE=DATE:20251206
-SUMMARY:Stocked: SPEARFISH LK (KLIC) (Rainbow Trout\, 40 fish)
-LOCATION:SPEARFISH LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Spearfish Lake (Rainbow Trout\, 40 fish)
+LOCATION:Spearfish Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spearfish-lk-klic-klickitat/

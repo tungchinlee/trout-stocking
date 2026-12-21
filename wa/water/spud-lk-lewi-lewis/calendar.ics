@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SPUD LK (LEWI) (Lewis\, WA) trout stocking
+X-WR-CALNAME:Spud Lake (Lewis\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-843c46f9fa89f6ca@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:Stocked: SPUD LK (LEWI) (Cutthroat Trout\, 100 fish)
-LOCATION:SPUD LK (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Spud Lake (Cutthroat Trout\, 100 fish)
+LOCATION:Spud Lake\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spud-lk-lewi-lewis/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WILDBERRY LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Wildberry Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-2e7e1e7680a66e57@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
-SUMMARY:Stocked: WILDBERRY LK (MASO) (Cutthroat Trout\, 1\,600 fish)
-LOCATION:WILDBERRY LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Wildberry Lake (Cutthroat Trout\, 1\,600 fish)
+LOCATION:Wildberry Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wildberry-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-89f04d871d77a048@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
-SUMMARY:Stocked: WILDBERRY LK (MASO) (Rainbow Trout\, 320 fish)
-LOCATION:WILDBERRY LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Wildberry Lake (Rainbow Trout\, 320 fish)
+LOCATION:Wildberry Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wildberry-lk-maso-mason/

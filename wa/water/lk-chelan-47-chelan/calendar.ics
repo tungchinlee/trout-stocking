@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK CHELAN (47) (Chelan\, WA) trout stocking
+X-WR-CALNAME:Lake Chelan (47) (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ae7421e85d28df03@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
-SUMMARY:Stocked: LK CHELAN (47) (Cutthroat Trout\, 600 fish)
-LOCATION:LK CHELAN (47)\, Chelan\, Washington
+SUMMARY:Stocked: Lake Chelan (47) (Cutthroat Trout\, 600 fish)
+LOCATION:Lake Chelan (47)\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-chelan-47-chelan/

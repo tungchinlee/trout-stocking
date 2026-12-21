@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BENSON LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Benson Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-1accbeb7ed50b571@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
-SUMMARY:Stocked: BENSON LK (MASO) (Cutthroat Trout\, 1\,500 fish)
-LOCATION:BENSON LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Benson Lake (Cutthroat Trout\, 1\,500 fish)
+LOCATION:Benson Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/benson-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-2960abc5fcc21bdc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
-SUMMARY:Stocked: BENSON LK (MASO) (Rainbow Trout\, 4\,860 fish)
-LOCATION:BENSON LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Benson Lake (Rainbow Trout\, 4\,860 fish)
+LOCATION:Benson Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/benson-lk-maso-mason/
@@ -39,8 +39,8 @@ UID:WA-d72124f075e30fb8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
-SUMMARY:Stocked: BENSON LK (MASO) (Cutthroat Trout\, 4\,920 fish)
-LOCATION:BENSON LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Benson Lake (Cutthroat Trout\, 4\,920 fish)
+LOCATION:Benson Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/benson-lk-maso-mason/
@@ -53,8 +53,8 @@ UID:WA-0c4a00a3a4da6e80@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: BENSON LK (MASO) (Rainbow Trout\, 3\,260 fish)
-LOCATION:BENSON LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Benson Lake (Rainbow Trout\, 3\,260 fish)
+LOCATION:Benson Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/benson-lk-maso-mason/

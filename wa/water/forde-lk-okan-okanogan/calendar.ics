@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FORDE LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Forde Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-3bea9651d311beda@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: FORDE LK (OKAN) (Rainbow Trout\, 250 fish)
-LOCATION:FORDE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Forde Lake (Rainbow Trout\, 250 fish)
+LOCATION:Forde Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/forde-lk-okan-okanogan/

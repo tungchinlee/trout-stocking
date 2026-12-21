@@ -185,6 +185,8 @@ def parse_va(page: str, source_url: str = VA_URL) -> list[dict]:
     for row in p.rows:
         if len(row) < 5:
             continue
+        if clean(row[1]["text"]).lower() == "statewide" or "no stockings" in clean(row[2]["text"]).lower():
+            continue  # banner rows like "No Stockings Today", not a stocking
         date = dt.datetime.strptime(clean(row[0]["text"]), "%B %d, %Y").date().isoformat()
         water = clean(row[2]["text"])
         # "Pedlar River (Upper) [Heritage Day Water]" -> keep the name, move tags to notes
@@ -229,7 +231,12 @@ def wa_url(since: dt.date) -> str:
 
 def wa_species(raw: str) -> str:
     r = clean(raw)
-    return WA_SPECIES.get(r.lower(), r)
+    k = r.lower()
+    if k in WA_SPECIES:
+        return WA_SPECIES[k]
+    if k.endswith(" trout") and k[:-6] in WA_SPECIES:  # "Eastern Brook Trout" -> "Brook Trout"
+        return WA_SPECIES[k[:-6]]
+    return r
 
 
 def parse_wa(rows: list[dict], source_url: str = config.STATES["wa"]["source_page"]) -> list[dict]:
@@ -277,8 +284,8 @@ CT_FIELDS = ["STOCKING_TABLE_NAME", "STOCKING_TABLE_ACTIVE_SITE", "STOCKING_TABL
 
 def ct_url(layer: str) -> str:
     q = {"where": "STOCKING_TABLE_STOCKDATE IS NOT NULL", "outFields": ",".join([CT_LAYERS[layer]] + CT_FIELDS),
-         "returnGeometry": "false", "orderByFields": "STOCKING_TABLE_STOCKDATE DESC",
-         "resultRecordCount": "2000", "f": "json"}
+         "returnGeometry": "true", "outSR": "4326", "maxAllowableOffset": "0.0005", "geometryPrecision": "5",
+         "orderByFields": "STOCKING_TABLE_STOCKDATE DESC", "resultRecordCount": "2000", "f": "json"}
     return f"{CT_SERVICE}/{layer}/FeatureServer/0/query?" + urllib.parse.urlencode(q)
 
 
@@ -307,12 +314,104 @@ def parse_ct(payload: dict, source_url: str = config.STATES["ct"]["map_page"]) -
 
 
 def fetch_ct(days: int) -> tuple[list[dict], dict]:
-    entries = []
+    entries, shapes = [], []
     for i, layer in enumerate(CT_LAYERS):
         if i:
             time.sleep(2)
-        entries += parse_ct(json.loads(http_get(ct_url(layer))))
-    return entries, {"window_start": None, "requests": len(CT_LAYERS)}
+        payload = json.loads(http_get(ct_url(layer)))
+        entries += parse_ct(payload)
+        shapes += arcgis_shapes(payload, "STOCKING_TABLE_NAME", "STOCKING_TABLE_COUNTY")
+    geometry = {"source": f"{CT_SERVICE}/{{Connecticut_Stocked_Streams,Connecticut_Stocked_Lakes}}/FeatureServer/0",
+                "label": "CT DEEP trout stocking map", "features": merge_shapes(shapes)}
+    return entries, {"window_start": None, "requests": len(CT_LAYERS), "geometry": geometry}
+
+
+# --------------------------------------------------------------------------- agency geometry (maps)
+
+def _latlon(coords: list) -> list:
+    return [[round(p[1], 5), round(p[0], 5)] for p in coords]
+
+
+def arcgis_shapes(payload: dict, name_field: str, county_field: str) -> list[dict]:
+    """ArcGIS JSON features (outSR=4326) -> [{name, county, kind, lat, lon, coords}] with coords in [lat, lon]."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import geo
+    out = []
+    for f in payload.get("features") or []:
+        a, g = f.get("attributes", {}), f.get("geometry")
+        pt = geo.representative_point(g)
+        if not pt:
+            continue
+        if g and g.get("rings"):
+            kind, coords = "poly", [_latlon(r) for r in g["rings"]]
+        elif g and g.get("paths"):
+            kind, coords = "line", [_latlon(p) for p in g["paths"]]
+        else:
+            kind, coords = "point", []
+        out.append({"name": clean(a.get(name_field)), "county": clean(a.get(county_field)), "kind": kind,
+                    "lat": pt[0], "lon": pt[1], "coords": coords})
+    return out
+
+
+def merge_shapes(shapes: list[dict]) -> list[dict]:
+    """One feature per (name, county): line/polygon parts are combined, the point comes from the longest part."""
+    by = {}
+    for s in shapes:
+        k = (s["name"].lower(), s["county"].lower())
+        if k not in by:
+            by[k] = dict(s, coords=list(s["coords"]))
+        else:
+            cur = by[k]
+            if sum(map(len, s["coords"])) > sum(map(len, cur["coords"])):
+                cur["lat"], cur["lon"] = s["lat"], s["lon"]
+            cur["coords"] += s["coords"]
+    return list(by.values())
+
+
+VA_GEO_SERVICE = "https://services.dwr.virginia.gov/arcgis/rest/services/Public/StockedTroutWaters/FeatureServer"
+GEOMETRY_MAX_AGE_DAYS = 7
+
+
+def va_geo_url(layer: int) -> str:
+    name_fields = {0: "Waterbody,COUNTY", 1: "Waterbody,County"}
+    q = {"where": "1=1", "outFields": name_fields[layer], "returnGeometry": "true", "outSR": "4326",
+         "maxAllowableOffset": "0.0005", "geometryPrecision": "5", "f": "json"}
+    return f"{VA_GEO_SERVICE}/{layer}/query?" + urllib.parse.urlencode(q)
+
+
+def parse_va_geometry(lakes: dict, reaches: dict) -> dict:
+    for p in (lakes, reaches):
+        if "error" in p or "features" not in p:
+            raise SchemaError(f"VA geometry response changed: {str(p)[:200]}")
+    shapes = arcgis_shapes(lakes, "Waterbody", "COUNTY") + arcgis_shapes(reaches, "Waterbody", "County")
+    return {"source": VA_GEO_SERVICE, "label": "VA DWR stocked trout waters map", "features": merge_shapes(shapes)}
+
+
+def fetch_va_geometry() -> dict:
+    lakes = json.loads(http_get(va_geo_url(0)))
+    time.sleep(2)
+    reaches = json.loads(http_get(va_geo_url(1)))
+    return parse_va_geometry(lakes, reaches)
+
+
+GEOMETRY_FETCHERS = {"va": fetch_va_geometry}  # CT geometry arrives with the stocking query itself
+
+
+def save_geometry(st: str, geometry: dict, data_dir: Path, now: str) -> None:
+    gdir = data_dir / "geo"
+    gdir.mkdir(parents=True, exist_ok=True)
+    geometry = dict(geometry, fetched=now)
+    (gdir / f"agency_{st}.json").write_text(json.dumps(geometry, separators=(",", ":")) + "\n")
+
+
+def geometry_age_days(st: str, data_dir: Path) -> float | None:
+    p = data_dir / "geo" / f"agency_{st}.json"
+    if not p.exists():
+        return None
+    fetched = json.loads(p.read_text()).get("fetched")
+    if not fetched:
+        return None
+    return (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(fetched)).total_seconds() / 86400
 
 
 FETCHERS = {"va": fetch_va, "wa": fetch_wa, "ct": fetch_ct}
@@ -359,10 +458,24 @@ def run(states: list[str], days: int, data_dir: Path = config.DATA_DIR) -> dict:
             doc["entries"] = merge(doc.get("entries", []), new, info.get("window_start"), keep_after)
             meta.update(status="ok", error=None, last_success=now, fetched_rows=len(new),
                         requests=info.get("requests"))
+            if info.get("geometry"):
+                save_geometry(st, info["geometry"], data_dir, now)
+                meta.update(geometry_status="ok", geometry_updated=now)
             results[st] = f"ok ({len(new)} rows fetched, {len(doc['entries'])} kept)"
         except Exception as exc:  # keep the previous data, record the failure
             meta.update(status="failed", error=f"{type(exc).__name__}: {exc}"[:500])
             results[st] = "FAILED: " + meta["error"]
+        if st in GEOMETRY_FETCHERS:
+            age = geometry_age_days(st, data_dir)
+            if age is None or age >= GEOMETRY_MAX_AGE_DAYS:  # map geometry changes rarely: weekly is enough
+                try:
+                    time.sleep(1)
+                    save_geometry(st, GEOMETRY_FETCHERS[st](), data_dir, now)
+                    meta.update(geometry_status="ok", geometry_updated=now)
+                    results[st] += " + map geometry refreshed"
+                except Exception as exc:
+                    meta.update(geometry_status=f"failed: {type(exc).__name__}: {exc}"[:300])
+                    results[st] += " (map geometry refresh FAILED, keeping cached)"
         cfg = config.STATES[st]
         doc.update(state=cfg["code"], name=cfg["name"], agency=cfg["agency"], source_page=cfg["source_page"])
         doc["meta"] = meta

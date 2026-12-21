@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BLUE LK (YAKI) (Yakima\, WA) trout stocking
+X-WR-CALNAME:Blue Lake (Yakima\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-62c49df9cbed4a05@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
-SUMMARY:Stocked: BLUE LK (YAKI) (Rainbow Trout\, 360 fish)
-LOCATION:BLUE LK (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Blue Lake (Rainbow Trout\, 360 fish)
+LOCATION:Blue Lake\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-yaki-yakima/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DEVEREAUX LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Devereaux Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b7c3a075e6fb66b5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Cutthroat Trout\, 100 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Cutthroat Trout\, 100 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-d999932bce51199e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Cutthroat Trout\, 2\,000 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Cutthroat Trout\, 2\,000 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/
@@ -39,8 +39,8 @@ UID:WA-cac4ba6cf035fc43@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Rainbow Trout\, 515 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Rainbow Trout\, 515 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/
@@ -53,8 +53,8 @@ UID:WA-d9d76e745c89c151@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Kokanee\, 16\,030 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Kokanee\, 16\,030 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/
@@ -67,8 +67,8 @@ UID:WA-80e1994f68829a45@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Rainbow Trout\, 2\,000 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/
@@ -81,8 +81,8 @@ UID:WA-027892320f14410b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Rainbow Trout\, 3\,010 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Rainbow Trout\, 3\,010 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/
@@ -95,8 +95,8 @@ UID:WA-9c85437ebe8e9749@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260126
 DTEND;VALUE=DATE:20260127
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Rainbow Trout\, 100 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Rainbow Trout\, 100 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/
@@ -109,8 +109,8 @@ UID:WA-91dde00759a63c73@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251219
 DTEND;VALUE=DATE:20251220
-SUMMARY:Stocked: DEVEREAUX LK (MASO) (Cutthroat Trout\, 101 fish)
-LOCATION:DEVEREAUX LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Devereaux Lake (Cutthroat Trout\, 101 fish)
+LOCATION:Devereaux Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/devereaux-lk-maso-mason/

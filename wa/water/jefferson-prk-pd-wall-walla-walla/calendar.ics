@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:JEFFERSON PRK PD (WALL) (Walla Walla\, WA) trout stocking
+X-WR-CALNAME:Jefferson Park Pond (Walla Walla\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-5dd454195797be53@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-SUMMARY:Stocked: JEFFERSON PRK PD (WALL) (Rainbow Trout\, 500 fish)
-LOCATION:JEFFERSON PRK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Jefferson Park Pond (Rainbow Trout\, 500 fish)
+LOCATION:Jefferson Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jefferson-prk-pd-wall-walla-walla/
@@ -25,8 +25,8 @@ UID:WA-265702edc1f53c9f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
-SUMMARY:Stocked: JEFFERSON PRK PD (WALL) (Rainbow Trout\, 1\,000 fish)
-LOCATION:JEFFERSON PRK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Jefferson Park Pond (Rainbow Trout\, 1\,000 fish)
+LOCATION:Jefferson Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jefferson-prk-pd-wall-walla-walla/
@@ -39,8 +39,8 @@ UID:WA-ec07c33428923e50@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
-SUMMARY:Stocked: JEFFERSON PRK PD (WALL) (Rainbow Trout\, 100 fish)
-LOCATION:JEFFERSON PRK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Jefferson Park Pond (Rainbow Trout\, 100 fish)
+LOCATION:Jefferson Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jefferson-prk-pd-wall-walla-walla/
@@ -53,8 +53,8 @@ UID:WA-5b48d7b702a880bb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:Stocked: JEFFERSON PRK PD (WALL) (Rainbow Trout\, 25 fish)
-LOCATION:JEFFERSON PRK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Jefferson Park Pond (Rainbow Trout\, 25 fish)
+LOCATION:Jefferson Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jefferson-prk-pd-wall-walla-walla/
@@ -67,8 +67,8 @@ UID:WA-4bfafba82e5d78cb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:Stocked: JEFFERSON PRK PD (WALL) (Rainbow Trout\, 780 fish)
-LOCATION:JEFFERSON PRK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Jefferson Park Pond (Rainbow Trout\, 780 fish)
+LOCATION:Jefferson Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jefferson-prk-pd-wall-walla-walla/
@@ -81,8 +81,8 @@ UID:WA-ad53ba7a01b9c5bb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
-SUMMARY:Stocked: JEFFERSON PRK PD (WALL) (Rainbow Trout\, 25 fish)
-LOCATION:JEFFERSON PRK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Jefferson Park Pond (Rainbow Trout\, 25 fish)
+LOCATION:Jefferson Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jefferson-prk-pd-wall-walla-walla/
@@ -95,8 +95,8 @@ UID:WA-d39c7c989b1ab33a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
-SUMMARY:Stocked: JEFFERSON PRK PD (WALL) (Rainbow Trout\, 750 fish)
-LOCATION:JEFFERSON PRK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Jefferson Park Pond (Rainbow Trout\, 750 fish)
+LOCATION:Jefferson Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jefferson-prk-pd-wall-walla-walla/

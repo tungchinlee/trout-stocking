@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BLUE LK (OKAN) T37 (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Blue Lake T37 (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-8b96ca015d3c9951@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
-SUMMARY:Stocked: BLUE LK (OKAN) T37 (Brown Trout\, 500 fish)
-LOCATION:BLUE LK (OKAN) T37\, Okanogan\, Washington
+SUMMARY:Stocked: Blue Lake T37 (Brown Trout\, 500 fish)
+LOCATION:Blue Lake T37\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-okan-t37-okanogan/
@@ -25,8 +25,8 @@ UID:WA-a8d56e9078b3c1cc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: BLUE LK (OKAN) T37 (Rainbow Trout\, 1\,500 fish)
-LOCATION:BLUE LK (OKAN) T37\, Okanogan\, Washington
+SUMMARY:Stocked: Blue Lake T37 (Rainbow Trout\, 1\,500 fish)
+LOCATION:Blue Lake T37\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-okan-t37-okanogan/
@@ -39,8 +39,8 @@ UID:WA-3d1012d2eb20e368@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: BLUE LK (OKAN) T37 (Rainbow Trout\, 300 fish)
-LOCATION:BLUE LK (OKAN) T37\, Okanogan\, Washington
+SUMMARY:Stocked: Blue Lake T37 (Rainbow Trout\, 300 fish)
+LOCATION:Blue Lake T37\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-okan-t37-okanogan/
@@ -53,8 +53,8 @@ UID:WA-5e0d9fb4b0906c99@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: BLUE LK (OKAN) T37 (Tiger Trout\, 500 fish)
-LOCATION:BLUE LK (OKAN) T37\, Okanogan\, Washington
+SUMMARY:Stocked: Blue Lake T37 (Tiger Trout\, 500 fish)
+LOCATION:Blue Lake T37\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-okan-t37-okanogan/

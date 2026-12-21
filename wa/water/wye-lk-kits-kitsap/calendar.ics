@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WYE LK (KITS) (Kitsap\, WA) trout stocking
+X-WR-CALNAME:Wye Lake (Kitsap\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ef4c2e5cb8732ece@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
-SUMMARY:Stocked: WYE LK (KITS) (Cutthroat Trout\, 1\,200 fish)
-LOCATION:WYE LK (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Wye Lake (Cutthroat Trout\, 1\,200 fish)
+LOCATION:Wye Lake\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wye-lk-kits-kitsap/
@@ -25,8 +25,8 @@ UID:WA-483d1843fbd48f35@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
-SUMMARY:Stocked: WYE LK (KITS) (Rainbow Trout\, 404 fish)
-LOCATION:WYE LK (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Wye Lake (Rainbow Trout\, 404 fish)
+LOCATION:Wye Lake\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wye-lk-kits-kitsap/
@@ -39,8 +39,8 @@ UID:WA-dd92ce3eabbaad99@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: WYE LK (KITS) (Rainbow Trout\, 2\,425 fish)
-LOCATION:WYE LK (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Wye Lake (Rainbow Trout\, 2\,425 fish)
+LOCATION:Wye Lake\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wye-lk-kits-kitsap/
@@ -53,8 +53,8 @@ UID:WA-259117ead1c415ef@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260202
 DTEND;VALUE=DATE:20260203
-SUMMARY:Stocked: WYE LK (KITS) (Rainbow Trout\, 40 fish)
-LOCATION:WYE LK (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Wye Lake (Rainbow Trout\, 40 fish)
+LOCATION:Wye Lake\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wye-lk-kits-kitsap/

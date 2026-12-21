@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:KIWANAS PD (KITT) (Kittitas\, WA) trout stocking
+X-WR-CALNAME:Kiwanas Pond (Kittitas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-7735e78c7d1960b4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
-SUMMARY:Stocked: KIWANAS PD (KITT) (Rainbow Trout\, 605 fish)
-LOCATION:KIWANAS PD (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Kiwanas Pond (Rainbow Trout\, 605 fish)
+LOCATION:Kiwanas Pond\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kiwanas-pd-kitt-kittitas/
@@ -25,8 +25,8 @@ UID:WA-18acd73285a9eb80@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
-SUMMARY:Stocked: KIWANAS PD (KITT) (Rainbow Trout\, 200 fish)
-LOCATION:KIWANAS PD (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Kiwanas Pond (Rainbow Trout\, 200 fish)
+LOCATION:Kiwanas Pond\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kiwanas-pd-kitt-kittitas/
@@ -39,8 +39,8 @@ UID:WA-30b0a0071e67db5e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: KIWANAS PD (KITT) (Rainbow Trout\, 600 fish)
-LOCATION:KIWANAS PD (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Kiwanas Pond (Rainbow Trout\, 600 fish)
+LOCATION:Kiwanas Pond\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kiwanas-pd-kitt-kittitas/
@@ -53,8 +53,8 @@ UID:WA-4e4478373d8a2897@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
-SUMMARY:Stocked: KIWANAS PD (KITT) (Rainbow Trout\, 605 fish)
-LOCATION:KIWANAS PD (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Kiwanas Pond (Rainbow Trout\, 605 fish)
+LOCATION:Kiwanas Pond\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kiwanas-pd-kitt-kittitas/

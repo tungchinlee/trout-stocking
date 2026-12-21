@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ISLAND LK (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Island Lake (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-4a482080df4bc96a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
-SUMMARY:Stocked: ISLAND LK (SNOH) (Rainbow Trout\, 80 fish)
-LOCATION:ISLAND LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Island Lake (Rainbow Trout\, 80 fish)
+LOCATION:Island Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/island-lk-snoh-snohomish/
@@ -25,8 +25,8 @@ UID:WA-f90c6262270073b9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
-SUMMARY:Stocked: ISLAND LK (SNOH) (Cutthroat Trout\, 80 fish)
-LOCATION:ISLAND LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Island Lake (Cutthroat Trout\, 80 fish)
+LOCATION:Island Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/island-lk-snoh-snohomish/

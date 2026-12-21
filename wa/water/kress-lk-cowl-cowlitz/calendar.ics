@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:KRESS LK (COWL) (Cowlitz\, WA) trout stocking
+X-WR-CALNAME:Kress Lake (Cowlitz\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-8804e13cdea6f388@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Stocked: KRESS LK (COWL) (Rainbow Trout\, 1\,000 fish)
-LOCATION:KRESS LK (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Kress Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Kress Lake\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kress-lk-cowl-cowlitz/
@@ -25,8 +25,8 @@ UID:WA-45f3ede363af14ff@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Stocked: KRESS LK (COWL) (Rainbow Trout\, 1\,000 fish)
-LOCATION:KRESS LK (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Kress Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Kress Lake\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kress-lk-cowl-cowlitz/
@@ -39,8 +39,8 @@ UID:WA-591a39b498db7c05@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
-SUMMARY:Stocked: KRESS LK (COWL) (Brown Trout\, 2\,700 fish)
-LOCATION:KRESS LK (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Kress Lake (Brown Trout\, 2\,700 fish)
+LOCATION:Kress Lake\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kress-lk-cowl-cowlitz/
@@ -53,8 +53,8 @@ UID:WA-2cb6c27836112d49@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: KRESS LK (COWL) (Rainbow Trout\, 3\,120 fish)
-LOCATION:KRESS LK (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Kress Lake (Rainbow Trout\, 3\,120 fish)
+LOCATION:Kress Lake\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kress-lk-cowl-cowlitz/
@@ -67,8 +67,8 @@ UID:WA-289864d83a74d4cd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
-SUMMARY:Stocked: KRESS LK (COWL) (Rainbow Trout\, 3\,360 fish)
-LOCATION:KRESS LK (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Kress Lake (Rainbow Trout\, 3\,360 fish)
+LOCATION:Kress Lake\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kress-lk-cowl-cowlitz/
@@ -81,8 +81,8 @@ UID:WA-5a498b6ad3410e54@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260106
 DTEND;VALUE=DATE:20260107
-SUMMARY:Stocked: KRESS LK (COWL) (Rainbow Trout\, 3\,000 fish)
-LOCATION:KRESS LK (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Kress Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Kress Lake\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kress-lk-cowl-cowlitz/
@@ -95,8 +95,8 @@ UID:WA-bf7378270db6b720@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251120
 DTEND;VALUE=DATE:20251121
-SUMMARY:Stocked: KRESS LK (COWL) (Rainbow Trout\, 1\,500 fish)
-LOCATION:KRESS LK (COWL)\, Cowlitz\, Washington
+SUMMARY:Stocked: Kress Lake (Rainbow Trout\, 1\,500 fish)
+LOCATION:Kress Lake\, Cowlitz\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/kress-lk-cowl-cowlitz/

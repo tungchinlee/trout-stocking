@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK LILLIAN (KITT) (Kittitas\, WA) trout stocking
+X-WR-CALNAME:Lake Lillian (Kittitas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-c19a892b142d190f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
-SUMMARY:Stocked: LK LILLIAN (KITT) (Rainbow Trout\, 530 fish)
-LOCATION:LK LILLIAN (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Lake Lillian (Rainbow Trout\, 530 fish)
+LOCATION:Lake Lillian\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-lillian-kitt-kittitas/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PHILLIPS LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Phillips Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-4271058f9598894a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: PHILLIPS LK (MASO) (Rainbow Trout\, 2\,000 fish)
-LOCATION:PHILLIPS LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Phillips Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Phillips Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/phillips-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-311c0685adfa936f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: PHILLIPS LK (MASO) (Rainbow Trout\, 2\,450 fish)
-LOCATION:PHILLIPS LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Phillips Lake (Rainbow Trout\, 2\,450 fish)
+LOCATION:Phillips Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/phillips-lk-maso-mason/

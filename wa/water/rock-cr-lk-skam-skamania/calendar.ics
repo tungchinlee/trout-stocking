@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ROCK CR LK (SKAM) (Skamania\, WA) trout stocking
+X-WR-CALNAME:Rock Creek Lake (Skamania\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-3afb41409fc126e6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
-SUMMARY:Stocked: ROCK CR LK (SKAM) (Eastern Brook Trout\, 300 fish)
-LOCATION:ROCK CR LK (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Rock Creek Lake (Eastern Brook Trout\, 300 fish)
+LOCATION:Rock Creek Lake\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rock-cr-lk-skam-skamania/

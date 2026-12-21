@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:25 MILE CR 47.0195 (Chelan\, WA) trout stocking
+X-WR-CALNAME:25 Mile Creek 47.0195 (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-d761051540113c1f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
-SUMMARY:Stocked: 25 MILE CR 47.0195 (Cutthroat Trout\, 700 fish)
-LOCATION:25 MILE CR 47.0195\, Chelan\, Washington
+SUMMARY:Stocked: 25 Mile Creek 47.0195 (Cutthroat Trout\, 700 fish)
+LOCATION:25 Mile Creek 47.0195\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/25-mile-cr-47-0195-chelan/
@@ -25,8 +25,8 @@ UID:WA-0a2eb1a89ae5e9bc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
-SUMMARY:Stocked: 25 MILE CR 47.0195 (Cutthroat Trout\, 2\,700 fish)
-LOCATION:25 MILE CR 47.0195\, Chelan\, Washington
+SUMMARY:Stocked: 25 Mile Creek 47.0195 (Cutthroat Trout\, 2\,700 fish)
+LOCATION:25 Mile Creek 47.0195\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/25-mile-cr-47-0195-chelan/
@@ -39,8 +39,8 @@ UID:WA-b9bb678fb5b5a98e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
-SUMMARY:Stocked: 25 MILE CR 47.0195 (Cutthroat Trout\, 27\,225 fish)
-LOCATION:25 MILE CR 47.0195\, Chelan\, Washington
+SUMMARY:Stocked: 25 Mile Creek 47.0195 (Cutthroat Trout\, 27\,225 fish)
+LOCATION:25 Mile Creek 47.0195\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/25-mile-cr-47-0195-chelan/
@@ -53,8 +53,8 @@ UID:WA-bf2f3a2947481b74@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
-SUMMARY:Stocked: 25 MILE CR 47.0195 (Cutthroat Trout\, 14\,000 fish)
-LOCATION:25 MILE CR 47.0195\, Chelan\, Washington
+SUMMARY:Stocked: 25 Mile Creek 47.0195 (Cutthroat Trout\, 14\,000 fish)
+LOCATION:25 Mile Creek 47.0195\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/25-mile-cr-47-0195-chelan/
@@ -67,8 +67,8 @@ UID:WA-b1fa2d214ef3e54d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:Stocked: 25 MILE CR 47.0195 (Kokanee\, 84\,000 fish)
-LOCATION:25 MILE CR 47.0195\, Chelan\, Washington
+SUMMARY:Stocked: 25 Mile Creek 47.0195 (Kokanee\, 84\,000 fish)
+LOCATION:25 Mile Creek 47.0195\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/25-mile-cr-47-0195-chelan/
@@ -81,8 +81,8 @@ UID:WA-7ad0a56d469de780@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
-SUMMARY:Stocked: 25 MILE CR 47.0195 (Kokanee\, 18\,900 fish)
-LOCATION:25 MILE CR 47.0195\, Chelan\, Washington
+SUMMARY:Stocked: 25 Mile Creek 47.0195 (Kokanee\, 18\,900 fish)
+LOCATION:25 Mile Creek 47.0195\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/25-mile-cr-47-0195-chelan/

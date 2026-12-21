@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FIRST THOUGHT LK (STEV) (Stevens\, WA) trout stocking
+X-WR-CALNAME:First Thought Lake (Stevens\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ae0e86d8b6661b69@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: FIRST THOUGHT LK (STEV) (Rainbow Trout\, 500 fish)
-LOCATION:FIRST THOUGHT LK (STEV)\, Stevens\, Washington
+SUMMARY:Stocked: First Thought Lake (Rainbow Trout\, 500 fish)
+LOCATION:First Thought Lake\, Stevens\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/first-thought-lk-stev-stevens/

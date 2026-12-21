@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:QUAIL LK (ADAM) (Adams\, WA) trout stocking
+X-WR-CALNAME:Quail Lake (Adams\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-01b35c6495833801@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
-SUMMARY:Stocked: QUAIL LK (ADAM) (Rainbow Trout\, 1\,200 fish)
-LOCATION:QUAIL LK (ADAM)\, Adams\, Washington
+SUMMARY:Stocked: Quail Lake (Rainbow Trout\, 1\,200 fish)
+LOCATION:Quail Lake\, Adams\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/quail-lk-adam-adams/

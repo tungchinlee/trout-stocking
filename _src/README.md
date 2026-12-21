@@ -29,8 +29,33 @@ scripts/build.py      data/ -> dist/ (pages, feeds, sitemap, manifest, sw.js, ic
 scripts/icons.py      draws the fish icon PNGs (stdlib only)
 scripts/validate.py   links, per-state entries, RSS/ICS/sitemap well-formed, JSON-LD, manifest + service worker
 scripts/daily.py      fetch -> build -> validate -> health report
+scripts/geo.py        name/county normalisation and the location resolver (agency map -> USGS GNIS lakes -> county)
+scripts/geo_prep.py   one-off: download GNIS (VA, WA) + Census counties -> data/geo/
+web/app.css, app.js   map UI (vanilla JS, no build step), copied to dist/assets/
+vendor/               Leaflet 1.9.4 (BSD-2-Clause) + Leaflet.markercluster 1.5.3 (MIT), with their licence files
 tests/                unittest suite; parsers run on saved fixtures in tests/fixtures/
 ```
+
+## Maps
+
+Each water gets a location from the best source available, and the label says which:
+
+| Label | Source | Used for |
+|---|---|---|
+| `agency` | VA DWR stocked trout waters map (ArcGIS FeatureServer, layers 0 + 1; refreshed when older than 7 days) and CT DEEP's stocking layers (`returnGeometry=true`, with each daily fetch) | same site name and county |
+| `agency-approx` | same agency map, but several sections share the name | shown dashed |
+| `gnis` | USGS GNIS Domestic Names, public domain (`data/geo/gnis_*.json`) | lakes/reservoirs only, name AND county must match and be unique in that county |
+| none | Census cartographic boundary counties 2021, 1:5M (`data/geo/counties_*.json`) | county shading + lists |
+
+GNIS stream points mark the stream mouth; against VA DWR's reaches they were 0.6-35.6 km off (median 4 km, 79 streams),
+so streams are never placed from GNIS. 2021 counties are used because CT DEEP still reports the old CT counties.
+
+Base map: `https://tile.openstreetmap.org/{z}/{x}/{y}.png` under the OSMF tile usage policy: attribution on every map,
+normal Referer (no restrictive Referrer-Policy), no prefetch, and `sw.js` never caches cross-origin requests (no offline tiles).
+The CSP allows only that tile host. "Near me" calls `navigator.geolocation` only from the button's click handler;
+distances are computed in the browser.
+
+Refresh GNIS/counties (rarely needed): `python3 scripts/geo_prep.py` (or `--from DIR` with already downloaded zips).
 
 ## Daily routine
 

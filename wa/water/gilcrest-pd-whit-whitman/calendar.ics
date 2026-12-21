@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:GILCREST PD (WHIT) (Whitman\, WA) trout stocking
+X-WR-CALNAME:Gilcrest Pond (Whitman\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-911f28f3aaf92197@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
-SUMMARY:Stocked: GILCREST PD (WHIT) (Rainbow Trout\, 180 fish)
-LOCATION:GILCREST PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Gilcrest Pond (Rainbow Trout\, 180 fish)
+LOCATION:Gilcrest Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/gilcrest-pd-whit-whitman/
@@ -25,8 +25,8 @@ UID:WA-27ecd3db786f4638@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
-SUMMARY:Stocked: GILCREST PD (WHIT) (Rainbow Trout\, 1\,000 fish)
-LOCATION:GILCREST PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Gilcrest Pond (Rainbow Trout\, 1\,000 fish)
+LOCATION:Gilcrest Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/gilcrest-pd-whit-whitman/
@@ -39,8 +39,8 @@ UID:WA-645274262a8cba79@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
-SUMMARY:Stocked: GILCREST PD (WHIT) (Rainbow Trout\, 50 fish)
-LOCATION:GILCREST PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Gilcrest Pond (Rainbow Trout\, 50 fish)
+LOCATION:Gilcrest Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/gilcrest-pd-whit-whitman/

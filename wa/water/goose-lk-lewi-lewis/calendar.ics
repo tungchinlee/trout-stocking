@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:GOOSE LK (LEWI) (Lewis\, WA) trout stocking
+X-WR-CALNAME:Goose Lake (Lewis\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-81dfdb22971de032@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
-SUMMARY:Stocked: GOOSE LK (LEWI) (Brown Trout\, 570 fish)
-LOCATION:GOOSE LK (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Goose Lake (Brown Trout\, 570 fish)
+LOCATION:Goose Lake\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/goose-lk-lewi-lewis/

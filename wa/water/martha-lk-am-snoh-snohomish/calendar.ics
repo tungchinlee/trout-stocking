@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MARTHA LK (AM) (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Martha Lake (Am) (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-72bf6f2355eeff60@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: MARTHA LK (AM) (SNOH) (Rainbow Trout\, 10\,050 fish)
-LOCATION:MARTHA LK (AM) (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Martha Lake (Am) (Rainbow Trout\, 10\,050 fish)
+LOCATION:Martha Lake (Am)\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/martha-lk-am-snoh-snohomish/
@@ -25,8 +25,8 @@ UID:WA-c08a0a82c3553c9c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: MARTHA LK (AM) (SNOH) (Cutthroat Trout\, 10\,500 fish)
-LOCATION:MARTHA LK (AM) (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Martha Lake (Am) (Cutthroat Trout\, 10\,500 fish)
+LOCATION:Martha Lake (Am)\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/martha-lk-am-snoh-snohomish/
@@ -39,8 +39,8 @@ UID:WA-3d3e0111726faaea@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
-SUMMARY:Stocked: MARTHA LK (AM) (SNOH) (Rainbow Trout\, 6\,000 fish)
-LOCATION:MARTHA LK (AM) (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Martha Lake (Am) (Rainbow Trout\, 6\,000 fish)
+LOCATION:Martha Lake (Am)\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/martha-lk-am-snoh-snohomish/

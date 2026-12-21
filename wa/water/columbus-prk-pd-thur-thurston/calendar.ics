@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:COLUMBUS PRK PD (THUR) (Thurston\, WA) trout stocking
+X-WR-CALNAME:Columbus Park Pond (Thurston\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b5b6054a0381b251@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
-SUMMARY:Stocked: COLUMBUS PRK PD (THUR) (Rainbow Trout\, 20 fish)
-LOCATION:COLUMBUS PRK PD (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Columbus Park Pond (Rainbow Trout\, 20 fish)
+LOCATION:Columbus Park Pond\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/columbus-prk-pd-thur-thurston/
@@ -25,8 +25,8 @@ UID:WA-b1539abecfa7d160@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
-SUMMARY:Stocked: COLUMBUS PRK PD (THUR) (Rainbow Trout\, 1\,000 fish)
-LOCATION:COLUMBUS PRK PD (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Columbus Park Pond (Rainbow Trout\, 1\,000 fish)
+LOCATION:Columbus Park Pond\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/columbus-prk-pd-thur-thurston/

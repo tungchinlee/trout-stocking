@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:OSBORNE LKS (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Osborne Lakes (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-99a59bd3321d4038@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
-SUMMARY:Stocked: OSBORNE LKS (MASO) (Rainbow Trout\, 250 fish)
-LOCATION:OSBORNE LKS (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Osborne Lakes (Rainbow Trout\, 250 fish)
+LOCATION:Osborne Lakes\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/osborne-lks-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-3a20adf0cca8ef1b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
-SUMMARY:Stocked: OSBORNE LKS (MASO) (Cutthroat Trout\, 200 fish)
-LOCATION:OSBORNE LKS (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Osborne Lakes (Cutthroat Trout\, 200 fish)
+LOCATION:Osborne Lakes\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/osborne-lks-maso-mason/
@@ -39,8 +39,8 @@ UID:WA-2e59bde93733c35e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
-SUMMARY:Stocked: OSBORNE LKS (MASO) (Rainbow Trout\, 160 fish)
-LOCATION:OSBORNE LKS (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Osborne Lakes (Rainbow Trout\, 160 fish)
+LOCATION:Osborne Lakes\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/osborne-lks-maso-mason/

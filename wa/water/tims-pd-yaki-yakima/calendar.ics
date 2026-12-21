@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:TIMS PD (YAKI) (Yakima\, WA) trout stocking
+X-WR-CALNAME:Tims Pond (Yakima\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-1b948874b6b07ec1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 11 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 11 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -25,8 +25,8 @@ UID:WA-72578352a06e83d6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 30 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 30 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -39,8 +39,8 @@ UID:WA-d2a8a88d0db875a5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 19 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 19 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -53,8 +53,8 @@ UID:WA-70844669b6735370@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 1\,000 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 1\,000 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -67,8 +67,8 @@ UID:WA-251cb7666c1abbb7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 1\,311 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 1\,311 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -81,8 +81,8 @@ UID:WA-fa949e6a86355438@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 1\,248 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 1\,248 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -95,8 +95,8 @@ UID:WA-3e5097e9c8f5cc25@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 960 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 960 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -109,8 +109,8 @@ UID:WA-37ae622d47326464@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 1\,080 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 1\,080 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -123,8 +123,8 @@ UID:WA-586b393d64618fd8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 1\,080 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 1\,080 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -137,8 +137,8 @@ UID:WA-e3c26649ebf37ee4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 1\,000 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 1\,000 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -151,8 +151,8 @@ UID:WA-670422b17ecd8890@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260330
 DTEND;VALUE=DATE:20260331
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 200 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 200 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/
@@ -165,8 +165,8 @@ UID:WA-6510490250aaf41c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260330
 DTEND;VALUE=DATE:20260331
-SUMMARY:Stocked: TIMS PD (YAKI) (Rainbow Trout\, 1\,100 fish)
-LOCATION:TIMS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Tims Pond (Rainbow Trout\, 1\,100 fish)
+LOCATION:Tims Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tims-pd-yaki-yakima/

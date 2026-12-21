@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ENCHANTMENT LKS 9 (CHEL) (Chelan\, WA) trout stocking
+X-WR-CALNAME:Enchantment Lakes 9 (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-1ccb46ad0259d1be@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
-SUMMARY:Stocked: ENCHANTMENT LKS 9 (CHEL) (Golden Trout\, 160 fish)
-LOCATION:ENCHANTMENT LKS 9 (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: Enchantment Lakes 9 (Golden Trout\, 160 fish)
+LOCATION:Enchantment Lakes 9\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/enchantment-lks-9-chel-chelan/

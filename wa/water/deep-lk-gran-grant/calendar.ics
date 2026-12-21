@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DEEP LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Deep Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ff8d6e104ae6628c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: DEEP LK (GRAN) (Kokanee\, 13\,500 fish)
-LOCATION:DEEP LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Deep Lake (Kokanee\, 13\,500 fish)
+LOCATION:Deep Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/deep-lk-gran-grant/

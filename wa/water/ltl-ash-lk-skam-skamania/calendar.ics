@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LTL ASH LK (SKAM) (Skamania\, WA) trout stocking
+X-WR-CALNAME:Little Ash Lake (Skamania\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-9e6c3186493e7366@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: LTL ASH LK (SKAM) (Rainbow Trout\, 3\,000 fish)
-LOCATION:LTL ASH LK (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Little Ash Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Little Ash Lake\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ltl-ash-lk-skam-skamania/
@@ -25,8 +25,8 @@ UID:WA-e6fa53837f3ac730@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
-SUMMARY:Stocked: LTL ASH LK (SKAM) (Rainbow Trout\, 2\,000 fish)
-LOCATION:LTL ASH LK (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Little Ash Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Little Ash Lake\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ltl-ash-lk-skam-skamania/
@@ -39,8 +39,8 @@ UID:WA-edf11a567f07dd56@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251222
 DTEND;VALUE=DATE:20251223
-SUMMARY:Stocked: LTL ASH LK (SKAM) (Rainbow Trout\, 30 fish)
-LOCATION:LTL ASH LK (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Little Ash Lake (Rainbow Trout\, 30 fish)
+LOCATION:Little Ash Lake\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ltl-ash-lk-skam-skamania/
@@ -53,8 +53,8 @@ UID:WA-1165bf0f4c253f48@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251222
 DTEND;VALUE=DATE:20251223
-SUMMARY:Stocked: LTL ASH LK (SKAM) (Rainbow Trout\, 40 fish)
-LOCATION:LTL ASH LK (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Little Ash Lake (Rainbow Trout\, 40 fish)
+LOCATION:Little Ash Lake\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ltl-ash-lk-skam-skamania/

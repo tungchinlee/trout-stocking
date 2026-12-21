@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LAVENDAR LK (KITT) (Kittitas\, WA) trout stocking
+X-WR-CALNAME:Lavendar Lake (Kittitas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-c6110192eb56a054@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
-SUMMARY:Stocked: LAVENDAR LK (KITT) (Golden Trout\, 761 fish)
-LOCATION:LAVENDAR LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Lavendar Lake (Golden Trout\, 761 fish)
+LOCATION:Lavendar Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lavendar-lk-kitt-kittitas/
@@ -25,8 +25,8 @@ UID:WA-28932a2dd8659cd6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
-SUMMARY:Stocked: LAVENDAR LK (KITT) (Rainbow Trout\, 2\,300 fish)
-LOCATION:LAVENDAR LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Lavendar Lake (Rainbow Trout\, 2\,300 fish)
+LOCATION:Lavendar Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lavendar-lk-kitt-kittitas/
@@ -39,8 +39,8 @@ UID:WA-3167aab9fc2d76e0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
-SUMMARY:Stocked: LAVENDAR LK (KITT) (Rainbow Trout\, 402 fish)
-LOCATION:LAVENDAR LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Lavendar Lake (Rainbow Trout\, 402 fish)
+LOCATION:Lavendar Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lavendar-lk-kitt-kittitas/
@@ -53,8 +53,8 @@ UID:WA-7663d9933509251b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
-SUMMARY:Stocked: LAVENDAR LK (KITT) (Rainbow Trout\, 112 fish)
-LOCATION:LAVENDAR LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Lavendar Lake (Rainbow Trout\, 112 fish)
+LOCATION:Lavendar Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lavendar-lk-kitt-kittitas/
@@ -67,8 +67,8 @@ UID:WA-02528b3e6533967f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
-SUMMARY:Stocked: LAVENDAR LK (KITT) (Rainbow Trout\, 2\,004 fish)
-LOCATION:LAVENDAR LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Lavendar Lake (Rainbow Trout\, 2\,004 fish)
+LOCATION:Lavendar Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lavendar-lk-kitt-kittitas/
@@ -81,8 +81,8 @@ UID:WA-920c5fa94da51a17@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
-SUMMARY:Stocked: LAVENDAR LK (KITT) (Rainbow Trout\, 2\,508 fish)
-LOCATION:LAVENDAR LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Lavendar Lake (Rainbow Trout\, 2\,508 fish)
+LOCATION:Lavendar Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lavendar-lk-kitt-kittitas/

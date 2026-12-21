@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PARK LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Park Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-22022b0a12d069b2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
-SUMMARY:Stocked: PARK LK (GRAN) (Rainbow Trout\, 35\,000 fish)
-LOCATION:PARK LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Park Lake (Rainbow Trout\, 35\,000 fish)
+LOCATION:Park Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/park-lk-gran-grant/
@@ -25,8 +25,8 @@ UID:WA-68bdbeabf531f200@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: PARK LK (GRAN) (Tiger Trout\, 5\,500 fish)
-LOCATION:PARK LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Park Lake (Tiger Trout\, 5\,500 fish)
+LOCATION:Park Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/park-lk-gran-grant/
@@ -39,8 +39,8 @@ UID:WA-ff6fe41c46bd0e29@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: PARK LK (GRAN) (Brown Trout\, 10\,000 fish)
-LOCATION:PARK LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Park Lake (Brown Trout\, 10\,000 fish)
+LOCATION:Park Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/park-lk-gran-grant/

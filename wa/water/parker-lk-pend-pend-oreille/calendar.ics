@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PARKER LK (PEND) (Pend Oreille\, WA) trout stocking
+X-WR-CALNAME:Parker Lake (Pend Oreille\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-e4e7e03892d37923@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: PARKER LK (PEND) (Rainbow Trout\, 1\,000 fish)
-LOCATION:PARKER LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Parker Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Parker Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/parker-lk-pend-pend-oreille/

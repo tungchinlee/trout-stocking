@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK ST CLAIR (THUR) (Thurston\, WA) trout stocking
+X-WR-CALNAME:Lake Saint Clair (Thurston\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-dbc5a7edf58b2232@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 713 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 713 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -25,8 +25,8 @@ UID:WA-0c906a7eb07511aa@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Cutthroat Trout\, 15\,000 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Cutthroat Trout\, 15\,000 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -39,8 +39,8 @@ UID:WA-f9bb96962edd992b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 4\,000 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 4\,000 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -53,8 +53,8 @@ UID:WA-7fd99e1e0fb1035b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 3\,003 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 3\,003 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -67,8 +67,8 @@ UID:WA-fb509217432bd005@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 750 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 750 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -81,8 +81,8 @@ UID:WA-880c6a0792dd6f25@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 3\,000 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 3\,000 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -95,8 +95,8 @@ UID:WA-d3670809309b940b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 1\,732 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 1\,732 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -109,8 +109,8 @@ UID:WA-e9868792dcb13f42@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 2\,075 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 2\,075 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -123,8 +123,8 @@ UID:WA-fa3ef34b9e8f1ef8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 4\,025 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 4\,025 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -137,8 +137,8 @@ UID:WA-2611d24de6aef723@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260108
 DTEND;VALUE=DATE:20260109
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Cutthroat Trout\, 290 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Cutthroat Trout\, 290 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -151,8 +151,8 @@ UID:WA-1351586b2ddd36d2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Cutthroat Trout\, 159 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Cutthroat Trout\, 159 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -165,8 +165,8 @@ UID:WA-1a21b448ae5e175d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251229
 DTEND;VALUE=DATE:20251230
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Cutthroat Trout\, 274 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Cutthroat Trout\, 274 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/
@@ -179,8 +179,8 @@ UID:WA-b46dfebbbc96d526@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251125
 DTEND;VALUE=DATE:20251126
-SUMMARY:Stocked: LK ST CLAIR (THUR) (Rainbow Trout\, 1\,945 fish)
-LOCATION:LK ST CLAIR (THUR)\, Thurston\, Washington
+SUMMARY:Stocked: Lake Saint Clair (Rainbow Trout\, 1\,945 fish)
+LOCATION:Lake Saint Clair\, Thurston\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-st-clair-thur-thurston/

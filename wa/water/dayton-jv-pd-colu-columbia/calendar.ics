@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DAYTON JV PD (COLU) (Columbia\, WA) trout stocking
+X-WR-CALNAME:Dayton Jv Pond (Columbia\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-07e97adb28a5c35f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: DAYTON JV PD (COLU) (Rainbow Trout\, 562 fish)
-LOCATION:DAYTON JV PD (COLU)\, Columbia\, Washington
+SUMMARY:Stocked: Dayton Jv Pond (Rainbow Trout\, 562 fish)
+LOCATION:Dayton Jv Pond\, Columbia\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dayton-jv-pd-colu-columbia/
@@ -25,8 +25,8 @@ UID:WA-095c7d66bf49a8cf@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: DAYTON JV PD (COLU) (Rainbow Trout\, 100 fish)
-LOCATION:DAYTON JV PD (COLU)\, Columbia\, Washington
+SUMMARY:Stocked: Dayton Jv Pond (Rainbow Trout\, 100 fish)
+LOCATION:Dayton Jv Pond\, Columbia\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dayton-jv-pd-colu-columbia/
@@ -39,8 +39,8 @@ UID:WA-9e658fbc96bbea5c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
-SUMMARY:Stocked: DAYTON JV PD (COLU) (Rainbow Trout\, 500 fish)
-LOCATION:DAYTON JV PD (COLU)\, Columbia\, Washington
+SUMMARY:Stocked: Dayton Jv Pond (Rainbow Trout\, 500 fish)
+LOCATION:Dayton Jv Pond\, Columbia\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dayton-jv-pd-colu-columbia/
@@ -53,8 +53,8 @@ UID:WA-9e773ab04ef6191f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: DAYTON JV PD (COLU) (Rainbow Trout\, 600 fish)
-LOCATION:DAYTON JV PD (COLU)\, Columbia\, Washington
+SUMMARY:Stocked: Dayton Jv Pond (Rainbow Trout\, 600 fish)
+LOCATION:Dayton Jv Pond\, Columbia\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dayton-jv-pd-colu-columbia/
@@ -67,8 +67,8 @@ UID:WA-53e07ef09d4968e7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: DAYTON JV PD (COLU) (Rainbow Trout\, 25 fish)
-LOCATION:DAYTON JV PD (COLU)\, Columbia\, Washington
+SUMMARY:Stocked: Dayton Jv Pond (Rainbow Trout\, 25 fish)
+LOCATION:Dayton Jv Pond\, Columbia\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dayton-jv-pd-colu-columbia/

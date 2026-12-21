@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK ALICE (KING) (King\, WA) trout stocking
+X-WR-CALNAME:Lake Alice (King\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ac9f7512f0a16f43@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:Stocked: LK ALICE (KING) (Rainbow Trout\, 125 fish)
-LOCATION:LK ALICE (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Alice (Rainbow Trout\, 125 fish)
+LOCATION:Lake Alice\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-alice-king-king/
@@ -25,8 +25,8 @@ UID:WA-e9196acc8c94bbf7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-SUMMARY:Stocked: LK ALICE (KING) (Rainbow Trout\, 150 fish)
-LOCATION:LK ALICE (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Alice (Rainbow Trout\, 150 fish)
+LOCATION:Lake Alice\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-alice-king-king/
@@ -39,8 +39,8 @@ UID:WA-bc9b77ef17d4e8b8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
-SUMMARY:Stocked: LK ALICE (KING) (Rainbow Trout\, 470 fish)
-LOCATION:LK ALICE (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Alice (Rainbow Trout\, 470 fish)
+LOCATION:Lake Alice\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-alice-king-king/
@@ -53,8 +53,8 @@ UID:WA-1d612661e016f59a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
-SUMMARY:Stocked: LK ALICE (KING) (Rainbow Trout\, 540 fish)
-LOCATION:LK ALICE (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Alice (Rainbow Trout\, 540 fish)
+LOCATION:Lake Alice\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-alice-king-king/
@@ -67,8 +67,8 @@ UID:WA-efd021f325cd17b7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
-SUMMARY:Stocked: LK ALICE (KING) (Rainbow Trout\, 1\,085 fish)
-LOCATION:LK ALICE (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Alice (Rainbow Trout\, 1\,085 fish)
+LOCATION:Lake Alice\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-alice-king-king/
@@ -81,8 +81,8 @@ UID:WA-239d497a11645b77@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:Stocked: LK ALICE (KING) (Rainbow Trout\, 1\,193 fish)
-LOCATION:LK ALICE (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Alice (Rainbow Trout\, 1\,193 fish)
+LOCATION:Lake Alice\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-alice-king-king/
@@ -95,8 +95,8 @@ UID:WA-5f8295175b6e35c2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
-SUMMARY:Stocked: LK ALICE (KING) (Rainbow Trout\, 1\,000 fish)
-LOCATION:LK ALICE (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Alice (Rainbow Trout\, 1\,000 fish)
+LOCATION:Lake Alice\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-alice-king-king/

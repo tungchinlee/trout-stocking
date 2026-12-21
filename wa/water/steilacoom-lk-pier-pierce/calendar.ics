@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:STEILACOOM LK (PIER) (Pierce\, WA) trout stocking
+X-WR-CALNAME:Steilacoom Lake (Pierce\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-549f3b6f7c2fcb50@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:Stocked: STEILACOOM LK (PIER) (Rainbow Trout\, 3\,500 fish)
-LOCATION:STEILACOOM LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: Steilacoom Lake (Rainbow Trout\, 3\,500 fish)
+LOCATION:Steilacoom Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/steilacoom-lk-pier-pierce/
@@ -25,8 +25,8 @@ UID:WA-9b9828c7327a4ba1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
-SUMMARY:Stocked: STEILACOOM LK (PIER) (Rainbow Trout\, 4\,500 fish)
-LOCATION:STEILACOOM LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: Steilacoom Lake (Rainbow Trout\, 4\,500 fish)
+LOCATION:Steilacoom Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/steilacoom-lk-pier-pierce/
@@ -39,8 +39,8 @@ UID:WA-cfac25ce6deeeff2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: STEILACOOM LK (PIER) (Rainbow Trout\, 5\,004 fish)
-LOCATION:STEILACOOM LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: Steilacoom Lake (Rainbow Trout\, 5\,004 fish)
+LOCATION:Steilacoom Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/steilacoom-lk-pier-pierce/

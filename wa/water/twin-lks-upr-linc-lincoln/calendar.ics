@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:TWIN LKS UPR (LINC) (Lincoln\, WA) trout stocking
+X-WR-CALNAME:Upper Twin Lakes (Lincoln\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-77a7f9f81592b05f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
-SUMMARY:Stocked: TWIN LKS UPR (LINC) (Rainbow Trout\, 15\,000 fish)
-LOCATION:TWIN LKS UPR (LINC)\, Lincoln\, Washington
+SUMMARY:Stocked: Upper Twin Lakes (Rainbow Trout\, 15\,000 fish)
+LOCATION:Upper Twin Lakes\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/twin-lks-upr-linc-lincoln/
@@ -25,8 +25,8 @@ UID:WA-0a991b5203a088e0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260302
 DTEND;VALUE=DATE:20260303
-SUMMARY:Stocked: TWIN LKS UPR (LINC) (Rainbow Trout\, 5\,000 fish)
-LOCATION:TWIN LKS UPR (LINC)\, Lincoln\, Washington
+SUMMARY:Stocked: Upper Twin Lakes (Rainbow Trout\, 5\,000 fish)
+LOCATION:Upper Twin Lakes\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/twin-lks-upr-linc-lincoln/

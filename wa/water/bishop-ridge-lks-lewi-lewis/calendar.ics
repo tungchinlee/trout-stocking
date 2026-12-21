@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BISHOP RIDGE LKS (LEWI) (Lewis\, WA) trout stocking
+X-WR-CALNAME:Bishop Ridge Lakes (Lewis\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-09aaa61f542cac9f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
-SUMMARY:Stocked: BISHOP RIDGE LKS (LEWI) (Cutthroat Trout\, 100 fish)
-LOCATION:BISHOP RIDGE LKS (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Bishop Ridge Lakes (Cutthroat Trout\, 100 fish)
+LOCATION:Bishop Ridge Lakes\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/bishop-ridge-lks-lewi-lewis/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BUZZARD LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Buzzard Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-4ffcf803d44eea2f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
-SUMMARY:Stocked: BUZZARD LK (OKAN) (Rainbow Trout\, 1\,000 fish)
-LOCATION:BUZZARD LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Buzzard Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Buzzard Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/buzzard-lk-okan-okanogan/
@@ -25,8 +25,8 @@ UID:WA-c2db93e40d22ad7d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
-SUMMARY:Stocked: BUZZARD LK (OKAN) (Rainbow Trout\, 304 fish)
-LOCATION:BUZZARD LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Buzzard Lake (Rainbow Trout\, 304 fish)
+LOCATION:Buzzard Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/buzzard-lk-okan-okanogan/

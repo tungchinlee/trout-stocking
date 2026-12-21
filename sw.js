@@ -1,7 +1,7 @@
-// trout-stocking service worker, build 20261221065437
-const SHELL_CACHE = "shell-20261221065437";
+// trout-stocking service worker, build 20261221073702
+const SHELL_CACHE = "shell-20261221073702";
 const PAGE_CACHE = "pages-v1";
-const SHELL = ["/trout-stocking/", "/trout-stocking/offline/", "/trout-stocking/assets/style.css", "/trout-stocking/manifest.webmanifest", "/trout-stocking/assets/icon-192.png", "/trout-stocking/assets/icon-512.png"];
+const SHELL = ["/trout-stocking/", "/trout-stocking/offline/", "/trout-stocking/assets/app.css", "/trout-stocking/assets/app.js", "/trout-stocking/manifest.webmanifest", "/trout-stocking/assets/icon-192.png", "/trout-stocking/assets/icon-512.png", "/trout-stocking/assets/vendor/leaflet/leaflet.js", "/trout-stocking/assets/vendor/leaflet/leaflet.css", "/trout-stocking/assets/vendor/markercluster/leaflet.markercluster.js", "/trout-stocking/assets/vendor/markercluster/MarkerCluster.css"];
 const OFFLINE = "/trout-stocking/offline/";
 const MAX_PAGES = 30;
 
@@ -39,8 +39,9 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   const u = new URL(req.url);
   if (req.method !== "GET" || u.origin !== self.location.origin) return;
-  if (/\.(ics|xml|json)$/.test(u.pathname) && !u.pathname.endsWith(".webmanifest")) return;
-  if (req.mode === "navigate" || u.pathname.endsWith("/") || u.pathname.endsWith(".html")) {
+  // Map tiles are cross-origin and never cached here (tile.openstreetmap.org does not allow offline use).
+  if (/\.(ics|xml)$/.test(u.pathname) || u.pathname.endsWith("/health.json")) return;
+  if (req.mode === "navigate" || u.pathname.endsWith("/") || u.pathname.endsWith(".html") || u.pathname.includes("/map/")) {
     event.respondWith(networkFirst(req));
     return;
   }

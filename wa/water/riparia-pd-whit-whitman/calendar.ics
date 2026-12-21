@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:RIPARIA PD (WHIT) (Whitman\, WA) trout stocking
+X-WR-CALNAME:Riparia Pond (Whitman\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-61e4dd94663d5587@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260305
 DTEND;VALUE=DATE:20260306
-SUMMARY:Stocked: RIPARIA PD (WHIT) (Rainbow Trout\, 25 fish)
-LOCATION:RIPARIA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Riparia Pond (Rainbow Trout\, 25 fish)
+LOCATION:Riparia Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/riparia-pd-whit-whitman/
@@ -25,8 +25,8 @@ UID:WA-71aa5247ef44cce8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260305
 DTEND;VALUE=DATE:20260306
-SUMMARY:Stocked: RIPARIA PD (WHIT) (Rainbow Trout\, 550 fish)
-LOCATION:RIPARIA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Riparia Pond (Rainbow Trout\, 550 fish)
+LOCATION:Riparia Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/riparia-pd-whit-whitman/

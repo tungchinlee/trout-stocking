@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:POWERLINE PD (FRAN) (Franklin\, WA) trout stocking
+X-WR-CALNAME:Powerline Pond (Franklin\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-94475448ff8c3cf2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Stocked: POWERLINE PD (FRAN) (Rainbow Trout\, 800 fish)
-LOCATION:POWERLINE PD (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Powerline Pond (Rainbow Trout\, 800 fish)
+LOCATION:Powerline Pond\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/powerline-pd-fran-franklin/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:RATTLESNAKE LK (KING) (King\, WA) trout stocking
+X-WR-CALNAME:Rattlesnake Lake (King\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-acd45d61b28e5976@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:Stocked: RATTLESNAKE LK (KING) (Rainbow Trout\, 15\,610 fish)
-LOCATION:RATTLESNAKE LK (KING)\, King\, Washington
+SUMMARY:Stocked: Rattlesnake Lake (Rainbow Trout\, 15\,610 fish)
+LOCATION:Rattlesnake Lake\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rattlesnake-lk-king-king/
@@ -25,8 +25,8 @@ UID:WA-6212fc918f4cef1f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
-SUMMARY:Stocked: RATTLESNAKE LK (KING) (Rainbow Trout\, 2\,000 fish)
-LOCATION:RATTLESNAKE LK (KING)\, King\, Washington
+SUMMARY:Stocked: Rattlesnake Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Rattlesnake Lake\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rattlesnake-lk-king-king/

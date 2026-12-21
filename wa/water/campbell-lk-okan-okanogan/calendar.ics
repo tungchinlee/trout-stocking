@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CAMPBELL LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Campbell Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-61bd628d955f6a32@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: CAMPBELL LK (OKAN) (Rainbow Trout\, 2\,000 fish)
-LOCATION:CAMPBELL LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Campbell Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Campbell Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/campbell-lk-okan-okanogan/
@@ -25,8 +25,8 @@ UID:WA-477c03be2185c6bb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Stocked: CAMPBELL LK (OKAN) (Rainbow Trout\, 308 fish)
-LOCATION:CAMPBELL LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Campbell Lake (Rainbow Trout\, 308 fish)
+LOCATION:Campbell Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/campbell-lk-okan-okanogan/

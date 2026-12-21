@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:STAR LK (KING) (King\, WA) trout stocking
+X-WR-CALNAME:Star Lake (King\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-2874f8979fc8fa67@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
-SUMMARY:Stocked: STAR LK (KING) (Rainbow Trout\, 3\,000 fish)
-LOCATION:STAR LK (KING)\, King\, Washington
+SUMMARY:Stocked: Star Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Star Lake\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/star-lk-king-king/

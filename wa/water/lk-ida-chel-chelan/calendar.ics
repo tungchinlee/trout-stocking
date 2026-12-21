@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK IDA (CHEL) (Chelan\, WA) trout stocking
+X-WR-CALNAME:Lake Ida (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-7bb47bc5be0d5f17@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-SUMMARY:Stocked: LK IDA (CHEL) (Rainbow Trout\, 800 fish)
-LOCATION:LK IDA (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: Lake Ida (Rainbow Trout\, 800 fish)
+LOCATION:Lake Ida\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-ida-chel-chelan/

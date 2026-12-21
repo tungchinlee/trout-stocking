@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LOST LK (LEWI) (Lewis\, WA) trout stocking
+X-WR-CALNAME:Lost Lake (Lewis\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-e4a8b6268f0982fa@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:Stocked: LOST LK (LEWI) (Cutthroat Trout\, 630 fish)
-LOCATION:LOST LK (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lost Lake (Cutthroat Trout\, 630 fish)
+LOCATION:Lost Lake\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-lewi-lewis/

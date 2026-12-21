@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SWIFT POWER CANAL (SKAM) (Skamania\, WA) trout stocking
+X-WR-CALNAME:Swift Power Canal (Skamania\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-e6eb46e92c7d6970@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
-SUMMARY:Stocked: SWIFT POWER CANAL (SKAM) (Rainbow Trout\, 1\,400 fish)
-LOCATION:SWIFT POWER CANAL (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Swift Power Canal (Rainbow Trout\, 1\,400 fish)
+LOCATION:Swift Power Canal\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swift-power-canal-skam-skamania/
@@ -25,8 +25,8 @@ UID:WA-820912f9c9c8faf0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260608
 DTEND;VALUE=DATE:20260609
-SUMMARY:Stocked: SWIFT POWER CANAL (SKAM) (Rainbow Trout\, 2\,100 fish)
-LOCATION:SWIFT POWER CANAL (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Swift Power Canal (Rainbow Trout\, 2\,100 fish)
+LOCATION:Swift Power Canal\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swift-power-canal-skam-skamania/
@@ -39,8 +39,8 @@ UID:WA-77a82190eabd0dfd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: SWIFT POWER CANAL (SKAM) (Rainbow Trout\, 3\,500 fish)
-LOCATION:SWIFT POWER CANAL (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Swift Power Canal (Rainbow Trout\, 3\,500 fish)
+LOCATION:Swift Power Canal\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swift-power-canal-skam-skamania/
@@ -53,8 +53,8 @@ UID:WA-9d0e93f78d67a0b2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: SWIFT POWER CANAL (SKAM) (Rainbow Trout\, 3\,500 fish)
-LOCATION:SWIFT POWER CANAL (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Swift Power Canal (Rainbow Trout\, 3\,500 fish)
+LOCATION:Swift Power Canal\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swift-power-canal-skam-skamania/

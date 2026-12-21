@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK WAYHUT (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Lake Wayhut (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-97b63581d8dbcacf@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:Stocked: LK WAYHUT (SNOH) (Rainbow Trout\, 200 fish)
-LOCATION:LK WAYHUT (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Wayhut (Rainbow Trout\, 200 fish)
+LOCATION:Lake Wayhut\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-wayhut-snoh-snohomish/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:TEAL LK (JEFF) (Jefferson\, WA) trout stocking
+X-WR-CALNAME:Teal Lake (Jefferson\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-23acdd85d22b9373@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Stocked: TEAL LK (JEFF) (Cutthroat Trout\, 50 fish)
-LOCATION:TEAL LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Teal Lake (Cutthroat Trout\, 50 fish)
+LOCATION:Teal Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/teal-lk-jeff-jefferson/
@@ -25,8 +25,8 @@ UID:WA-6f7ce86f39e00a8c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
-SUMMARY:Stocked: TEAL LK (JEFF) (Rainbow Trout\, 150 fish)
-LOCATION:TEAL LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Teal Lake (Rainbow Trout\, 150 fish)
+LOCATION:Teal Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/teal-lk-jeff-jefferson/
@@ -39,8 +39,8 @@ UID:WA-c0f4cfe1dd1d4063@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: TEAL LK (JEFF) (Rainbow Trout\, 301 fish)
-LOCATION:TEAL LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Teal Lake (Rainbow Trout\, 301 fish)
+LOCATION:Teal Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/teal-lk-jeff-jefferson/
@@ -53,8 +53,8 @@ UID:WA-d894fa69c41ae746@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
-SUMMARY:Stocked: TEAL LK (JEFF) (Rainbow Trout\, 40 fish)
-LOCATION:TEAL LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Teal Lake (Rainbow Trout\, 40 fish)
+LOCATION:Teal Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/teal-lk-jeff-jefferson/
@@ -67,8 +67,8 @@ UID:WA-84cfafa82e421da6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251219
 DTEND;VALUE=DATE:20251220
-SUMMARY:Stocked: TEAL LK (JEFF) (Cutthroat Trout\, 50 fish)
-LOCATION:TEAL LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Teal Lake (Cutthroat Trout\, 50 fish)
+LOCATION:Teal Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/teal-lk-jeff-jefferson/

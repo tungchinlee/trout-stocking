@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SACHEEN LK (PEND) (Pend Oreille\, WA) trout stocking
+X-WR-CALNAME:Sacheen Lake (Pend Oreille\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-299c51ec50d0504e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Stocked: SACHEEN LK (PEND) (Eastern Brook Trout\, 200 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Eastern Brook Trout\, 200 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -25,8 +25,8 @@ UID:WA-b0e6e3d7eca7c82d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:Stocked: SACHEEN LK (PEND) (Rainbow Trout\, 10\,042 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Rainbow Trout\, 10\,042 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -39,8 +39,8 @@ UID:WA-3ec2613d73c6a0e8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:Stocked: SACHEEN LK (PEND) (Rainbow Trout\, 5\,958 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Rainbow Trout\, 5\,958 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -53,8 +53,8 @@ UID:WA-ab35f77b06fb8c08@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
-SUMMARY:Stocked: SACHEEN LK (PEND) (Tiger Trout\, 10\,005 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Tiger Trout\, 10\,005 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -67,8 +67,8 @@ UID:WA-9f6e28d1ec4ee0cd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: SACHEEN LK (PEND) (Eastern Brook Trout\, 11\,500 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Eastern Brook Trout\, 11\,500 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -81,8 +81,8 @@ UID:WA-04c7b0d1b52269da@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: SACHEEN LK (PEND) (Rainbow Trout\, 35\,000 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Rainbow Trout\, 35\,000 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -95,8 +95,8 @@ UID:WA-9b7f6da43709ddaf@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Stocked: SACHEEN LK (PEND) (Rainbow Trout\, 2\,850 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Rainbow Trout\, 2\,850 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -109,8 +109,8 @@ UID:WA-782ed930c99777d3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
-SUMMARY:Stocked: SACHEEN LK (PEND) (Rainbow Trout\, 5\,000 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Rainbow Trout\, 5\,000 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/
@@ -123,8 +123,8 @@ UID:WA-a2fbc5aaadfc8415@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251120
 DTEND;VALUE=DATE:20251121
-SUMMARY:Stocked: SACHEEN LK (PEND) (Eastern Brook Trout\, 200 fish)
-LOCATION:SACHEEN LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Sacheen Lake (Eastern Brook Trout\, 200 fish)
+LOCATION:Sacheen Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/sacheen-lk-pend-pend-oreille/

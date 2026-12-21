@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CAIN LK (WHAT) (Whatcom\, WA) trout stocking
+X-WR-CALNAME:Cain Lake (Whatcom\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ca4a44903a5bec14@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: CAIN LK (WHAT) (Rainbow Trout\, 4\,800 fish)
-LOCATION:CAIN LK (WHAT)\, Whatcom\, Washington
+SUMMARY:Stocked: Cain Lake (Rainbow Trout\, 4\,800 fish)
+LOCATION:Cain Lake\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/cain-lk-what-whatcom/
@@ -25,8 +25,8 @@ UID:WA-dd963fec8c0b44d0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: CAIN LK (WHAT) (Rainbow Trout\, 2\,100 fish)
-LOCATION:CAIN LK (WHAT)\, Whatcom\, Washington
+SUMMARY:Stocked: Cain Lake (Rainbow Trout\, 2\,100 fish)
+LOCATION:Cain Lake\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/cain-lk-what-whatcom/
@@ -39,8 +39,8 @@ UID:WA-b916818c771b416a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: CAIN LK (WHAT) (Rainbow Trout\, 1\,950 fish)
-LOCATION:CAIN LK (WHAT)\, Whatcom\, Washington
+SUMMARY:Stocked: Cain Lake (Rainbow Trout\, 1\,950 fish)
+LOCATION:Cain Lake\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/cain-lk-what-whatcom/

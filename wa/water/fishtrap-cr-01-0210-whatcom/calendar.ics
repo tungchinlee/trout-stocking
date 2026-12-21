@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FISHTRAP CR 01.0210 (Whatcom\, WA) trout stocking
+X-WR-CALNAME:Fishtrap Creek 01.0210 (Whatcom\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-a6fc33515af40b0c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
-SUMMARY:Stocked: FISHTRAP CR 01.0210 (Rainbow Trout\, 75 fish)
-LOCATION:FISHTRAP CR 01.0210\, Whatcom\, Washington
+SUMMARY:Stocked: Fishtrap Creek 01.0210 (Rainbow Trout\, 75 fish)
+LOCATION:Fishtrap Creek 01.0210\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-cr-01-0210-whatcom/
@@ -25,8 +25,8 @@ UID:WA-a539cdac1ff29467@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
-SUMMARY:Stocked: FISHTRAP CR 01.0210 (Rainbow Trout\, 1\,235 fish)
-LOCATION:FISHTRAP CR 01.0210\, Whatcom\, Washington
+SUMMARY:Stocked: Fishtrap Creek 01.0210 (Rainbow Trout\, 1\,235 fish)
+LOCATION:Fishtrap Creek 01.0210\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-cr-01-0210-whatcom/

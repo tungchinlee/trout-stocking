@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LELAND LK (JEFF) (Jefferson\, WA) trout stocking
+X-WR-CALNAME:Leland Lake (Jefferson\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-d1892bae4446b92a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Stocked: LELAND LK (JEFF) (Cutthroat Trout\, 150 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Cutthroat Trout\, 150 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -25,8 +25,8 @@ UID:WA-06cf3990c1af21dd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-SUMMARY:Stocked: LELAND LK (JEFF) (Rainbow Trout\, 438 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Rainbow Trout\, 438 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -39,8 +39,8 @@ UID:WA-2dfc1e9114a2d026@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
-SUMMARY:Stocked: LELAND LK (JEFF) (Cutthroat Trout\, 450 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Cutthroat Trout\, 450 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -53,8 +53,8 @@ UID:WA-ccfa99f700d134e2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
-SUMMARY:Stocked: LELAND LK (JEFF) (Rainbow Trout\, 1\,510 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Rainbow Trout\, 1\,510 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -67,8 +67,8 @@ UID:WA-dd2afda2610e4d1d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260521
 DTEND;VALUE=DATE:20260522
-SUMMARY:Stocked: LELAND LK (JEFF) (Rainbow Trout\, 2\,707 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Rainbow Trout\, 2\,707 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -81,8 +81,8 @@ UID:WA-e4ac1a14511a4df7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
-SUMMARY:Stocked: LELAND LK (JEFF) (Rainbow Trout\, 1\,560 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Rainbow Trout\, 1\,560 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -95,8 +95,8 @@ UID:WA-c06c8873888fb32f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: LELAND LK (JEFF) (Cutthroat Trout\, 1\,980 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Cutthroat Trout\, 1\,980 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -109,8 +109,8 @@ UID:WA-78774c77f4e4b408@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
-SUMMARY:Stocked: LELAND LK (JEFF) (Cutthroat Trout\, 150 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Cutthroat Trout\, 150 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/
@@ -123,8 +123,8 @@ UID:WA-53f370ec4c560181@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251124
 DTEND;VALUE=DATE:20251125
-SUMMARY:Stocked: LELAND LK (JEFF) (Rainbow Trout\, 901 fish)
-LOCATION:LELAND LK (JEFF)\, Jefferson\, Washington
+SUMMARY:Stocked: Leland Lake (Rainbow Trout\, 901 fish)
+LOCATION:Leland Lake\, Jefferson\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/leland-lk-jeff-jefferson/

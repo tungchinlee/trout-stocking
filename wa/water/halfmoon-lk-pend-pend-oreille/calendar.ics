@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:HALFMOON LK (PEND) (Pend Oreille\, WA) trout stocking
+X-WR-CALNAME:Halfmoon Lake (Pend Oreille\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-73f6a5ba910ed38b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
-SUMMARY:Stocked: HALFMOON LK (PEND) (Cutthroat Trout\, 1\,025 fish)
-LOCATION:HALFMOON LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Halfmoon Lake (Cutthroat Trout\, 1\,025 fish)
+LOCATION:Halfmoon Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/halfmoon-lk-pend-pend-oreille/

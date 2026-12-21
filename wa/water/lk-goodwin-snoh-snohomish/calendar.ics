@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK GOODWIN (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Lake Goodwin (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-08ae37b532038493@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Rainbow Trout\, 1\,050 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Rainbow Trout\, 1\,050 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/
@@ -25,8 +25,8 @@ UID:WA-05548beb556e1d46@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Rainbow Trout\, 7\,994 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Rainbow Trout\, 7\,994 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/
@@ -39,8 +39,8 @@ UID:WA-dad268126d16556d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Cutthroat Trout\, 4\,039 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Cutthroat Trout\, 4\,039 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/
@@ -53,8 +53,8 @@ UID:WA-569a4dac60febc8c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Rainbow Trout\, 19\,980 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Rainbow Trout\, 19\,980 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/
@@ -67,8 +67,8 @@ UID:WA-7af359ec220ccf01@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Cutthroat Trout\, 30\,000 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Cutthroat Trout\, 30\,000 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/
@@ -81,8 +81,8 @@ UID:WA-8486faebc352abd4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Rainbow Trout\, 30\,000 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Rainbow Trout\, 30\,000 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/
@@ -95,8 +95,8 @@ UID:WA-b429d4eb49ea7e9c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Rainbow Trout\, 3\,880 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Rainbow Trout\, 3\,880 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/
@@ -109,8 +109,8 @@ UID:WA-8919fdd64b4c9c20@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: LK GOODWIN (SNOH) (Rainbow Trout\, 1\,520 fish)
-LOCATION:LK GOODWIN (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Goodwin (Rainbow Trout\, 1\,520 fish)
+LOCATION:Lake Goodwin\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goodwin-snoh-snohomish/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SILVER LK (SNOH) T28 (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Silver Lake T28 (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-8428194e44dbe4a4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-SUMMARY:Stocked: SILVER LK (SNOH) T28 (Rainbow Trout\, 1\,275 fish)
-LOCATION:SILVER LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Silver Lake T28 (Rainbow Trout\, 1\,275 fish)
+LOCATION:Silver Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/silver-lk-snoh-t28-snohomish/
@@ -25,8 +25,8 @@ UID:WA-318ccc7b680c325b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
-SUMMARY:Stocked: SILVER LK (SNOH) T28 (Rainbow Trout\, 1\,275 fish)
-LOCATION:SILVER LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Silver Lake T28 (Rainbow Trout\, 1\,275 fish)
+LOCATION:Silver Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/silver-lk-snoh-t28-snohomish/
@@ -39,8 +39,8 @@ UID:WA-8f3d38abbca28e4e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
-SUMMARY:Stocked: SILVER LK (SNOH) T28 (Kokanee\, 20\,975 fish)
-LOCATION:SILVER LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Silver Lake T28 (Kokanee\, 20\,975 fish)
+LOCATION:Silver Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/silver-lk-snoh-t28-snohomish/
@@ -53,8 +53,8 @@ UID:WA-ee47a4bfeb83f60b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
-SUMMARY:Stocked: SILVER LK (SNOH) T28 (Rainbow Trout\, 1\,530 fish)
-LOCATION:SILVER LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Silver Lake T28 (Rainbow Trout\, 1\,530 fish)
+LOCATION:Silver Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/silver-lk-snoh-t28-snohomish/
@@ -67,8 +67,8 @@ UID:WA-3a89e3bd86453788@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
-SUMMARY:Stocked: SILVER LK (SNOH) T28 (Rainbow Trout\, 3\,000 fish)
-LOCATION:SILVER LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Silver Lake T28 (Rainbow Trout\, 3\,000 fish)
+LOCATION:Silver Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/silver-lk-snoh-t28-snohomish/
@@ -81,8 +81,8 @@ UID:WA-9e50f45626f9f837@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260324
 DTEND;VALUE=DATE:20260325
-SUMMARY:Stocked: SILVER LK (SNOH) T28 (Rainbow Trout\, 3\,000 fish)
-LOCATION:SILVER LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Silver Lake T28 (Rainbow Trout\, 3\,000 fish)
+LOCATION:Silver Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/silver-lk-snoh-t28-snohomish/

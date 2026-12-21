@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:VIC MEYERS LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Vic Meyers Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-89975af5b2f905eb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
-SUMMARY:Stocked: VIC MEYERS LK (GRAN) (Brown Trout\, 500 fish)
-LOCATION:VIC MEYERS LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Vic Meyers Lake (Brown Trout\, 500 fish)
+LOCATION:Vic Meyers Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/vic-meyers-lk-gran-grant/
@@ -25,8 +25,8 @@ UID:WA-d89033a8079e4565@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: VIC MEYERS LK (GRAN) (Rainbow Trout\, 2\,000 fish)
-LOCATION:VIC MEYERS LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Vic Meyers Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Vic Meyers Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/vic-meyers-lk-gran-grant/

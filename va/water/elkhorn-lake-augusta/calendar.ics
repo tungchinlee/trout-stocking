@@ -21,6 +21,20 @@ URL:https://tungchinlee.github.io/trout-stocking/va/water/elkhorn-lake-augu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:VA-6f8f3d1f89651bed@trout-stocking
+DTSTAMP:20261221T065430Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: Elkhorn Lake (Rainbow Trout\, Tiger Trout)
+LOCATION:Elkhorn Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ elkhorn-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/elkhorn-lake-augu
+ sta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:VA-be166b9aa10fc363@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420

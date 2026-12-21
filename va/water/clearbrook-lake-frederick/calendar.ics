@@ -36,6 +36,20 @@ URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:VA-8accd65cf3eb57f5@trout-stocking
+DTSTAMP:20261221T065430Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout)
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:VA-3c69b23d661b3af1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401

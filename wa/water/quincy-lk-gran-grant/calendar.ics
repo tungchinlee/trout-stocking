@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:QUINCY LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Quincy Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-42a362e4941ab8ab@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Stocked: QUINCY LK (GRAN) (Rainbow Trout\, 18\,050 fish)
-LOCATION:QUINCY LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Quincy Lake (Rainbow Trout\, 18\,050 fish)
+LOCATION:Quincy Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/quincy-lk-gran-grant/

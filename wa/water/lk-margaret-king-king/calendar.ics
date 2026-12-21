@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK MARGARET (KING) (King\, WA) trout stocking
+X-WR-CALNAME:Lake Margaret (King\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-1673f341f32c3876@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Stocked: LK MARGARET (KING) (Cutthroat Trout\, 12\,000 fish)
-LOCATION:LK MARGARET (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Margaret (Cutthroat Trout\, 12\,000 fish)
+LOCATION:Lake Margaret\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-margaret-king-king/
@@ -25,8 +25,8 @@ UID:WA-638373806c956171@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
-SUMMARY:Stocked: LK MARGARET (KING) (Rainbow Trout\, 4\,300 fish)
-LOCATION:LK MARGARET (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Margaret (Rainbow Trout\, 4\,300 fish)
+LOCATION:Lake Margaret\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-margaret-king-king/
@@ -39,8 +39,8 @@ UID:WA-acb864a7f7b2b0d0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251203
 DTEND;VALUE=DATE:20251204
-SUMMARY:Stocked: LK MARGARET (KING) (Cutthroat Trout\, 9\,173 fish)
-LOCATION:LK MARGARET (KING)\, King\, Washington
+SUMMARY:Stocked: Lake Margaret (Cutthroat Trout\, 9\,173 fish)
+LOCATION:Lake Margaret\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-margaret-king-king/

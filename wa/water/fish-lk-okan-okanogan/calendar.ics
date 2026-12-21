@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FISH LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Fish Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-65486ea63a74c435@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
-SUMMARY:Stocked: FISH LK (OKAN) (Rainbow Trout\, 15\,012 fish)
-LOCATION:FISH LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Fish Lake (Rainbow Trout\, 15\,012 fish)
+LOCATION:Fish Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fish-lk-okan-okanogan/
@@ -25,8 +25,8 @@ UID:WA-a6a4fca98a7ffb25@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: FISH LK (OKAN) (Rainbow Trout\, 150 fish)
-LOCATION:FISH LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Fish Lake (Rainbow Trout\, 150 fish)
+LOCATION:Fish Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fish-lk-okan-okanogan/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CARNEY LK (PIER/KITS) (Pierce\, WA) trout stocking
+X-WR-CALNAME:Carney Lake (Pierce\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-5b931c45609c2305@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
-SUMMARY:Stocked: CARNEY LK (PIER/KITS) (Rainbow Trout\, 1\,810 fish)
-LOCATION:CARNEY LK (PIER/KITS)\, Pierce\, Washington
+SUMMARY:Stocked: Carney Lake (Rainbow Trout\, 1\,810 fish)
+LOCATION:Carney Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/carney-lk-pier-kits-pierce/
@@ -25,8 +25,8 @@ UID:WA-0a6dc48dbee2ccc6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
-SUMMARY:Stocked: CARNEY LK (PIER/KITS) (Rainbow Trout\, 2\,000 fish)
-LOCATION:CARNEY LK (PIER/KITS)\, Pierce\, Washington
+SUMMARY:Stocked: Carney Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Carney Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/carney-lk-pier-kits-pierce/

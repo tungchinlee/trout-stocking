@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ORTING SOLDIERS HM (PIER) (Pierce\, WA) trout stocking
+X-WR-CALNAME:Orting Soldiers Hm (Pierce\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-cb46078e332fd47b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: ORTING SOLDIERS HM (PIER) (Rainbow Trout\, 500 fish)
-LOCATION:ORTING SOLDIERS HM (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: Orting Soldiers Hm (Rainbow Trout\, 500 fish)
+LOCATION:Orting Soldiers Hm\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/orting-soldiers-hm-pier-pierce/

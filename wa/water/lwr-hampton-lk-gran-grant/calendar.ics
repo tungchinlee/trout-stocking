@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LWR HAMPTON LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Lower Hampton Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-0947c706612b6215@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
-SUMMARY:Stocked: LWR HAMPTON LK (GRAN) (Rainbow Trout\, 4\,047 fish)
-LOCATION:LWR HAMPTON LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Lower Hampton Lake (Rainbow Trout\, 4\,047 fish)
+LOCATION:Lower Hampton Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lwr-hampton-lk-gran-grant/
@@ -25,8 +25,8 @@ UID:WA-7614b516b0cef93a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
-SUMMARY:Stocked: LWR HAMPTON LK (GRAN) (Rainbow Trout\, 3\,800 fish)
-LOCATION:LWR HAMPTON LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Lower Hampton Lake (Rainbow Trout\, 3\,800 fish)
+LOCATION:Lower Hampton Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lwr-hampton-lk-gran-grant/

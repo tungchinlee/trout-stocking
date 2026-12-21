@@ -20,4 +20,32 @@ URL:https://tungchinlee.github.io/trout-stocking/va/water/slate-lick-lake-r
  ockingham/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:VA-367c8c0f79c731de@trout-stocking
+DTSTAMP:20261221T065430Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: Slate Lick Lake (Brook Trout)
+LOCATION:Slate Lick Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ slate-lick-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/slate-lick-lake-r
+ ockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-3d6b8b8ad7a552a6@trout-stocking
+DTSTAMP:20261221T065430Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:Stocked: Slate Lick Lake (Brook Trout)
+LOCATION:Slate Lick Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ slate-lick-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/slate-lick-lake-r
+ ockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

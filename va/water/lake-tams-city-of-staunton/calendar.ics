@@ -7,6 +7,20 @@ X-WR-CALNAME:Lake Tams (City of Staunton\, VA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:VA-3c0c9b5180297c25@trout-stocking
+DTSTAMP:20261221T065430Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Stocked: Lake Tams (Rainbow Trout)
+LOCATION:Lake Tams\, City of Staunton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ lake-tams-city-of-staunton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/lake-tams-city-of
+ -staunton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:VA-fab34f627e462b50@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260309

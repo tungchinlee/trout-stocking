@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:GOOSE LK UPR (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Upper Goose Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-fc05838a09bc5f09@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
-SUMMARY:Stocked: GOOSE LK UPR (GRAN) (Rainbow Trout\, 29\,000 fish)
-LOCATION:GOOSE LK UPR (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Upper Goose Lake (Rainbow Trout\, 29\,000 fish)
+LOCATION:Upper Goose Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/goose-lk-upr-gran-grant/

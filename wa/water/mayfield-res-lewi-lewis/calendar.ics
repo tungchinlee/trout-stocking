@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MAYFIELD RES (LEWI) (Lewis\, WA) trout stocking
+X-WR-CALNAME:Mayfield Reservoir (Lewis\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-4fede469aeebd660@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,220 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,220 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -25,8 +25,8 @@ UID:WA-d0a9126cef0ae249@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,320 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,320 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -39,8 +39,8 @@ UID:WA-c1b1c3ad1b8e39c5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,520 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,520 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -53,8 +53,8 @@ UID:WA-36e49d1246a779dc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 1\,534 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 1\,534 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -67,8 +67,8 @@ UID:WA-c4f8333dd37c04a6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 971 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 971 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -81,8 +81,8 @@ UID:WA-86f27e59d84fc374@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,660 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,660 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -95,8 +95,8 @@ UID:WA-4bedd8c7a5a93d12@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,800 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,800 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -109,8 +109,8 @@ UID:WA-dcc08a745482d362@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,500 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,500 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -123,8 +123,8 @@ UID:WA-396d0ef7f68cdaf3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,500 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,500 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -137,8 +137,8 @@ UID:WA-c5cdd8b223ae8a48@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260708
 DTEND;VALUE=DATE:20260709
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 3\,120 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 3\,120 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -151,8 +151,8 @@ UID:WA-29160d0d274caaac@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 3\,320 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 3\,320 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -165,8 +165,8 @@ UID:WA-837a4ed5a429a1e6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 2\,980 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 2\,980 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -179,8 +179,8 @@ UID:WA-dbe81ba6950fc01a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 3\,560 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 3\,560 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -193,8 +193,8 @@ UID:WA-51079758bf1df0bc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 1\,764 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 1\,764 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -207,8 +207,8 @@ UID:WA-103a6d52a2d406cd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 1\,900 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 1\,900 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -221,8 +221,8 @@ UID:WA-af6ea537401cf31a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 1\,872 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 1\,872 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -235,8 +235,8 @@ UID:WA-3b7c6c6425ba47d7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 1\,860 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 1\,860 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -249,8 +249,8 @@ UID:WA-38269a08022ec932@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 4\,860 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 4\,860 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -263,8 +263,8 @@ UID:WA-3bbde5e2491b8763@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 5\,940 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 5\,940 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -277,8 +277,8 @@ UID:WA-bcb801aa291c1ca0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260521
 DTEND;VALUE=DATE:20260522
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 5\,400 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 5\,400 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -291,8 +291,8 @@ UID:WA-9954f0209f921e21@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 4\,800 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 4\,800 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -305,8 +305,8 @@ UID:WA-28a46edd6d6dd8a4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 5\,200 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 5\,200 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/
@@ -319,8 +319,8 @@ UID:WA-04e05395b8a3927a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:Stocked: MAYFIELD RES (LEWI) (Rainbow Trout\, 5\,400 fish)
-LOCATION:MAYFIELD RES (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Mayfield Reservoir (Rainbow Trout\, 5\,400 fish)
+LOCATION:Mayfield Reservoir\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mayfield-res-lewi-lewis/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MIG LK (KING) (King\, WA) trout stocking
+X-WR-CALNAME:Mig Lake (King\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-112ef39be770cb81@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
-SUMMARY:Stocked: MIG LK (KING) (Rainbow Trout\, 50 fish)
-LOCATION:MIG LK (KING)\, King\, Washington
+SUMMARY:Stocked: Mig Lake (Rainbow Trout\, 50 fish)
+LOCATION:Mig Lake\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mig-lk-king-king/

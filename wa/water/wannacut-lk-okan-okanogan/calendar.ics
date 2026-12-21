@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WANNACUT LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Wannacut Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-8d6c21d1a24750f3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Stocked: WANNACUT LK (OKAN) (Rainbow Trout\, 1\,335 fish)
-LOCATION:WANNACUT LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Wannacut Lake (Rainbow Trout\, 1\,335 fish)
+LOCATION:Wannacut Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wannacut-lk-okan-okanogan/
@@ -25,8 +25,8 @@ UID:WA-6634328a790d81de@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Stocked: WANNACUT LK (OKAN) (Rainbow Trout\, 50\,000 fish)
-LOCATION:WANNACUT LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Wannacut Lake (Rainbow Trout\, 50\,000 fish)
+LOCATION:Wannacut Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/wannacut-lk-okan-okanogan/

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:NANEUM PD (KITT) (Kittitas\, WA) trout stocking
+X-WR-CALNAME:Naneum Pond (Kittitas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-62888a2936988394@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: NANEUM PD (KITT) (Rainbow Trout\, 1\,200 fish)
-LOCATION:NANEUM PD (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Naneum Pond (Rainbow Trout\, 1\,200 fish)
+LOCATION:Naneum Pond\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/naneum-pd-kitt-kittitas/
@@ -25,8 +25,8 @@ UID:WA-417d4cb2460e020a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: NANEUM PD (KITT) (Rainbow Trout\, 200 fish)
-LOCATION:NANEUM PD (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Naneum Pond (Rainbow Trout\, 200 fish)
+LOCATION:Naneum Pond\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/naneum-pd-kitt-kittitas/
@@ -39,8 +39,8 @@ UID:WA-17ae2226f459c0bd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: NANEUM PD (KITT) (Rainbow Trout\, 1\,400 fish)
-LOCATION:NANEUM PD (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Naneum Pond (Rainbow Trout\, 1\,400 fish)
+LOCATION:Naneum Pond\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/naneum-pd-kitt-kittitas/

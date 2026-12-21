@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:NACHES SPORTSMANS PD (YAKI) (Yakima\, WA) trout stocking
+X-WR-CALNAME:Naches Sportsmans Pond (Yakima\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-370d680055c8759c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:Stocked: NACHES SPORTSMANS PD (YAKI) (Rainbow Trout\, 200 fish)
-LOCATION:NACHES SPORTSMANS PD (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Naches Sportsmans Pond (Rainbow Trout\, 200 fish)
+LOCATION:Naches Sportsmans Pond\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/naches-sportsmans-pd-yaki-yakima/

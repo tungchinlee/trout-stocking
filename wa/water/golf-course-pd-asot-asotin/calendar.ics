@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:GOLF COURSE PD (ASOT) (Asotin\, WA) trout stocking
+X-WR-CALNAME:Golf Course Pond (Asotin\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-619c02841bc7bf9c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 495 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 495 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/
@@ -25,8 +25,8 @@ UID:WA-b643c7b87cd669bd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 2\,550 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 2\,550 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/
@@ -39,8 +39,8 @@ UID:WA-06ffc56894bd8b49@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 100 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 100 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/
@@ -53,8 +53,8 @@ UID:WA-3b0a0bcef8ebe865@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 2\,550 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 2\,550 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/
@@ -67,8 +67,8 @@ UID:WA-43b95d96993e6037@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 2\,550 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 2\,550 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/
@@ -81,8 +81,8 @@ UID:WA-364613ea1448e1ff@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 200 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 200 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/
@@ -95,8 +95,8 @@ UID:WA-f5213fc055e1a903@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 2\,080 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 2\,080 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/
@@ -109,8 +109,8 @@ UID:WA-8948e8dff97ca704@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260217
 DTEND;VALUE=DATE:20260218
-SUMMARY:Stocked: GOLF COURSE PD (ASOT) (Rainbow Trout\, 3\,100 fish)
-LOCATION:GOLF COURSE PD (ASOT)\, Asotin\, Washington
+SUMMARY:Stocked: Golf Course Pond (Rainbow Trout\, 3\,100 fish)
+LOCATION:Golf Course Pond\, Asotin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/golf-course-pd-asot-asotin/

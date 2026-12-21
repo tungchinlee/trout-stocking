@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LOST LK (SNOH) T28 (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Lost Lake T28 (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-6bb129e1c232c1f2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:Stocked: LOST LK (SNOH) T28 (Cutthroat Trout\, 3\,160 fish)
-LOCATION:LOST LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Lost Lake T28 (Cutthroat Trout\, 3\,160 fish)
+LOCATION:Lost Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-snoh-t28-snohomish/
@@ -25,8 +25,8 @@ UID:WA-bdd78ca5b1ec9076@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:Stocked: LOST LK (SNOH) T28 (Rainbow Trout\, 540 fish)
-LOCATION:LOST LK (SNOH) T28\, Snohomish\, Washington
+SUMMARY:Stocked: Lost Lake T28 (Rainbow Trout\, 540 fish)
+LOCATION:Lost Lake T28\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-snoh-t28-snohomish/

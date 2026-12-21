@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:TROUT LK (KING) T21 (King\, WA) trout stocking
+X-WR-CALNAME:Trout Lake T21 (King\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-9caca90aeb71b355@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
-SUMMARY:Stocked: TROUT LK (KING) T21 (Rainbow Trout\, 1\,620 fish)
-LOCATION:TROUT LK (KING) T21\, King\, Washington
+SUMMARY:Stocked: Trout Lake T21 (Rainbow Trout\, 1\,620 fish)
+LOCATION:Trout Lake T21\, King\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/trout-lk-king-t21-king/

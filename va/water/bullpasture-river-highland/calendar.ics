@@ -21,6 +21,20 @@ URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:VA-774a5050632a17d4@trout-stocking
+DTSTAMP:20261221T065430Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Bullpasture River (Rainbow Trout\, Brown Trout)
+LOCATION:Bullpasture River\, Highland County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-highland/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -highland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:VA-6f46a8bcd1150cb3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421

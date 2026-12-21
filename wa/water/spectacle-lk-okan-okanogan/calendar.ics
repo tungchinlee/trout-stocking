@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SPECTACLE LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Spectacle Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-be356363a04ccc5c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Kokanee\, 6\,780 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Kokanee\, 6\,780 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -25,8 +25,8 @@ UID:WA-ed67fe5750818452@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Kokanee\, 11\,709 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Kokanee\, 11\,709 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -39,8 +39,8 @@ UID:WA-23f192357e09ddea@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Kokanee\, 6\,494 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Kokanee\, 6\,494 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -53,8 +53,8 @@ UID:WA-d70ee73934591209@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Tiger Trout\, 635 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Tiger Trout\, 635 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -67,8 +67,8 @@ UID:WA-ae901d13e2b618d4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Tiger Trout\, 783 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Tiger Trout\, 783 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -81,8 +81,8 @@ UID:WA-5775873be0b2bbbe@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Rainbow Trout\, 733 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Rainbow Trout\, 733 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -95,8 +95,8 @@ UID:WA-05f4abbeb71be4d9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Tiger Trout\, 780 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Tiger Trout\, 780 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -109,8 +109,8 @@ UID:WA-a481af63a894efcd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Tiger Trout\, 779 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Tiger Trout\, 779 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -123,8 +123,8 @@ UID:WA-fea0322589a15b32@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Tiger Trout\, 785 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Tiger Trout\, 785 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -137,8 +137,8 @@ UID:WA-4d37df9a8242d2d1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Tiger Trout\, 625 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Tiger Trout\, 625 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/
@@ -151,8 +151,8 @@ UID:WA-b0ea4e0e7b7ef669@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
-SUMMARY:Stocked: SPECTACLE LK (OKAN) (Tiger Trout\, 777 fish)
-LOCATION:SPECTACLE LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Spectacle Lake (Tiger Trout\, 777 fish)
+LOCATION:Spectacle Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/spectacle-lk-okan-okanogan/

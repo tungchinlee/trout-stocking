@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DAVIS LK (PEND) (Pend Oreille\, WA) trout stocking
+X-WR-CALNAME:Davis Lake (Pend Oreille\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-245246cd954cd003@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
-SUMMARY:Stocked: DAVIS LK (PEND) (Kokanee\, 10\,140 fish)
-LOCATION:DAVIS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Davis Lake (Kokanee\, 10\,140 fish)
+LOCATION:Davis Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-pend-pend-oreille/
@@ -25,8 +25,8 @@ UID:WA-212764a630410d45@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
-SUMMARY:Stocked: DAVIS LK (PEND) (Cutthroat Trout\, 1\,750 fish)
-LOCATION:DAVIS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Davis Lake (Cutthroat Trout\, 1\,750 fish)
+LOCATION:Davis Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-pend-pend-oreille/
@@ -39,8 +39,8 @@ UID:WA-d934b3da66be6e54@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
-SUMMARY:Stocked: DAVIS LK (PEND) (Cutthroat Trout\, 12\,100 fish)
-LOCATION:DAVIS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Davis Lake (Cutthroat Trout\, 12\,100 fish)
+LOCATION:Davis Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-pend-pend-oreille/
@@ -53,8 +53,8 @@ UID:WA-5275e81c97d06143@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260305
 DTEND;VALUE=DATE:20260306
-SUMMARY:Stocked: DAVIS LK (PEND) (Rainbow Trout\, 1\,606 fish)
-LOCATION:DAVIS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Davis Lake (Rainbow Trout\, 1\,606 fish)
+LOCATION:Davis Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-pend-pend-oreille/
@@ -67,8 +67,8 @@ UID:WA-8fc6b8e300304a0c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260305
 DTEND;VALUE=DATE:20260306
-SUMMARY:Stocked: DAVIS LK (PEND) (Rainbow Trout\, 317 fish)
-LOCATION:DAVIS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Davis Lake (Rainbow Trout\, 317 fish)
+LOCATION:Davis Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-pend-pend-oreille/
@@ -81,8 +81,8 @@ UID:WA-77bae3abdb6efedf@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
-SUMMARY:Stocked: DAVIS LK (PEND) (Rainbow Trout\, 10\,077 fish)
-LOCATION:DAVIS LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Davis Lake (Rainbow Trout\, 10\,077 fish)
+LOCATION:Davis Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-pend-pend-oreille/

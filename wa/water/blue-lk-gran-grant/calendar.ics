@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BLUE LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Blue Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ad1e2c510de8db3f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
-SUMMARY:Stocked: BLUE LK (GRAN) (Rainbow Trout\, 53\,000 fish)
-LOCATION:BLUE LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Blue Lake (Rainbow Trout\, 53\,000 fish)
+LOCATION:Blue Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-gran-grant/
@@ -25,8 +25,8 @@ UID:WA-d76f17c0f3f48096@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: BLUE LK (GRAN) (Brown Trout\, 7\,500 fish)
-LOCATION:BLUE LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Blue Lake (Brown Trout\, 7\,500 fish)
+LOCATION:Blue Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-gran-grant/
@@ -39,8 +39,8 @@ UID:WA-1d82c41cfc53b136@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: BLUE LK (GRAN) (Tiger Trout\, 5\,500 fish)
-LOCATION:BLUE LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Blue Lake (Tiger Trout\, 5\,500 fish)
+LOCATION:Blue Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/blue-lk-gran-grant/

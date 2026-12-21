@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Z LK (LINC) (Lincoln\, WA) trout stocking
+X-WR-CALNAME:Z Lake (Lincoln\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-134e458917f76c18@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
-SUMMARY:Stocked: Z LK (LINC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:Z LK (LINC)\, Lincoln\, Washington
+SUMMARY:Stocked: Z Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Z Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/z-lk-linc-lincoln/

@@ -7,6 +7,20 @@ X-WR-CALNAME:Hearthstone Lake (Augusta County\, VA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:VA-d7d07e6a409525ad@trout-stocking
+DTSTAMP:20261221T065430Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Stocked: Hearthstone Lake (Rainbow Trout)
+LOCATION:Hearthstone Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hearthstone-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hearthstone-lake-
+ augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:VA-685b6d9c885a5c10@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260319

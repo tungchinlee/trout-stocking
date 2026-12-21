@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BATTLE GROUND LK (CLAR) (Clark\, WA) trout stocking
+X-WR-CALNAME:Battle Ground Lake (Clark\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b0e49f53e5069ac4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 1\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -25,8 +25,8 @@ UID:WA-05e6794dbb37dd30@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 2\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -39,8 +39,8 @@ UID:WA-e138e9dc652a3af2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 1\,080 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 1\,080 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -53,8 +53,8 @@ UID:WA-060ec0c8b13bd301@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 1\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -67,8 +67,8 @@ UID:WA-09ca9de66bbbe3d3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 4\,500 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 4\,500 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -81,8 +81,8 @@ UID:WA-f8bc7a83db071270@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 3\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -95,8 +95,8 @@ UID:WA-e98a8a3bc1307d36@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 1\,500 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 1\,500 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -109,8 +109,8 @@ UID:WA-7d95d7fa8ba9ce25@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 1\,500 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 1\,500 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -123,8 +123,8 @@ UID:WA-110d5c8967248cbc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 3\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -137,8 +137,8 @@ UID:WA-c195ff6624983ee9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 1\,500 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 1\,500 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -151,8 +151,8 @@ UID:WA-2821465f82a00a39@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 1\,500 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 1\,500 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -165,8 +165,8 @@ UID:WA-38aad376257c25f2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 2\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -179,8 +179,8 @@ UID:WA-d3603d7c48181d8d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260211
 DTEND;VALUE=DATE:20260212
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 2\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -193,8 +193,8 @@ UID:WA-024edaab2fc28fc2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260127
 DTEND;VALUE=DATE:20260128
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 2\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -207,8 +207,8 @@ UID:WA-0668b1b31eb833c8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 2\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -221,8 +221,8 @@ UID:WA-03c7b7544a4f08d5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 3\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -235,8 +235,8 @@ UID:WA-9764947aa61fa005@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251219
 DTEND;VALUE=DATE:20251220
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 75 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 75 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -249,8 +249,8 @@ UID:WA-62afb15333104261@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251219
 DTEND;VALUE=DATE:20251220
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 125 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 125 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -263,8 +263,8 @@ UID:WA-4bf6636590dd741d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251208
 DTEND;VALUE=DATE:20251209
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 2\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/
@@ -277,8 +277,8 @@ UID:WA-9b86141b88b91878@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251121
 DTEND;VALUE=DATE:20251122
-SUMMARY:Stocked: BATTLE GROUND LK (CLAR) (Rainbow Trout\, 2\,000 fish)
-LOCATION:BATTLE GROUND LK (CLAR)\, Clark\, Washington
+SUMMARY:Stocked: Battle Ground Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Battle Ground Lake\, Clark\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/battle-ground-lk-clar-clark/

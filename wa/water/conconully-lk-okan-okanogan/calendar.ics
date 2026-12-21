@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CONCONULLY LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Conconully Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-335f6527eca65690@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Kokanee\, 6\,215 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Kokanee\, 6\,215 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -25,8 +25,8 @@ UID:WA-cf153f2bcc80f6f1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Kokanee\, 11\,837 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Kokanee\, 11\,837 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -39,8 +39,8 @@ UID:WA-a5bf2158254c8f47@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Kokanee\, 10\,611 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Kokanee\, 10\,611 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -53,8 +53,8 @@ UID:WA-42ac0141513e1a3d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Kokanee\, 11\,337 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Kokanee\, 11\,337 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -67,8 +67,8 @@ UID:WA-134a34b1d3ec21af@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Rainbow Trout\, 3\,190 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Rainbow Trout\, 3\,190 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -81,8 +81,8 @@ UID:WA-50832530904ffa98@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Rainbow Trout\, 6\,810 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Rainbow Trout\, 6\,810 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -95,8 +95,8 @@ UID:WA-952a5fd431c7fe92@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Rainbow Trout\, 830 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Rainbow Trout\, 830 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -109,8 +109,8 @@ UID:WA-dbbafd788df3b27a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Rainbow Trout\, 850 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Rainbow Trout\, 850 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -123,8 +123,8 @@ UID:WA-31993ad9a637ac3c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Rainbow Trout\, 1\,700 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Rainbow Trout\, 1\,700 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/
@@ -137,8 +137,8 @@ UID:WA-ee52c69a7a6a4d0c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:Stocked: CONCONULLY LK (OKAN) (Rainbow Trout\, 1\,840 fish)
-LOCATION:CONCONULLY LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conconully Lake (Rainbow Trout\, 1\,840 fish)
+LOCATION:Conconully Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conconully-lk-okan-okanogan/

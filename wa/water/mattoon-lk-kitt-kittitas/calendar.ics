@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MATTOON LK (KITT) (Kittitas\, WA) trout stocking
+X-WR-CALNAME:Mattoon Lake (Kittitas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-157d4af304b2998e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-SUMMARY:Stocked: MATTOON LK (KITT) (Rainbow Trout\, 102 fish)
-LOCATION:MATTOON LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Mattoon Lake (Rainbow Trout\, 102 fish)
+LOCATION:Mattoon Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mattoon-lk-kitt-kittitas/
@@ -25,8 +25,8 @@ UID:WA-4433922cbee29c0a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-SUMMARY:Stocked: MATTOON LK (KITT) (Rainbow Trout\, 48 fish)
-LOCATION:MATTOON LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Mattoon Lake (Rainbow Trout\, 48 fish)
+LOCATION:Mattoon Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mattoon-lk-kitt-kittitas/
@@ -39,8 +39,8 @@ UID:WA-0690f85946d02720@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: MATTOON LK (KITT) (Rainbow Trout\, 3\,240 fish)
-LOCATION:MATTOON LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Mattoon Lake (Rainbow Trout\, 3\,240 fish)
+LOCATION:Mattoon Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mattoon-lk-kitt-kittitas/
@@ -53,8 +53,8 @@ UID:WA-09aa6a765e2fc12d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:Stocked: MATTOON LK (KITT) (Rainbow Trout\, 3\,080 fish)
-LOCATION:MATTOON LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Mattoon Lake (Rainbow Trout\, 3\,080 fish)
+LOCATION:Mattoon Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mattoon-lk-kitt-kittitas/
@@ -67,8 +67,8 @@ UID:WA-eb467bf15143b6a5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: MATTOON LK (KITT) (Rainbow Trout\, 1\,610 fish)
-LOCATION:MATTOON LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Mattoon Lake (Rainbow Trout\, 1\,610 fish)
+LOCATION:Mattoon Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mattoon-lk-kitt-kittitas/
@@ -81,8 +81,8 @@ UID:WA-8d1bdf6d711fbed8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
-SUMMARY:Stocked: MATTOON LK (KITT) (Rainbow Trout\, 320 fish)
-LOCATION:MATTOON LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Mattoon Lake (Rainbow Trout\, 320 fish)
+LOCATION:Mattoon Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mattoon-lk-kitt-kittitas/
@@ -95,8 +95,8 @@ UID:WA-439cd106186c4fc5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
-SUMMARY:Stocked: MATTOON LK (KITT) (Rainbow Trout\, 3\,105 fish)
-LOCATION:MATTOON LK (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Mattoon Lake (Rainbow Trout\, 3\,105 fish)
+LOCATION:Mattoon Lake\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mattoon-lk-kitt-kittitas/

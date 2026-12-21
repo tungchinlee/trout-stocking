@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PILLAR LK (YAKI) (Yakima\, WA) trout stocking
+X-WR-CALNAME:Pillar Lake (Yakima\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ad6bba7c6681bea6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
-SUMMARY:Stocked: PILLAR LK (YAKI) (Cutthroat Trout\, 490 fish)
-LOCATION:PILLAR LK (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Pillar Lake (Cutthroat Trout\, 490 fish)
+LOCATION:Pillar Lake\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/pillar-lk-yaki-yakima/

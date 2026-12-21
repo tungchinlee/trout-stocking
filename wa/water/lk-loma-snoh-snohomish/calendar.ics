@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK LOMA (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Lake Loma (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-5e7e9eef5fb7611f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
-SUMMARY:Stocked: LK LOMA (SNOH) (Rainbow Trout\, 1\,404 fish)
-LOCATION:LK LOMA (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Lake Loma (Rainbow Trout\, 1\,404 fish)
+LOCATION:Lake Loma\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-loma-snoh-snohomish/

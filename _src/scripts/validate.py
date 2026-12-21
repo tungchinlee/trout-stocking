@@ -30,6 +30,10 @@ class _Links(HTMLParser):
         self.ext_scripts: list[str] = []
         self.jsonld: list[str] = []
         self._ld = None
+        self.inline_js = 0
+        self.style_attrs = 0
+        self.csp = None
+        self._js = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -41,6 +45,12 @@ class _Links(HTMLParser):
                 self.ext_scripts.append(a["src"])
         if tag == "form":
             self.forms += 1
+        if "style" in a:
+            self.style_attrs += 1
+        if tag == "meta" and (a.get("http-equiv") or "").lower() == "content-security-policy":
+            self.csp = a.get("content")
+        if tag == "script" and not a.get("src") and a.get("type") != "application/ld+json":
+            self.inline_js += 1
         if tag == "script" and a.get("type") == "application/ld+json":
             self._ld = ""
 
@@ -90,8 +100,19 @@ def check_html(out: Path, errors: list[str]) -> int:
         rel = page.relative_to(out)
         if p.forms:
             errors.append(f"{rel}: contains a <form>")
-        if p.ext_scripts:
-            errors.append(f"{rel}: loads scripts/iframes {p.ext_scripts[:3]}")
+        foreign = [x for x in p.ext_scripts if not x.startswith(config.BASE_PATH + "/assets/")]
+        if foreign:
+            errors.append(f"{rel}: loads third-party scripts/iframes {foreign[:3]}")
+        if p.inline_js:
+            errors.append(f"{rel}: has inline JavaScript (blocked by the CSP)")
+        if p.style_attrs:
+            errors.append(f"{rel}: has style= attributes (blocked by the CSP)")
+        csp = p.csp or ""
+        if "script-src 'self'" not in csp or "unsafe-inline" in csp:
+            errors.append(f"{rel}: missing or weak Content-Security-Policy")
+        hosts = set(re.findall(r"https://[^\s;']+", csp))
+        if hosts - {"https://tile.openstreetmap.org"}:
+            errors.append(f"{rel}: CSP allows unexpected hosts {sorted(hosts)}")
         for raw in p.jsonld:
             try:
                 json.loads(raw)
@@ -259,20 +280,74 @@ def check_pwa(out: Path, errors: list[str]) -> dict:
             errors.append(f"sw.js: shell URL {u} does not resolve")
     info["sw_shell"] = len(shell)
 
-    reg = config.BASE_PATH + "/sw.js"
+    app_js = (out / "assets" / "app.js").read_text() if (out / "assets" / "app.js").exists() else ""
+    if "serviceWorker.register(BASE + '/sw.js'" not in app_js:
+        errors.append("assets/app.js: service worker registration missing")
     for k in config.STATES:
         page = out / k / "index.html"
         if not page.exists():
             continue
         h = page.read_text()
-        if f'register("{reg}"' not in h:
-            errors.append(f"{k}/index.html: service worker not registered")
+        if f'src="{config.BASE_PATH}/assets/app.js"' not in h:
+            errors.append(f"{k}/index.html: app.js (service worker registration) not loaded")
         if 'rel="manifest"' not in h:
             errors.append(f"{k}/index.html: no manifest link")
         if "Add to home screen" not in h:
             errors.append(f"{k}/index.html: no add-to-home-screen hint")
         if not re.search(r'href="webcal://[^"]+/' + k + r'/calendar\.ics"[^>]*>Subscribe in your calendar', h):
             errors.append(f"{k}/index.html: no 'Subscribe in your calendar' button")
+    return info
+
+
+def check_map(out: Path, errors: list[str]) -> dict:
+    """Map data, vendored libraries + licences, tile-policy guards, map containers on pages."""
+    info = {}
+    for lic in ("assets/vendor/leaflet/LICENSE", "assets/vendor/markercluster/MIT-LICENCE.txt",
+                "assets/vendor/leaflet/leaflet.js", "assets/vendor/markercluster/leaflet.markercluster.js"):
+        if not (out / lic).exists():
+            errors.append(f"{lic} missing")
+    js = (out / "assets" / "app.js").read_text() if (out / "assets" / "app.js").exists() else ""
+    tile_urls = set(re.findall(r"https://[a-z0-9.{}-]*tile[^'\"]*", js))
+    if tile_urls != {"https://tile.openstreetmap.org/{z}/{x}/{y}.png"}:
+        errors.append(f"app.js: unexpected tile URL(s) {sorted(tile_urls)}")
+    if "openstreetmap.org/copyright" not in js:
+        errors.append("app.js: OpenStreetMap attribution missing")
+    if "getCurrentPosition" in js and not re.search(r"nearBtn\.addEventListener\('click'", js):
+        errors.append("app.js: geolocation must only run from the Near me click handler")
+    sw = (out / "sw.js").read_text() if (out / "sw.js").exists() else ""
+    if "u.origin !== self.location.origin" not in sw:
+        errors.append("sw.js: must not cache cross-origin requests (map tiles)")
+    for k, cfg in config.STATES.items():
+        mp = out / "map" / f"{k}.json"
+        try:
+            doc = json.loads(mp.read_text())
+            cs = json.loads((out / "map" / f"{k}-counties.json").read_text())
+        except (OSError, ValueError) as exc:
+            errors.append(f"map/{k}.json or counties missing/invalid: {exc}")
+            continue
+        lats = [pt[0] for c in cs for poly in c["p"] for pt in poly[0]]
+        lons = [pt[1] for c in cs for poly in c["p"] for pt in poly[0]]
+        box = (min(lats) - .2, max(lats) + .2, min(lons) - .2, max(lons) + .2) if lats else None
+        ws = doc.get("waters", [])
+        if not ws:
+            errors.append(f"map/{k}.json: no waters")
+        located = 0
+        for w in ws:
+            if not (out / k / "water" / w["s"] / "index.html").exists():
+                errors.append(f"map/{k}.json: water page {w['s']} missing")
+            if "ll" in w:
+                located += 1
+                if w.get("p") not in ("agency", "agency-approx", "gnis"):
+                    errors.append(f"map/{k}.json: {w['s']} has no precision label")
+                if box and not (box[0] <= w["ll"][0] <= box[1] and box[2] <= w["ll"][1] <= box[3]):
+                    errors.append(f"map/{k}.json: {w['s']} point {w['ll']} is outside {cfg['code']}")
+        info[f"map_{k}"] = f"{located}/{len(ws)} located"
+        sp = out / k / "index.html"
+        if sp.exists() and 'id="map-app"' not in sp.read_text():
+            errors.append(f"{k}/index.html: no map")
+    home = out / "index.html"
+    if home.exists() and 'id="map-app"' not in home.read_text():
+        errors.append("index.html: no map")
     return info
 
 
@@ -299,6 +374,7 @@ def validate(out: Path, data_dir: Path = config.DATA_DIR) -> tuple[list[str], di
     stats["ics_events"] = sum(check_ics(f, errors) for f in cals)
     stats["sitemap_urls"] = check_sitemap(out, errors)
     stats.update(check_pwa(out, errors))
+    stats.update(check_map(out, errors))
     return errors, stats
 
 

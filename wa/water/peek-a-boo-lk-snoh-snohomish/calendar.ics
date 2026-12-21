@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PEEK-A-BOO LK (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Peek-a-boo Lake (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b1179b252265394a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
-SUMMARY:Stocked: PEEK-A-BOO LK (SNOH) (Rainbow Trout\, 600 fish)
-LOCATION:PEEK-A-BOO LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Peek-a-boo Lake (Rainbow Trout\, 600 fish)
+LOCATION:Peek-a-boo Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/peek-a-boo-lk-snoh-snohomish/

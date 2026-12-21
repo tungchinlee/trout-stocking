@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:HAMMOND PD (DOUG) (Douglas\, WA) trout stocking
+X-WR-CALNAME:Hammond Pond (Douglas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-0fe0b75e8407bdb5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
-SUMMARY:Stocked: HAMMOND PD (DOUG) (Rainbow Trout\, 2\,040 fish)
-LOCATION:HAMMOND PD (DOUG)\, Douglas\, Washington
+SUMMARY:Stocked: Hammond Pond (Rainbow Trout\, 2\,040 fish)
+LOCATION:Hammond Pond\, Douglas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hammond-pd-doug-douglas/

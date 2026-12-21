@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:HOOD PARK PD (WALL) (Walla Walla\, WA) trout stocking
+X-WR-CALNAME:Hood Park Pond (Walla Walla\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-8e7c22ae0c66d44e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Stocked: HOOD PARK PD (WALL) (Rainbow Trout\, 3\,132 fish)
-LOCATION:HOOD PARK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Hood Park Pond (Rainbow Trout\, 3\,132 fish)
+LOCATION:Hood Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hood-park-pd-wall-walla-walla/
@@ -25,8 +25,8 @@ UID:WA-537edd3a509c94eb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-SUMMARY:Stocked: HOOD PARK PD (WALL) (Rainbow Trout\, 2\,480 fish)
-LOCATION:HOOD PARK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Hood Park Pond (Rainbow Trout\, 2\,480 fish)
+LOCATION:Hood Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hood-park-pd-wall-walla-walla/
@@ -39,8 +39,8 @@ UID:WA-cd23602bba6e88ee@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:Stocked: HOOD PARK PD (WALL) (Rainbow Trout\, 1\,400 fish)
-LOCATION:HOOD PARK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Hood Park Pond (Rainbow Trout\, 1\,400 fish)
+LOCATION:Hood Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hood-park-pd-wall-walla-walla/
@@ -53,8 +53,8 @@ UID:WA-e4b29a5d6b7722ea@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:Stocked: HOOD PARK PD (WALL) (Rainbow Trout\, 150 fish)
-LOCATION:HOOD PARK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Hood Park Pond (Rainbow Trout\, 150 fish)
+LOCATION:Hood Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hood-park-pd-wall-walla-walla/
@@ -67,8 +67,8 @@ UID:WA-2a6e44d018756fb5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
-SUMMARY:Stocked: HOOD PARK PD (WALL) (Rainbow Trout\, 2\,100 fish)
-LOCATION:HOOD PARK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Hood Park Pond (Rainbow Trout\, 2\,100 fish)
+LOCATION:Hood Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hood-park-pd-wall-walla-walla/
@@ -81,8 +81,8 @@ UID:WA-c661679028ad4513@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: HOOD PARK PD (WALL) (Rainbow Trout\, 50 fish)
-LOCATION:HOOD PARK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Hood Park Pond (Rainbow Trout\, 50 fish)
+LOCATION:Hood Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hood-park-pd-wall-walla-walla/
@@ -95,8 +95,8 @@ UID:WA-8824c29b00a70335@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: HOOD PARK PD (WALL) (Rainbow Trout\, 2\,652 fish)
-LOCATION:HOOD PARK PD (WALL)\, Walla Walla\, Washington
+SUMMARY:Stocked: Hood Park Pond (Rainbow Trout\, 2\,652 fish)
+LOCATION:Hood Park Pond\, Walla Walla\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hood-park-pd-wall-walla-walla/

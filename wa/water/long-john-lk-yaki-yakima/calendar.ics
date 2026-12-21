@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LONG JOHN LK (YAKI) (Yakima\, WA) trout stocking
+X-WR-CALNAME:Long John Lake (Yakima\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-2fea8ac4fca1048c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-SUMMARY:Stocked: LONG JOHN LK (YAKI) (Cutthroat Trout\, 490 fish)
-LOCATION:LONG JOHN LK (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Long John Lake (Cutthroat Trout\, 490 fish)
+LOCATION:Long John Lake\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/long-john-lk-yaki-yakima/

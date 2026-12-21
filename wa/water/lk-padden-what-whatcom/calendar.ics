@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK PADDEN (WHAT) (Whatcom\, WA) trout stocking
+X-WR-CALNAME:Lake Padden (Whatcom\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-5d7824808d6b3600@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
-SUMMARY:Stocked: LK PADDEN (WHAT) (Rainbow Trout\, 1\,750 fish)
-LOCATION:LK PADDEN (WHAT)\, Whatcom\, Washington
+SUMMARY:Stocked: Lake Padden (Rainbow Trout\, 1\,750 fish)
+LOCATION:Lake Padden\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-padden-what-whatcom/
@@ -25,8 +25,8 @@ UID:WA-327dbfbb8934e2a6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: LK PADDEN (WHAT) (Rainbow Trout\, 4\,200 fish)
-LOCATION:LK PADDEN (WHAT)\, Whatcom\, Washington
+SUMMARY:Stocked: Lake Padden (Rainbow Trout\, 4\,200 fish)
+LOCATION:Lake Padden\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-padden-what-whatcom/
@@ -39,8 +39,8 @@ UID:WA-6ddaf424739ea0e4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: LK PADDEN (WHAT) (Rainbow Trout\, 4\,200 fish)
-LOCATION:LK PADDEN (WHAT)\, Whatcom\, Washington
+SUMMARY:Stocked: Lake Padden (Rainbow Trout\, 4\,200 fish)
+LOCATION:Lake Padden\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-padden-what-whatcom/
@@ -53,8 +53,8 @@ UID:WA-d6ed17ae13d0c2be@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
-SUMMARY:Stocked: LK PADDEN (WHAT) (Rainbow Trout\, 6\,600 fish)
-LOCATION:LK PADDEN (WHAT)\, Whatcom\, Washington
+SUMMARY:Stocked: Lake Padden (Rainbow Trout\, 6\,600 fish)
+LOCATION:Lake Padden\, Whatcom\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-padden-what-whatcom/

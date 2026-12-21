@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:COL R @ COLUMBIA PARK (Benton\, WA) trout stocking
+X-WR-CALNAME:Col River @ Columbia Park (Benton\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ff452adffcdc7b8b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
-SUMMARY:Stocked: COL R @ COLUMBIA PARK (Rainbow Trout\, 2\,000 fish)
-LOCATION:COL R @ COLUMBIA PARK\, Benton\, Washington
+SUMMARY:Stocked: Col River @ Columbia Park (Rainbow Trout\, 2\,000 fish)
+LOCATION:Col River @ Columbia Park\, Benton\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/col-r-columbia-park-benton/

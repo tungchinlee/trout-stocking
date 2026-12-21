@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:JANET LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Janet Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-e2d6746e9e326f0f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
-SUMMARY:Stocked: JANET LK (GRAN) (Rainbow Trout\, 2\,000 fish)
-LOCATION:JANET LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Janet Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Janet Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/janet-lk-gran-grant/

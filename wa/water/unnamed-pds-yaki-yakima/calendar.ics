@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:UNNAMED PDS (YAKI) (Yakima\, WA) trout stocking
+X-WR-CALNAME:Unnamed Ponds (Yakima\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-e8ad5c8e18f3618b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
-SUMMARY:Stocked: UNNAMED PDS (YAKI) (Rainbow Trout\, 130 fish)
-LOCATION:UNNAMED PDS (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Unnamed Ponds (Rainbow Trout\, 130 fish)
+LOCATION:Unnamed Ponds\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/unnamed-pds-yaki-yakima/

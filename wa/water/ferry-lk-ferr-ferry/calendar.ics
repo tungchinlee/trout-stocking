@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FERRY LK (FERR) (Ferry\, WA) trout stocking
+X-WR-CALNAME:Ferry Lake (Ferry\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-cf0ed5343039ce0c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260507
 DTEND;VALUE=DATE:20260508
-SUMMARY:Stocked: FERRY LK (FERR) (Rainbow Trout\, 25\,000 fish)
-LOCATION:FERRY LK (FERR)\, Ferry\, Washington
+SUMMARY:Stocked: Ferry Lake (Rainbow Trout\, 25\,000 fish)
+LOCATION:Ferry Lake\, Ferry\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ferry-lk-ferr-ferry/
@@ -25,8 +25,8 @@ UID:WA-db81be1deb7be8c7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
-SUMMARY:Stocked: FERRY LK (FERR) (Rainbow Trout\, 2\,001 fish)
-LOCATION:FERRY LK (FERR)\, Ferry\, Washington
+SUMMARY:Stocked: Ferry Lake (Rainbow Trout\, 2\,001 fish)
+LOCATION:Ferry Lake\, Ferry\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ferry-lk-ferr-ferry/

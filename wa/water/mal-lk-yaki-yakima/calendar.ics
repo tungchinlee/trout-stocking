@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MAL LK (YAKI) (Yakima\, WA) trout stocking
+X-WR-CALNAME:Mal Lake (Yakima\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-dab70ad9e4bb3724@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
-SUMMARY:Stocked: MAL LK (YAKI) (Cutthroat Trout\, 424 fish)
-LOCATION:MAL LK (YAKI)\, Yakima\, Washington
+SUMMARY:Stocked: Mal Lake (Cutthroat Trout\, 424 fish)
+LOCATION:Mal Lake\, Yakima\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mal-lk-yaki-yakima/

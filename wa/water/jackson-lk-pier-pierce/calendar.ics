@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:JACKSON LK (PIER) (Pierce\, WA) trout stocking
+X-WR-CALNAME:Jackson Lake (Pierce\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-c439683bf952bda6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
-SUMMARY:Stocked: JACKSON LK (PIER) (Rainbow Trout\, 1\,796 fish)
-LOCATION:JACKSON LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: Jackson Lake (Rainbow Trout\, 1\,796 fish)
+LOCATION:Jackson Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jackson-lk-pier-pierce/
@@ -25,8 +25,8 @@ UID:WA-c21989e215f4b0ff@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: JACKSON LK (PIER) (Rainbow Trout\, 800 fish)
-LOCATION:JACKSON LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: Jackson Lake (Rainbow Trout\, 800 fish)
+LOCATION:Jackson Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/jackson-lk-pier-pierce/

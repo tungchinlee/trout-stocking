@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LEWIS CO PRK PD-S (LEWI) (Lewis\, WA) trout stocking
+X-WR-CALNAME:Lewis Co Park PD-S (Lewis\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-d6b6f3ae128d6d83@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 850 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 850 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -25,8 +25,8 @@ UID:WA-5e827d8e0b3d3cb0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 1\,000 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 1\,000 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -39,8 +39,8 @@ UID:WA-7d95267bbfd7695e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 1\,000 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 1\,000 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -53,8 +53,8 @@ UID:WA-8192f41906640f21@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 1\,080 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 1\,080 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -67,8 +67,8 @@ UID:WA-bee97e758247ea79@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260507
 DTEND;VALUE=DATE:20260508
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 5\,000 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 5\,000 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -81,8 +81,8 @@ UID:WA-7feb87c9922f3a43@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 2\,000 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 2\,000 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -95,8 +95,8 @@ UID:WA-587773266331a0b9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260305
 DTEND;VALUE=DATE:20260306
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 2\,400 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 2\,400 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -109,8 +109,8 @@ UID:WA-7303627d3a027a46@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251121
 DTEND;VALUE=DATE:20251122
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 500 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 500 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/
@@ -123,8 +123,8 @@ UID:WA-e06367438613c2c9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251120
 DTEND;VALUE=DATE:20251121
-SUMMARY:Stocked: LEWIS CO PRK PD-S (LEWI) (Rainbow Trout\, 1\,424 fish)
-LOCATION:LEWIS CO PRK PD-S (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Lewis Co Park PD-S (Rainbow Trout\, 1\,424 fish)
+LOCATION:Lewis Co Park PD-S\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lewis-co-prk-pd-s-lewi-lewis/

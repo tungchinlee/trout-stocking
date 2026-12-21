@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MUSKEGON LK (PEND) (Pend Oreille\, WA) trout stocking
+X-WR-CALNAME:Muskegon Lake (Pend Oreille\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-5f09dc113e4e4735@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:Stocked: MUSKEGON LK (PEND) (Cutthroat Trout\, 3\,015 fish)
-LOCATION:MUSKEGON LK (PEND)\, Pend Oreille\, Washington
+SUMMARY:Stocked: Muskegon Lake (Cutthroat Trout\, 3\,015 fish)
+LOCATION:Muskegon Lake\, Pend Oreille\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/muskegon-lk-pend-pend-oreille/

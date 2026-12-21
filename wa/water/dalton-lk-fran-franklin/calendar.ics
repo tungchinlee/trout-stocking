@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DALTON LK (FRAN) (Franklin\, WA) trout stocking
+X-WR-CALNAME:Dalton Lake (Franklin\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-003fcd88a35d1e51@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 75 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 75 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/
@@ -25,8 +25,8 @@ UID:WA-75c0823c58f37593@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 1\,000 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/
@@ -39,8 +39,8 @@ UID:WA-18b87b9dcde9a77b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 3\,445 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 3\,445 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/
@@ -53,8 +53,8 @@ UID:WA-969ae1557faee6d9@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 75 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 75 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/
@@ -67,8 +67,8 @@ UID:WA-d2c4dad418c4e66c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 1\,620 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 1\,620 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/
@@ -81,8 +81,8 @@ UID:WA-a5c4edc22a3fc040@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 150 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 150 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/
@@ -95,8 +95,8 @@ UID:WA-ab5149270910efe1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 5\,070 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 5\,070 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/
@@ -109,8 +109,8 @@ UID:WA-7f0c5480e0944b36@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
-SUMMARY:Stocked: DALTON LK (FRAN) (Rainbow Trout\, 5\,000 fish)
-LOCATION:DALTON LK (FRAN)\, Franklin\, Washington
+SUMMARY:Stocked: Dalton Lake (Rainbow Trout\, 5\,000 fish)
+LOCATION:Dalton Lake\, Franklin\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/dalton-lk-fran-franklin/

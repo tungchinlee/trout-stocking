@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LK GOSS (ISLA) (Island\, WA) trout stocking
+X-WR-CALNAME:Lake Goss (Island\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-935797d889cc7a42@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260521
 DTEND;VALUE=DATE:20260522
-SUMMARY:Stocked: LK GOSS (ISLA) (Cutthroat Trout\, 10\,500 fish)
-LOCATION:LK GOSS (ISLA)\, Island\, Washington
+SUMMARY:Stocked: Lake Goss (Cutthroat Trout\, 10\,500 fish)
+LOCATION:Lake Goss\, Island\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goss-isla-island/
@@ -25,8 +25,8 @@ UID:WA-bcdadd511b8e5662@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Stocked: LK GOSS (ISLA) (Rainbow Trout\, 3\,400 fish)
-LOCATION:LK GOSS (ISLA)\, Island\, Washington
+SUMMARY:Stocked: Lake Goss (Rainbow Trout\, 3\,400 fish)
+LOCATION:Lake Goss\, Island\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lk-goss-isla-island/

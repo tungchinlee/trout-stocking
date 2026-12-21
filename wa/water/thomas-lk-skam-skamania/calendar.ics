@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:THOMAS LK (SKAM) (Skamania\, WA) trout stocking
+X-WR-CALNAME:Thomas Lake (Skamania\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-79511605ec454cca@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-SUMMARY:Stocked: THOMAS LK (SKAM) (Rainbow Trout\, 1\,000 fish)
-LOCATION:THOMAS LK (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Thomas Lake (Rainbow Trout\, 1\,000 fish)
+LOCATION:Thomas Lake\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/thomas-lk-skam-skamania/
@@ -25,8 +25,8 @@ UID:WA-163d7417717de52a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-SUMMARY:Stocked: THOMAS LK (SKAM) (Eastern Brook Trout\, 1\,000 fish)
-LOCATION:THOMAS LK (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Thomas Lake (Eastern Brook Trout\, 1\,000 fish)
+LOCATION:Thomas Lake\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/thomas-lk-skam-skamania/

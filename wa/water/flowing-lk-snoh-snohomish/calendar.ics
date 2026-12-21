@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FLOWING LK (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Flowing Lake (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-df631adc9c5fa5a0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260521
 DTEND;VALUE=DATE:20260522
-SUMMARY:Stocked: FLOWING LK (SNOH) (Rainbow Trout\, 17\,250 fish)
-LOCATION:FLOWING LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Flowing Lake (Rainbow Trout\, 17\,250 fish)
+LOCATION:Flowing Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/flowing-lk-snoh-snohomish/
@@ -25,8 +25,8 @@ UID:WA-ebed6da526e62885@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
-SUMMARY:Stocked: FLOWING LK (SNOH) (Rainbow Trout\, 2\,000 fish)
-LOCATION:FLOWING LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Flowing Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Flowing Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/flowing-lk-snoh-snohomish/
@@ -39,8 +39,8 @@ UID:WA-cfff9bfffab58265@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
-SUMMARY:Stocked: FLOWING LK (SNOH) (Rainbow Trout\, 4\,200 fish)
-LOCATION:FLOWING LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Flowing Lake (Rainbow Trout\, 4\,200 fish)
+LOCATION:Flowing Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/flowing-lk-snoh-snohomish/

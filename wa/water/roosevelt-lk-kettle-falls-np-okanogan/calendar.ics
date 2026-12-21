@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ROOSEVELT LK@KETTLE FALLS NP (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Roosevelt Lk@kettle Falls Np (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,9 +11,9 @@ UID:WA-0320598692b13f11@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 10\,955 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 10\,955 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -26,8 +26,8 @@ UID:WA-5cc2a5619a000ff6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 9\,045 fish)
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 9\,045 fish)
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -40,9 +40,9 @@ UID:WA-3d98db3ad9cc424a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 13\,459 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 13\,459 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -55,9 +55,9 @@ UID:WA-401506702516bf18@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 13\,898 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 13\,898 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -70,9 +70,9 @@ UID:WA-9db70c5b0457e0f8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 10\,437 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 10\,437 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -85,9 +85,9 @@ UID:WA-ae3694929f7dbe5b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 11\,234 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 11\,234 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -100,9 +100,9 @@ UID:WA-388665b51aef8a0c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 12\,096 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 12\,096 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -115,9 +115,9 @@ UID:WA-488070f348003c28@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 12\,020 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 12\,020 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -130,9 +130,9 @@ UID:WA-c9269540b9cd009e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 13\,186 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 13\,186 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -145,9 +145,9 @@ UID:WA-cce6787cf03313b3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 14\,178 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 14\,178 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -160,9 +160,9 @@ UID:WA-2477b16d0ac4957e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 10\,483 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 10\,483 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -175,8 +175,8 @@ UID:WA-fa65c9ce93ee948e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 8\,642 fish)
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 8\,642 fish)
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -189,8 +189,8 @@ UID:WA-cbc2eed342c159b7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 9\,246 fish)
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 9\,246 fish)
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -203,9 +203,9 @@ UID:WA-bd2aa3b05c144e7e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 11\,222 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 11\,222 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -218,9 +218,9 @@ UID:WA-b838d93615b1f650@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 11\,382 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 11\,382 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -233,8 +233,8 @@ UID:WA-4ed4b385dbff8519@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 8\,101 fish)
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 8\,101 fish)
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -247,9 +247,9 @@ UID:WA-9b09c1775b4986e8@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 11\,488 fish
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 11\,488 fish
  )
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/
@@ -262,8 +262,8 @@ UID:WA-daddc26bc054c322@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: ROOSEVELT LK@KETTLE FALLS NP (Rainbow Trout\, 9\,885 fish)
-LOCATION:ROOSEVELT LK@KETTLE FALLS NP\, Okanogan\, Washington
+SUMMARY:Stocked: Roosevelt Lk@kettle Falls Np (Rainbow Trout\, 9\,885 fish)
+LOCATION:Roosevelt Lk@kettle Falls Np\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/roosevelt-lk-kettle-falls-np-okanogan/

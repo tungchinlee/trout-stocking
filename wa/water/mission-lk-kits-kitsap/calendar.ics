@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MISSION LK (KITS) (Kitsap\, WA) trout stocking
+X-WR-CALNAME:Mission Lake (Kitsap\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-7257c2105db22cad@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
-SUMMARY:Stocked: MISSION LK (KITS) (Cutthroat Trout\, 2\,000 fish)
-LOCATION:MISSION LK (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Mission Lake (Cutthroat Trout\, 2\,000 fish)
+LOCATION:Mission Lake\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mission-lk-kits-kitsap/
@@ -25,8 +25,8 @@ UID:WA-ff87a54285cba6e4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: MISSION LK (KITS) (Cutthroat Trout\, 10\,000 fish)
-LOCATION:MISSION LK (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Mission Lake (Cutthroat Trout\, 10\,000 fish)
+LOCATION:Mission Lake\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mission-lk-kits-kitsap/
@@ -39,8 +39,8 @@ UID:WA-da230928f02efd1f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: MISSION LK (KITS) (Rainbow Trout\, 4\,570 fish)
-LOCATION:MISSION LK (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Mission Lake (Rainbow Trout\, 4\,570 fish)
+LOCATION:Mission Lake\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/mission-lk-kits-kitsap/

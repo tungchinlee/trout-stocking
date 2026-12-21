@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:RUBY LK (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Ruby Lake (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-c19c1bbe88ca3fa4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
-SUMMARY:Stocked: RUBY LK (SNOH) (Golden Trout\, 220 fish)
-LOCATION:RUBY LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Ruby Lake (Golden Trout\, 220 fish)
+LOCATION:Ruby Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ruby-lk-snoh-snohomish/
@@ -25,8 +25,8 @@ UID:WA-4dd78a25f4e07814@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
-SUMMARY:Stocked: RUBY LK (SNOH) (Golden Trout\, 220 fish)
-LOCATION:RUBY LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Ruby Lake (Golden Trout\, 220 fish)
+LOCATION:Ruby Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/ruby-lk-snoh-snohomish/

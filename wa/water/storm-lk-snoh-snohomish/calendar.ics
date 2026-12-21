@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:STORM LK (SNOH) (Snohomish\, WA) trout stocking
+X-WR-CALNAME:Storm Lake (Snohomish\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b10a3a1c5bf85d78@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
-SUMMARY:Stocked: STORM LK (SNOH) (Rainbow Trout\, 8\,500 fish)
-LOCATION:STORM LK (SNOH)\, Snohomish\, Washington
+SUMMARY:Stocked: Storm Lake (Rainbow Trout\, 8\,500 fish)
+LOCATION:Storm Lake\, Snohomish\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/storm-lk-snoh-snohomish/

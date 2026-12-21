@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BAINBRIDGE ISL PD (KITS) (Kitsap\, WA) trout stocking
+X-WR-CALNAME:Bainbridge Island Pond (Kitsap\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b4f9dc6f32d04eac@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: BAINBRIDGE ISL PD (KITS) (Rainbow Trout\, 15 fish)
-LOCATION:BAINBRIDGE ISL PD (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Bainbridge Island Pond (Rainbow Trout\, 15 fish)
+LOCATION:Bainbridge Island Pond\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/bainbridge-isl-pd-kits-kitsap/
@@ -25,8 +25,8 @@ UID:WA-3049f1c797c7ec6d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: BAINBRIDGE ISL PD (KITS) (Rainbow Trout\, 300 fish)
-LOCATION:BAINBRIDGE ISL PD (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Bainbridge Island Pond (Rainbow Trout\, 300 fish)
+LOCATION:Bainbridge Island Pond\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/bainbridge-isl-pd-kits-kitsap/

@@ -12,6 +12,7 @@ sys.path.insert(0, str(HERE.parent / "scripts"))
 
 import build  # noqa: E402
 import fetch  # noqa: E402
+import geo  # noqa: E402
 import icons  # noqa: E402
 import validate  # noqa: E402
 
@@ -102,12 +103,87 @@ class FeedTests(unittest.TestCase):
             self.assertEqual(icons.png_size(icons.png_bytes(n)), (n, n))
 
 
+def write_geo(d: Path) -> Path:
+    """Tiny hand-made geo dir: two same-named lakes in one county, one stream, one agency reach."""
+    d.mkdir(parents=True, exist_ok=True)
+    rows = [["Teal Lake", "Lake", "Jefferson", 47.98, -122.82, "1"],
+            ["Green Lake", "Lake", "Okanogan", 48.10, -119.60, "2"],
+            ["Green Lake", "Lake", "Okanogan", 48.90, -119.20, "3"],
+            ["Bear Creek", "Stream", "Jefferson", 47.90, -122.90, "4"],
+            ["Blue Lake", "Lake", "Grant", 47.55, -119.45, "5"]]
+    (d / "gnis_wa.json").write_text(json.dumps({"rows": rows}))
+    feats = [{"name": "North River (Gorge)", "county": "Augusta", "kind": "line", "lat": 38.33, "lon": -79.25,
+              "coords": [[[38.32, -79.26], [38.33, -79.25], [38.34, -79.24]]]}]
+    (d / "agency_va.json").write_text(json.dumps({"label": "VA DWR map", "features": feats}))
+    return d
+
+
+class GeoTests(unittest.TestCase):
+    def setUp(self):
+        geo.gnis_index.cache_clear()
+        geo.agency_index.cache_clear()
+        self.dir = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.dir)
+        self.g = str(write_geo(self.dir / "geo"))
+
+    def test_name_keys_expand_wdfw_abbreviations(self):
+        self.assertEqual(geo.name_keys("wa", "TEAL LK (JEFF)")[0], "teal lake")
+        self.assertIn("little beaver lake", geo.name_keys("wa", "BEAVER LK LTL (OKAN)"))
+        self.assertEqual(geo.county_key("City of Hampton"), geo.county_key("Hampton (city)"))
+        self.assertEqual(geo.county_key("Jefferson County"), "jefferson")
+
+    def test_pretty_name(self):
+        self.assertEqual(geo.pretty_name("wa", "TEAL LK (JEFF)"), "Teal Lake")
+        self.assertEqual(geo.pretty_name("wa", "BEAVER LK LTL (OKAN)"), "Little Beaver Lake")
+        self.assertEqual(geo.pretty_name("va", "North River (Gorge)"), "North River (Gorge)")
+
+    def test_gnis_needs_name_and_county(self):
+        hit = geo.locate("wa", "TEAL LK (JEFF)", "Jefferson", self.g)
+        self.assertEqual((hit["precision"], hit["lat"]), ("gnis", 47.98))
+        self.assertIsNone(geo.locate("wa", "TEAL LK (KING)", "King", self.g))  # right name, wrong county
+
+    def test_gnis_rejects_ambiguous_and_streams(self):
+        self.assertIsNone(geo.locate("wa", "GREEN LK (OKAN)", "Okanogan", self.g))  # two Green Lakes 90 km apart
+        self.assertIsNone(geo.locate("wa", "BEAR CR (JEFF)", "Jefferson", self.g))  # stream points sit at the mouth
+
+    def test_agency_point_wins_and_event_suffix_is_ignored(self):
+        hit = geo.locate("va", "North River (Gorge)", "Augusta", self.g)
+        self.assertEqual(hit["precision"], "agency")
+        self.assertEqual(geo.canonical_water("va", "Braley Pond (Double stocking)"), "Braley Pond")
+
+    def test_representative_point(self):
+        self.assertEqual(geo.representative_point({"x": -79.1, "y": 38.2}), (38.2, -79.1))
+        line = {"paths": [[[-79.0, 38.0], [-79.1, 38.1], [-79.2, 38.2]]]}
+        self.assertEqual(geo.representative_point(line), (38.1, -79.1))
+        self.assertIsNone(geo.representative_point(None))
+
+    def test_parse_va_geometry(self):
+        geom = fetch.parse_va_geometry(json.loads((FX / "va_geo_lakes.json").read_text()),
+                                       json.loads((FX / "va_geo_reaches.json").read_text()))
+        self.assertGreater(len(geom["features"]), 0)
+        for f in geom["features"]:
+            self.assertTrue(36 < f["lat"] < 40 and -84 < f["lon"] < -75, f)
+        with self.assertRaises(fetch.SchemaError):
+            fetch.parse_va_geometry({"error": {"code": 400}}, {"features": []})
+
+    def test_ct_geometry_is_merged_per_site(self):
+        payload = {"features": [
+            {"attributes": {"STOCKING_TABLE_NAME": "Farmington River", "STOCKING_TABLE_COUNTY": "Hartford"},
+             "geometry": {"paths": [[[-72.9, 41.9], [-72.95, 41.92]]]}},
+            {"attributes": {"STOCKING_TABLE_NAME": "Farmington River", "STOCKING_TABLE_COUNTY": "Hartford"},
+             "geometry": {"paths": [[[-72.95, 41.92], [-73.0, 41.95], [-73.05, 41.97]]]}}]}
+        merged = fetch.merge_shapes(fetch.arcgis_shapes(payload, "STOCKING_TABLE_NAME", "STOCKING_TABLE_COUNTY"))
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(merged[0]["coords"]), 2)
+
+
 class SiteTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tmp = Path(tempfile.mkdtemp())
         cls.data = cls.tmp / "data"
         cls.data.mkdir()
+        shutil.copytree(HERE.parent / "data" / "geo", cls.data / "geo")  # GNIS, Census counties, agency shapes
         for k, es in fixture_entries().items():
             doc = {"entries": es, "meta": {"status": "ok", "last_success": NOW.isoformat(), "last_attempt": NOW.isoformat()}}
             (cls.data / f"{k}.json").write_text(json.dumps(doc))
@@ -188,11 +264,38 @@ class SiteTests(unittest.TestCase):
     def test_validate_catches_empty_state(self):
         data = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, data)
-        for f in self.data.iterdir():
+        for f in self.data.glob("*.json"):
             shutil.copy(f, data / f.name)
         (data / "ct.json").write_text(json.dumps({"entries": []}))
         errors, _ = validate.validate(self.out, data)
         self.assertIn("CT: no entries in ct.json", errors)
+
+    def test_map_data_and_pages(self):
+        doc = json.loads((self.out / "map" / "wa.json").read_text())
+        self.assertTrue(doc["waters"])
+        self.assertTrue(any("ll" in w and w["p"] == "gnis" for w in doc["waters"]))
+        self.assertIn('id="map-app"', (self.out / "index.html").read_text())
+        csp = (self.out / "index.html").read_text()
+        self.assertIn("img-src 'self' data: https://tile.openstreetmap.org", csp)
+
+    def test_validate_catches_map_violations(self):
+        out = self.fresh_copy()
+        js = out / "assets" / "app.js"
+        js.write_text(js.read_text().replace("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                                             "https://a.tile.example.com/{z}/{x}/{y}.png"))
+        page = out / "about" / "index.html"
+        page.write_text(page.read_text().replace("</body>", '<script>alert(1)</script><p style="color:red">x</p></body>'))
+        mp = out / "map" / "wa.json"
+        doc = json.loads(mp.read_text())
+        w = next(w for w in doc["waters"] if "ll" in w)
+        w["ll"] = [10.0, 10.0]
+        mp.write_text(json.dumps(doc))
+        errors, _ = validate.validate(out, self.data)
+        joined = "\n".join(errors)
+        self.assertIn("unexpected tile URL", joined)
+        self.assertIn("inline", joined)
+        self.assertIn("style", joined)
+        self.assertIn("is outside WA", joined)
 
 
 if __name__ == "__main__":

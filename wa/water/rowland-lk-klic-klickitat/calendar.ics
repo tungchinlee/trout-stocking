@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ROWLAND LK (KLIC) (Klickitat\, WA) trout stocking
+X-WR-CALNAME:Rowland Lake (Klickitat\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-6e9d7aebe6eb6cc2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 2\,000 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -25,8 +25,8 @@ UID:WA-397dff3e36a2aa31@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -39,8 +39,8 @@ UID:WA-574226c25c091eb1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -53,8 +53,8 @@ UID:WA-fb279d518989fb0a@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 2\,500 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 2\,500 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -67,8 +67,8 @@ UID:WA-5bb9fc5a2a91cf43@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 500 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 500 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -81,8 +81,8 @@ UID:WA-79a6107e1022aa9f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -95,8 +95,8 @@ UID:WA-0ba0aaa53278f074@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 2\,160 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 2\,160 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -109,8 +109,8 @@ UID:WA-e0abc0b30bfb7d15@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 840 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 840 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -123,8 +123,8 @@ UID:WA-6452bc38c5e83352@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 3\,000 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 3\,000 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -137,8 +137,8 @@ UID:WA-a10c5e1287c857ae@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251231
 DTEND;VALUE=DATE:20260101
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 75 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 75 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -151,8 +151,8 @@ UID:WA-c70dfae7e44ff5fc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251231
 DTEND;VALUE=DATE:20260101
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 25 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 25 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -165,8 +165,8 @@ UID:WA-27ca9bda26283b92@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 75 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 75 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -179,8 +179,8 @@ UID:WA-ddf09fea52accee3@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 25 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 25 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -193,8 +193,8 @@ UID:WA-c73e76781f908b5f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251126
 DTEND;VALUE=DATE:20251127
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 403 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 403 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/
@@ -207,8 +207,8 @@ UID:WA-4a36a40728d4dbcc@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251126
 DTEND;VALUE=DATE:20251127
-SUMMARY:Stocked: ROWLAND LK (KLIC) (Rainbow Trout\, 1\,597 fish)
-LOCATION:ROWLAND LK (KLIC)\, Klickitat\, Washington
+SUMMARY:Stocked: Rowland Lake (Rainbow Trout\, 1\,597 fish)
+LOCATION:Rowland Lake\, Klickitat\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/rowland-lk-klic-klickitat/

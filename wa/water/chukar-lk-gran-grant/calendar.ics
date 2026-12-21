@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CHUKAR LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Chukar Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-fa0fe2c913242334@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
-SUMMARY:Stocked: CHUKAR LK (GRAN) (Rainbow Trout\, 1\,950 fish)
-LOCATION:CHUKAR LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Chukar Lake (Rainbow Trout\, 1\,950 fish)
+LOCATION:Chukar Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/chukar-lk-gran-grant/

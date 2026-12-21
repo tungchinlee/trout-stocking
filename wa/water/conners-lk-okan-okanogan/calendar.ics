@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CONNERS LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Conners Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-71dcaf2760b1ea79@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: CONNERS LK (OKAN) (Rainbow Trout\, 500 fish)
-LOCATION:CONNERS LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Conners Lake (Rainbow Trout\, 500 fish)
+LOCATION:Conners Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/conners-lk-okan-okanogan/

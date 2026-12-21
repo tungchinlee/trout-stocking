@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LOST LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Lost Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-ce7b2326964469aa@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Stocked: LOST LK (MASO) (Cutthroat Trout\, 100 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Cutthroat Trout\, 100 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-3f4590bca5f8890f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
-SUMMARY:Stocked: LOST LK (MASO) (Cutthroat Trout\, 2\,000 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Cutthroat Trout\, 2\,000 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -39,8 +39,8 @@ UID:WA-02bf16485b710f6e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
-SUMMARY:Stocked: LOST LK (MASO) (Rainbow Trout\, 2\,000 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -53,8 +53,8 @@ UID:WA-e32c4dc619ea0986@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: LOST LK (MASO) (Kokanee\, 20\,030 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Kokanee\, 20\,030 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -67,8 +67,8 @@ UID:WA-7c275d273ab1cba0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
-SUMMARY:Stocked: LOST LK (MASO) (Rainbow Trout\, 2\,425 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Rainbow Trout\, 2\,425 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -81,8 +81,8 @@ UID:WA-e609b492e1e2ffb0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: LOST LK (MASO) (Rainbow Trout\, 409 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Rainbow Trout\, 409 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -95,8 +95,8 @@ UID:WA-fe770ca661eabe26@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: LOST LK (MASO) (Rainbow Trout\, 2\,370 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Rainbow Trout\, 2\,370 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -109,8 +109,8 @@ UID:WA-cddf1be185ab8e25@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
-SUMMARY:Stocked: LOST LK (MASO) (Rainbow Trout\, 2\,535 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Rainbow Trout\, 2\,535 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -123,8 +123,8 @@ UID:WA-496bec2b7b99dfde@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
-SUMMARY:Stocked: LOST LK (MASO) (Rainbow Trout\, 75 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Rainbow Trout\, 75 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/
@@ -137,8 +137,8 @@ UID:WA-e48532b875cbf47f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251212
 DTEND;VALUE=DATE:20251213
-SUMMARY:Stocked: LOST LK (MASO) (Cutthroat Trout\, 100 fish)
-LOCATION:LOST LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Lost Lake (Cutthroat Trout\, 100 fish)
+LOCATION:Lost Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/lost-lk-maso-mason/

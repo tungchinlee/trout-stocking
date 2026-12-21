@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FISHTRAP LK (LINC/SPOK) (Lincoln\, WA) trout stocking
+X-WR-CALNAME:Fishtrap Lake (Lincoln\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-9c1c891bc6f9f0eb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 8\,013 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 8\,013 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/
@@ -25,8 +25,8 @@ UID:WA-6fcf39acb9824507@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260507
 DTEND;VALUE=DATE:20260508
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 24\,983 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 24\,983 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/
@@ -39,8 +39,8 @@ UID:WA-0c48350dcf2dc55b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260507
 DTEND;VALUE=DATE:20260508
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 45\,360 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 45\,360 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/
@@ -53,8 +53,8 @@ UID:WA-33f9e82eed9b15ae@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 5\,004 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 5\,004 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/
@@ -67,8 +67,8 @@ UID:WA-08168b0d7d33285d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 4\,770 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 4\,770 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/
@@ -81,8 +81,8 @@ UID:WA-270d83420caa88f2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 3\,245 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 3\,245 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/
@@ -95,8 +95,8 @@ UID:WA-a5ba85a5171454fb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 3\,500 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 3\,500 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/
@@ -109,8 +109,8 @@ UID:WA-5d222a1cbb9b276b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
-SUMMARY:Stocked: FISHTRAP LK (LINC/SPOK) (Rainbow Trout\, 500 fish)
-LOCATION:FISHTRAP LK (LINC/SPOK)\, Lincoln\, Washington
+SUMMARY:Stocked: Fishtrap Lake (Rainbow Trout\, 500 fish)
+LOCATION:Fishtrap Lake\, Lincoln\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/fishtrap-lk-linc-spok-lincoln/

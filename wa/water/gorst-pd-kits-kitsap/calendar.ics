@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:GORST PD (KITS) (Kitsap\, WA) trout stocking
+X-WR-CALNAME:Gorst Pond (Kitsap\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-4e751a977ecb04f5@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: GORST PD (KITS) (Rainbow Trout\, 1\,000 fish)
-LOCATION:GORST PD (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Gorst Pond (Rainbow Trout\, 1\,000 fish)
+LOCATION:Gorst Pond\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/gorst-pd-kits-kitsap/
@@ -25,8 +25,8 @@ UID:WA-4bc97a0597418abd@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: GORST PD (KITS) (Rainbow Trout\, 50 fish)
-LOCATION:GORST PD (KITS)\, Kitsap\, Washington
+SUMMARY:Stocked: Gorst Pond (Rainbow Trout\, 50 fish)
+LOCATION:Gorst Pond\, Kitsap\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/gorst-pd-kits-kitsap/

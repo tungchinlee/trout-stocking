@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FRENCH POTHOLES (1) (CHEL) (Chelan\, WA) trout stocking
+X-WR-CALNAME:French Potholes (1) (Chelan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-a60a1f81d18460eb@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
-SUMMARY:Stocked: FRENCH POTHOLES (1) (CHEL) (Golden Trout\, 250 fish)
-LOCATION:FRENCH POTHOLES (1) (CHEL)\, Chelan\, Washington
+SUMMARY:Stocked: French Potholes (1) (Golden Trout\, 250 fish)
+LOCATION:French Potholes (1)\, Chelan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/french-potholes-1-chel-chelan/

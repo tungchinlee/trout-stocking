@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:TIGER LK (MASO) (Mason\, WA) trout stocking
+X-WR-CALNAME:Tiger Lake (Mason\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-57031f1fd82e41d1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
-SUMMARY:Stocked: TIGER LK (MASO) (Cutthroat Trout\, 3\,000 fish)
-LOCATION:TIGER LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Tiger Lake (Cutthroat Trout\, 3\,000 fish)
+LOCATION:Tiger Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tiger-lk-maso-mason/
@@ -25,8 +25,8 @@ UID:WA-3e777fe1620d9e1f@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260521
 DTEND;VALUE=DATE:20260522
-SUMMARY:Stocked: TIGER LK (MASO) (Rainbow Trout\, 620 fish)
-LOCATION:TIGER LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Tiger Lake (Rainbow Trout\, 620 fish)
+LOCATION:Tiger Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tiger-lk-maso-mason/
@@ -39,8 +39,8 @@ UID:WA-4573d80ca46188d6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
-SUMMARY:Stocked: TIGER LK (MASO) (Cutthroat Trout\, 13\,145 fish)
-LOCATION:TIGER LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Tiger Lake (Cutthroat Trout\, 13\,145 fish)
+LOCATION:Tiger Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tiger-lk-maso-mason/
@@ -53,8 +53,8 @@ UID:WA-5006ee4b48486f6b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
-SUMMARY:Stocked: TIGER LK (MASO) (Rainbow Trout\, 2\,000 fish)
-LOCATION:TIGER LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Tiger Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Tiger Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tiger-lk-maso-mason/
@@ -67,8 +67,8 @@ UID:WA-1990dadab1ae74ac@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: TIGER LK (MASO) (Rainbow Trout\, 2\,360 fish)
-LOCATION:TIGER LK (MASO)\, Mason\, Washington
+SUMMARY:Stocked: Tiger Lake (Rainbow Trout\, 2\,360 fish)
+LOCATION:Tiger Lake\, Mason\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/tiger-lk-maso-mason/

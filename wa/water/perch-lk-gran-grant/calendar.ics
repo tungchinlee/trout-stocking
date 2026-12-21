@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PERCH LK (GRAN) (Grant\, WA) trout stocking
+X-WR-CALNAME:Perch Lake (Grant\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-0bb2c74819e55ec7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: PERCH LK (GRAN) (Rainbow Trout\, 2\,000 fish)
-LOCATION:PERCH LK (GRAN)\, Grant\, Washington
+SUMMARY:Stocked: Perch Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Perch Lake\, Grant\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/perch-lk-gran-grant/

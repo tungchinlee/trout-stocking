@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DEER LKS (1) (KITT) (Kittitas\, WA) trout stocking
+X-WR-CALNAME:Deer Lakes (1) (Kittitas\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-74510c602e5c759b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
-SUMMARY:Stocked: DEER LKS (1) (KITT) (Rainbow Trout\, 220 fish)
-LOCATION:DEER LKS (1) (KITT)\, Kittitas\, Washington
+SUMMARY:Stocked: Deer Lakes (1) (Rainbow Trout\, 220 fish)
+LOCATION:Deer Lakes (1)\, Kittitas\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/deer-lks-1-kitt-kittitas/

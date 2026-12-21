@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:HATCH LK (STEV) (Stevens\, WA) trout stocking
+X-WR-CALNAME:Hatch Lake (Stevens\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-5faf984309d72378@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
-SUMMARY:Stocked: HATCH LK (STEV) (Rainbow Trout\, 2\,020 fish)
-LOCATION:HATCH LK (STEV)\, Stevens\, Washington
+SUMMARY:Stocked: Hatch Lake (Rainbow Trout\, 2\,020 fish)
+LOCATION:Hatch Lake\, Stevens\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hatch-lk-stev-stevens/
@@ -25,8 +25,8 @@ UID:WA-7f36ae951c128f5b@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
-SUMMARY:Stocked: HATCH LK (STEV) (Rainbow Trout\, 834 fish)
-LOCATION:HATCH LK (STEV)\, Stevens\, Washington
+SUMMARY:Stocked: Hatch Lake (Rainbow Trout\, 834 fish)
+LOCATION:Hatch Lake\, Stevens\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hatch-lk-stev-stevens/
@@ -39,8 +39,8 @@ UID:WA-b0672fe90e29f2af@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
-SUMMARY:Stocked: HATCH LK (STEV) (Rainbow Trout\, 15\,000 fish)
-LOCATION:HATCH LK (STEV)\, Stevens\, Washington
+SUMMARY:Stocked: Hatch Lake (Rainbow Trout\, 15\,000 fish)
+LOCATION:Hatch Lake\, Stevens\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hatch-lk-stev-stevens/
@@ -53,8 +53,8 @@ UID:WA-71c100e84dbfa11d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:Stocked: HATCH LK (STEV) (Rainbow Trout\, 397 fish)
-LOCATION:HATCH LK (STEV)\, Stevens\, Washington
+SUMMARY:Stocked: Hatch Lake (Rainbow Trout\, 397 fish)
+LOCATION:Hatch Lake\, Stevens\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/hatch-lk-stev-stevens/

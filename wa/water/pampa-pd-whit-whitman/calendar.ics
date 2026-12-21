@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PAMPA PD (WHIT) (Whitman\, WA) trout stocking
+X-WR-CALNAME:Pampa Pond (Whitman\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-b22b5796f3a20df7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:Stocked: PAMPA PD (WHIT) (Rainbow Trout\, 50 fish)
-LOCATION:PAMPA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Pampa Pond (Rainbow Trout\, 50 fish)
+LOCATION:Pampa Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/pampa-pd-whit-whitman/
@@ -25,8 +25,8 @@ UID:WA-70a3f6fdb81e9b55@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:Stocked: PAMPA PD (WHIT) (Rainbow Trout\, 2\,100 fish)
-LOCATION:PAMPA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Pampa Pond (Rainbow Trout\, 2\,100 fish)
+LOCATION:Pampa Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/pampa-pd-whit-whitman/
@@ -39,8 +39,8 @@ UID:WA-2157acb19b59f112@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
-SUMMARY:Stocked: PAMPA PD (WHIT) (Rainbow Trout\, 75 fish)
-LOCATION:PAMPA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Pampa Pond (Rainbow Trout\, 75 fish)
+LOCATION:Pampa Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/pampa-pd-whit-whitman/
@@ -53,8 +53,8 @@ UID:WA-1f683f37ed078c38@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
-SUMMARY:Stocked: PAMPA PD (WHIT) (Rainbow Trout\, 2\,080 fish)
-LOCATION:PAMPA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Pampa Pond (Rainbow Trout\, 2\,080 fish)
+LOCATION:Pampa Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/pampa-pd-whit-whitman/
@@ -67,8 +67,8 @@ UID:WA-d681655d1b2f7aec@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
-SUMMARY:Stocked: PAMPA PD (WHIT) (Rainbow Trout\, 2\,400 fish)
-LOCATION:PAMPA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Pampa Pond (Rainbow Trout\, 2\,400 fish)
+LOCATION:Pampa Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/pampa-pd-whit-whitman/
@@ -81,8 +81,8 @@ UID:WA-59d45ac545b48f44@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
-SUMMARY:Stocked: PAMPA PD (WHIT) (Rainbow Trout\, 75 fish)
-LOCATION:PAMPA PD (WHIT)\, Whitman\, Washington
+SUMMARY:Stocked: Pampa Pond (Rainbow Trout\, 75 fish)
+LOCATION:Pampa Pond\, Whitman\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/pampa-pd-whit-whitman/

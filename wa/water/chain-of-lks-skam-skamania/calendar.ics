@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CHAIN OF LKS (SKAM) (Skamania\, WA) trout stocking
+X-WR-CALNAME:Chain of Lakes (Skamania\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-9231d91f61a9cd0c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
-SUMMARY:Stocked: CHAIN OF LKS (SKAM) (Cutthroat Trout\, 500 fish)
-LOCATION:CHAIN OF LKS (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Chain of Lakes (Cutthroat Trout\, 500 fish)
+LOCATION:Chain of Lakes\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/chain-of-lks-skam-skamania/
@@ -25,8 +25,8 @@ UID:WA-cbf270054e730e8e@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
-SUMMARY:Stocked: CHAIN OF LKS (SKAM) (Eastern Brook Trout\, 1\,576 fish)
-LOCATION:CHAIN OF LKS (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Chain of Lakes (Eastern Brook Trout\, 1\,576 fish)
+LOCATION:Chain of Lakes\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/chain-of-lks-skam-skamania/
@@ -39,8 +39,8 @@ UID:WA-be964e4f93aa0da2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
-SUMMARY:Stocked: CHAIN OF LKS (SKAM) (Brown Trout\, 2\,500 fish)
-LOCATION:CHAIN OF LKS (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Chain of Lakes (Brown Trout\, 2\,500 fish)
+LOCATION:Chain of Lakes\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/chain-of-lks-skam-skamania/
@@ -53,8 +53,8 @@ UID:WA-6ecbf710fa95594c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
-SUMMARY:Stocked: CHAIN OF LKS (SKAM) (Tiger Trout\, 1\,294 fish)
-LOCATION:CHAIN OF LKS (SKAM)\, Skamania\, Washington
+SUMMARY:Stocked: Chain of Lakes (Tiger Trout\, 1\,294 fish)
+LOCATION:Chain of Lakes\, Skamania\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/chain-of-lks-skam-skamania/

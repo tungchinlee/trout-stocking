@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:AENEAS LK (OKAN) (Okanogan\, WA) trout stocking
+X-WR-CALNAME:Aeneas Lake (Okanogan\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-098f8db7450ffa35@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
-SUMMARY:Stocked: AENEAS LK (OKAN) (Brown Trout\, 930 fish)
-LOCATION:AENEAS LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Aeneas Lake (Brown Trout\, 930 fish)
+LOCATION:Aeneas Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/aeneas-lk-okan-okanogan/
@@ -25,8 +25,8 @@ UID:WA-db423a469128a8f6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
-SUMMARY:Stocked: AENEAS LK (OKAN) (Rainbow Trout\, 2\,000 fish)
-LOCATION:AENEAS LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Aeneas Lake (Rainbow Trout\, 2\,000 fish)
+LOCATION:Aeneas Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/aeneas-lk-okan-okanogan/
@@ -39,8 +39,8 @@ UID:WA-5bdc1f827d04cf2d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
-SUMMARY:Stocked: AENEAS LK (OKAN) (Tiger Trout\, 1\,000 fish)
-LOCATION:AENEAS LK (OKAN)\, Okanogan\, Washington
+SUMMARY:Stocked: Aeneas Lake (Tiger Trout\, 1\,000 fish)
+LOCATION:Aeneas Lake\, Okanogan\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/aeneas-lk-okan-okanogan/

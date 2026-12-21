@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SWOFFORD PD (LEWI) (Lewis\, WA) trout stocking
+X-WR-CALNAME:Swofford Pond (Lewis\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-aa3b02fc56e71226@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: SWOFFORD PD (LEWI) (Rainbow Trout\, 5\,400 fish)
-LOCATION:SWOFFORD PD (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Swofford Pond (Rainbow Trout\, 5\,400 fish)
+LOCATION:Swofford Pond\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swofford-pd-lewi-lewis/
@@ -25,8 +25,8 @@ UID:WA-732a07d23e463d53@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
-SUMMARY:Stocked: SWOFFORD PD (LEWI) (Rainbow Trout\, 5\,000 fish)
-LOCATION:SWOFFORD PD (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Swofford Pond (Rainbow Trout\, 5\,000 fish)
+LOCATION:Swofford Pond\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swofford-pd-lewi-lewis/
@@ -39,8 +39,8 @@ UID:WA-5bcaa3fc7a42fa1d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
-SUMMARY:Stocked: SWOFFORD PD (LEWI) (Rainbow Trout\, 5\,600 fish)
-LOCATION:SWOFFORD PD (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Swofford Pond (Rainbow Trout\, 5\,600 fish)
+LOCATION:Swofford Pond\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swofford-pd-lewi-lewis/
@@ -53,8 +53,8 @@ UID:WA-cf840c0e6b9c70e6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
-SUMMARY:Stocked: SWOFFORD PD (LEWI) (Rainbow Trout\, 5\,600 fish)
-LOCATION:SWOFFORD PD (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Swofford Pond (Rainbow Trout\, 5\,600 fish)
+LOCATION:Swofford Pond\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swofford-pd-lewi-lewis/
@@ -67,8 +67,8 @@ UID:WA-e35ff338f0fbbeae@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
-SUMMARY:Stocked: SWOFFORD PD (LEWI) (Rainbow Trout\, 6\,000 fish)
-LOCATION:SWOFFORD PD (LEWI)\, Lewis\, Washington
+SUMMARY:Stocked: Swofford Pond (Rainbow Trout\, 6\,000 fish)
+LOCATION:Swofford Pond\, Lewis\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/swofford-pd-lewi-lewis/

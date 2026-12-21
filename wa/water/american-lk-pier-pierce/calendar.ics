@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:AMERICAN LK (PIER) (Pierce\, WA) trout stocking
+X-WR-CALNAME:American Lake (Pierce\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-79942102ed48dea0@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 2\,783 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 2\,783 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -25,8 +25,8 @@ UID:WA-aa5fea8664249cb4@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
-SUMMARY:Stocked: AMERICAN LK (PIER) (Kokanee\, 56\,112 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Kokanee\, 56\,112 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -39,8 +39,8 @@ UID:WA-199ba42a784f5829@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 1\,929 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 1\,929 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -53,8 +53,8 @@ UID:WA-930f99acb2b5df7d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 4\,000 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 4\,000 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -67,8 +67,8 @@ UID:WA-5e38fc42eb49a657@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: AMERICAN LK (PIER) (Kokanee\, 65\,667 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Kokanee\, 65\,667 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -81,8 +81,8 @@ UID:WA-54a30697aff0ca2c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: AMERICAN LK (PIER) (Kokanee\, 101\,946 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Kokanee\, 101\,946 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -95,8 +95,8 @@ UID:WA-26d621a5ff943b22@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Stocked: AMERICAN LK (PIER) (Kokanee\, 91\,419 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Kokanee\, 91\,419 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -109,8 +109,8 @@ UID:WA-de71021aa4d30253@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Stocked: AMERICAN LK (PIER) (Kokanee\, 49\,300 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Kokanee\, 49\,300 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -123,8 +123,8 @@ UID:WA-c3432f1e1b343e33@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 2\,124 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 2\,124 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -137,8 +137,8 @@ UID:WA-f2cb00b25c5d3c2d@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 100 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 100 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -151,8 +151,8 @@ UID:WA-7265ac9b15a11724@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: AMERICAN LK (PIER) (Kokanee\, 81\,985 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Kokanee\, 81\,985 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -165,8 +165,8 @@ UID:WA-23918d130e47ecf2@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Stocked: AMERICAN LK (PIER) (Kokanee\, 99\,999 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Kokanee\, 99\,999 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -179,8 +179,8 @@ UID:WA-fb236cd3572a4ac7@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 8\,000 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 8\,000 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -193,8 +193,8 @@ UID:WA-dd9ec094959591b6@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 4\,001 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 4\,001 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -207,8 +207,8 @@ UID:WA-2286f27011059994@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 5\,004 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 5\,004 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -221,8 +221,8 @@ UID:WA-fdae138392be0f57@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251126
 DTEND;VALUE=DATE:20251127
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 1\,222 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 1\,222 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/
@@ -235,8 +235,8 @@ UID:WA-ab7421f32f2c838c@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20251124
 DTEND;VALUE=DATE:20251125
-SUMMARY:Stocked: AMERICAN LK (PIER) (Rainbow Trout\, 2\,507 fish)
-LOCATION:AMERICAN LK (PIER)\, Pierce\, Washington
+SUMMARY:Stocked: American Lake (Rainbow Trout\, 2\,507 fish)
+LOCATION:American Lake\, Pierce\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/american-lk-pier-pierce/

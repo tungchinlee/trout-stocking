@@ -756,34 +756,6 @@ URL:https://tungchinlee.github.io/trout-stocking/va/water/liberty-lake-bedf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:VA-eb6a8328b731bcff@trout-stocking
-DTSTAMP:20261221T065430Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Stocked: No Stockings Today ()
-LOCATION:No Stockings Today\, Statewide\, Virginia
-DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
- rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
- no-stockings-today-statewide/
-URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
- y-statewide/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:VA-b5bf18cd1e34855d@trout-stocking
-DTSTAMP:20261221T065430Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Stocked: No Stockings Today ()
-LOCATION:No Stockings Today\, Statewide\, Virginia
-DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
- rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
- no-stockings-today-statewide/
-URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
- y-statewide/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:VA-894f6dc1d051fa86@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261110
@@ -977,34 +949,6 @@ DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
  bear-creek-reservoir-wise-res-wise/
 URL:https://tungchinlee.github.io/trout-stocking/va/water/bear-creek-reserv
  oir-wise-res-wise/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:VA-30ab83ed11642160@trout-stocking
-DTSTAMP:20261221T065430Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Stocked: No Stockings Today ()
-LOCATION:No Stockings Today\, Statewide\, Virginia
-DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
- rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
- no-stockings-today-statewide/
-URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
- y-statewide/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:VA-c68b45afeb7931f0@trout-stocking
-DTSTAMP:20261221T065430Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:Stocked: No Stockings Today ()
-LOCATION:No Stockings Today\, Statewide\, Virginia
-DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
- rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
- no-stockings-today-statewide/
-URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
- y-statewide/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1885,15 +1829,13 @@ UID:VA-f3e5f9644eafceb1@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
-SUMMARY:Stocked: Pigg River (stocked for youth event on 10/5) (Rainbow Trou
- t\, Brook Trout)
-LOCATION:Pigg River (stocked for youth event on 10/5)\, Franklin County\, V
- irginia
+SUMMARY:Stocked: Pigg River (Rainbow Trout\, Brook Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
 DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
  rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
- pigg-river-stocked-for-youth-event-on-10-5-franklin/
-URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-stocke
- d-for-youth-event-on-10-5-franklin/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//trout-stocking//static site//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DAVIS LK (FERR) (Ferry\, WA) trout stocking
+X-WR-CALNAME:Davis Lake (Ferry\, WA) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:WA-3c4daa8c9e942a42@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
-SUMMARY:Stocked: DAVIS LK (FERR) (Cutthroat Trout\, 6\,030 fish)
-LOCATION:DAVIS LK (FERR)\, Ferry\, Washington
+SUMMARY:Stocked: Davis Lake (Cutthroat Trout\, 6\,030 fish)
+LOCATION:Davis Lake\, Ferry\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-ferr-ferry/
@@ -25,8 +25,8 @@ UID:WA-96de75412dfaca04@trout-stocking
 DTSTAMP:20261221T065430Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-SUMMARY:Stocked: DAVIS LK (FERR) (Cutthroat Trout\, 1\,001 fish)
-LOCATION:DAVIS LK (FERR)\, Ferry\, Washington
+SUMMARY:Stocked: Davis Lake (Cutthroat Trout\, 1\,001 fish)
+LOCATION:Davis Lake\, Ferry\, Washington
 DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
  Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
  r/davis-lk-ferr-ferry/

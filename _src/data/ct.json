@@ -3828,14 +3828,14 @@
   }
  ],
  "meta": {
-  "last_attempt": "2026-12-21T07:52:32+00:00",
+  "last_attempt": "2026-12-21T08:36:37+00:00",
   "status": "ok",
   "error": null,
-  "last_success": "2026-12-21T07:52:32+00:00",
+  "last_success": "2026-12-21T08:36:37+00:00",
   "fetched_rows": 264,
   "requests": 2,
   "geometry_status": "ok",
-  "geometry_updated": "2026-12-21T07:52:32+00:00"
+  "geometry_updated": "2026-12-21T08:36:37+00:00"
  },
  "name": "Connecticut",
  "agency": "Connecticut Department of Energy and Environmental Protection (DEEP)",

@@ -7,8 +7,22 @@ X-WR-CALNAME:Beach Pond (New London\, CT) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:CT-a313f0ec65f2652b@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Stocked: Beach Pond (Trout (species not listed))
+LOCATION:Beach Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/beach-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/beach-pond-new-lo
+ ndon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:CT-b4338a46678eda39@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Stocked: Beach Pond (Trout (species not listed))

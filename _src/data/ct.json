@@ -2,6 +2,396 @@
  "state": "CT",
  "entries": [
   {
+   "id": "1d023acc8bd7e655",
+   "state": "CT",
+   "water": "Squantz Pond",
+   "county": "Fairfield",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-17",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "New Fairfield, Sherman",
+   "category": "Trout Management Lake",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "429c3a71d4d20c76",
+   "state": "CT",
+   "water": "Quonnipaug Lake",
+   "county": "New Haven",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-17",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Guilford",
+   "category": "Trout Management Lake",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "c73ee6ad31ca7ab2",
+   "state": "CT",
+   "water": "Mohegan Park Pond",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-17",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Norwich",
+   "category": "Community Fishing Waters",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "f3b48ec9b34e968d",
+   "state": "CT",
+   "water": "Chatfield Hollow POND/Schreeder Pond",
+   "county": "Middlesex",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-17",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Killingworth",
+   "category": "Trout Park",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "7323b87dc7382854",
+   "state": "CT",
+   "water": "Black Pond (Meriden/Middlefield)",
+   "county": "Middlesex",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-17",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Middlefield, Meriden",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "d51571a3afe6cbbf",
+   "state": "CT",
+   "water": "West Hill Pond",
+   "county": "Litchfield",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-16",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Barkhamsted, New Hartford",
+   "category": "Trout Management Lake",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "37101fa6c4dc4f54",
+   "state": "CT",
+   "water": "Highland Lake",
+   "county": "Litchfield",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-16",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Winchester",
+   "category": "Trout Management Lake",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "e629285a1e55d22b",
+   "state": "CT",
+   "water": "Long Pond",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-15",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "N. Stonington, Ledyard",
+   "category": "Trout Management Lake",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "96e2d8c5d2d2bfd3",
+   "state": "CT",
+   "water": "Cedar Lake",
+   "county": "Middlesex",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-15",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Chester",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "a313f0ec65f2652b",
+   "state": "CT",
+   "water": "Beach Pond",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-15",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Voluntown",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "ebd1a53bb858bf65",
+   "state": "CT",
+   "water": "Amos Lake",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-11",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Preston",
+   "category": "Trout Management Lake",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "04691e1b9882b762",
+   "state": "CT",
+   "water": "Shetucket River",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-09",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Windham, Scotland, Sprague",
+   "category": "Trophy Trout Area",
+   "water_type": "River/stream"
+  },
+  {
+   "id": "02ee26c5971b271f",
+   "state": "CT",
+   "water": "Naugatuck River (TMA)",
+   "county": "Litchfield",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-08",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Harwinton, Litchfield",
+   "category": "Trout Management Area",
+   "water_type": "River/stream"
+  },
+  {
+   "id": "e4c8c60624fd87dd",
+   "state": "CT",
+   "water": "Naugatuck River (Lower)",
+   "county": "New Haven",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-08",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Waterbury - Beacon Falls",
+   "category": "Trophy Trout Area",
+   "water_type": "River/stream"
+  },
+  {
+   "id": "b321732a12361004",
+   "state": "CT",
+   "water": "Uncas Lake",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-04",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Lyme",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "85db16b75b6cd744",
+   "state": "CT",
+   "water": "Millers Pond",
+   "county": "Middlesex",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-04",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Durham",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "c5b98d5c6168ebcd",
+   "state": "CT",
+   "water": "Horse Pond",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-04",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Salem",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "82fee0e64e50850b",
+   "state": "CT",
+   "water": "Higganum Reservoir",
+   "county": "Middlesex",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-04",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Haddam",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "5e99fb5f4b046674",
+   "state": "CT",
+   "water": "Gardner Lake",
+   "county": "New London",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-04",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Salem, Bozrah",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "7a89b403c7eff090",
+   "state": "CT",
+   "water": "Pickett's Pond",
+   "county": "New Haven",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-03",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Derby",
+   "category": "Community Fishing Waters",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "edb20d92c8f5e080",
+   "state": "CT",
+   "water": "Nells Rock Reservoir/Lake Hope/Shelton Res #3",
+   "county": "Fairfield",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-03",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Shelton",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "5ed5be68a6679277",
+   "state": "CT",
+   "water": "Mashapaug Lake",
+   "county": "Tolland",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-03",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Union",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "6caf19a48b0e34bd",
+   "state": "CT",
+   "water": "Great Hollow Lake at Wolfe Park",
+   "county": "Fairfield",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-03",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Monroe",
+   "category": "Trout Park",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "7a9c091100452003",
+   "state": "CT",
+   "water": "Coventry Lake",
+   "county": "Tolland",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-03",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Coventry",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "3c21be9a378a7691",
+   "state": "CT",
+   "water": "Colony Park Pond",
+   "county": "New Haven",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-03",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Ansonia",
+   "category": "Community Fishing Waters",
+   "water_type": "Lake/pond"
+  },
+  {
+   "id": "f1b2f295f7ff988d",
+   "state": "CT",
+   "water": "Bigelow Pond",
+   "county": "Tolland",
+   "species": [
+    "Trout (species not listed)"
+   ],
+   "date": "2026-12-03",
+   "quantity": null,
+   "source_url": "https://experience.arcgis.com/experience/6c0723c5e1174e0c85197d0caee20bc7/page/Page",
+   "town": "Union",
+   "category": "No Special Management",
+   "water_type": "Lake/pond"
+  },
+  {
    "id": "6a454f49aa0078ac",
    "state": "CT",
    "water": "West Side Pond",
@@ -3828,14 +4218,14 @@
   }
  ],
  "meta": {
-  "last_attempt": "2026-12-21T08:36:37+00:00",
+  "last_attempt": "2026-12-21T20:14:25+00:00",
   "status": "ok",
   "error": null,
-  "last_success": "2026-12-21T08:36:37+00:00",
+  "last_success": "2026-12-21T20:14:25+00:00",
   "fetched_rows": 264,
   "requests": 2,
   "geometry_status": "ok",
-  "geometry_updated": "2026-12-21T08:36:37+00:00"
+  "geometry_updated": "2026-12-21T20:14:25+00:00"
  },
  "name": "Connecticut",
  "agency": "Connecticut Department of Energy and Environmental Protection (DEEP)",

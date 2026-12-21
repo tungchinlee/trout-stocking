@@ -8,8 +8,23 @@ X-WR-CALNAME:Chatfield Hollow POND/Schreeder Pond (Middlesex\, CT) trout st
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:CT-f3b48ec9b34e968d@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: Chatfield Hollow POND/Schreeder Pond (Trout (species not l
+ isted))
+LOCATION:Chatfield Hollow POND/Schreeder Pond\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/chatfield-hollow-pond-schreeder-pond-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/chatfield-hollow-
+ pond-schreeder-pond-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:CT-b573e0a86087eedf@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Chatfield Hollow POND/Schreeder Pond (Trout (species not l

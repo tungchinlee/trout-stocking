@@ -8,8 +8,25 @@ X-WR-CALNAME:Nells Rock Reservoir/Lake Hope/Shelton Res #3 (Fairfield\, CT)
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:CT-edb20d92c8f5e080@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Nells Rock Reservoir/Lake Hope/Shelton Res #3 (Trout (spec
+ ies not listed))
+LOCATION:Nells Rock Reservoir/Lake Hope/Shelton Res #3\, Fairfield\, Connec
+ ticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/nells-rock-reservoir-lake-hope-shelton-res-3-fairfiel
+ d/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/nells-rock-reserv
+ oir-lake-hope-shelton-res-3-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:CT-33a4d54d901eb18d@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Stocked: Nells Rock Reservoir/Lake Hope/Shelton Res #3 (Trout (spec

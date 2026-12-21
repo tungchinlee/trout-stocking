@@ -8,8 +8,23 @@ X-WR-CALNAME:Black Pond (Meriden/Middlefield) (Middlesex\, CT) trout stocki
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:CT-7323b87dc7382854@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: Black Pond (Meriden/Middlefield) (Trout (species not liste
+ d))
+LOCATION:Black Pond (Meriden/Middlefield)\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/black-pond-meriden-middlefield-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/black-pond-meride
+ n-middlefield-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:CT-8a8477c088725e5f@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Stocked: Black Pond (Meriden/Middlefield) (Trout (species not liste

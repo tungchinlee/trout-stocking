@@ -7,8 +7,22 @@ X-WR-CALNAME:Highland Lake (Litchfield\, CT) trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:CT-37101fa6c4dc4f54@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Stocked: Highland Lake (Trout (species not listed))
+LOCATION:Highland Lake\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/highland-lake-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/highland-lake-lit
+ chfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:CT-60fa6ecbeee3662e@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Stocked: Highland Lake (Trout (species not listed))

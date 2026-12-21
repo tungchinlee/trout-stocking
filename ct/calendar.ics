@@ -7,8 +7,378 @@ X-WR-CALNAME:CT trout stocking
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:CT-1d023acc8bd7e655@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: Squantz Pond (Trout (species not listed))
+LOCATION:Squantz Pond\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/squantz-pond-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/squantz-pond-fair
+ field/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-429c3a71d4d20c76@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: Quonnipaug Lake (Trout (species not listed))
+LOCATION:Quonnipaug Lake\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quonnipaug-lake-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quonnipaug-lake-n
+ ew-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-c73ee6ad31ca7ab2@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: Mohegan Park Pond (Trout (species not listed))
+LOCATION:Mohegan Park Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mohegan-park-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mohegan-park-pond
+ -new-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f3b48ec9b34e968d@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: Chatfield Hollow POND/Schreeder Pond (Trout (species not l
+ isted))
+LOCATION:Chatfield Hollow POND/Schreeder Pond\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/chatfield-hollow-pond-schreeder-pond-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/chatfield-hollow-
+ pond-schreeder-pond-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-7323b87dc7382854@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: Black Pond (Meriden/Middlefield) (Trout (species not liste
+ d))
+LOCATION:Black Pond (Meriden/Middlefield)\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/black-pond-meriden-middlefield-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/black-pond-meride
+ n-middlefield-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-d51571a3afe6cbbf@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Stocked: West Hill Pond (Trout (species not listed))
+LOCATION:West Hill Pond\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/west-hill-pond-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/west-hill-pond-li
+ tchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-37101fa6c4dc4f54@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Stocked: Highland Lake (Trout (species not listed))
+LOCATION:Highland Lake\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/highland-lake-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/highland-lake-lit
+ chfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-e629285a1e55d22b@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Stocked: Long Pond (Trout (species not listed))
+LOCATION:Long Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/long-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/long-pond-new-lon
+ don/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-96e2d8c5d2d2bfd3@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Stocked: Cedar Lake (Trout (species not listed))
+LOCATION:Cedar Lake\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/cedar-lake-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/cedar-lake-middle
+ sex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-a313f0ec65f2652b@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Stocked: Beach Pond (Trout (species not listed))
+LOCATION:Beach Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/beach-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/beach-pond-new-lo
+ ndon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-ebd1a53bb858bf65@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Stocked: Amos Lake (Trout (species not listed))
+LOCATION:Amos Lake\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/amos-lake-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/amos-lake-new-lon
+ don/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-04691e1b9882b762@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Stocked: Shetucket River (Trout (species not listed))
+LOCATION:Shetucket River\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/shetucket-river-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/shetucket-river-n
+ ew-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-02ee26c5971b271f@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Stocked: Naugatuck River (TMA) (Trout (species not listed))
+LOCATION:Naugatuck River (TMA)\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/naugatuck-river-tma-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/naugatuck-river-t
+ ma-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-e4c8c60624fd87dd@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Stocked: Naugatuck River (Lower) (Trout (species not listed))
+LOCATION:Naugatuck River (Lower)\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/naugatuck-river-lower-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/naugatuck-river-l
+ ower-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-b321732a12361004@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Stocked: Uncas Lake (Trout (species not listed))
+LOCATION:Uncas Lake\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/uncas-lake-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/uncas-lake-new-lo
+ ndon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-85db16b75b6cd744@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Stocked: Millers Pond (Trout (species not listed))
+LOCATION:Millers Pond\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/millers-pond-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/millers-pond-midd
+ lesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-c5b98d5c6168ebcd@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Stocked: Horse Pond (Trout (species not listed))
+LOCATION:Horse Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/horse-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/horse-pond-new-lo
+ ndon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-82fee0e64e50850b@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Stocked: Higganum Reservoir (Trout (species not listed))
+LOCATION:Higganum Reservoir\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/higganum-reservoir-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/higganum-reservoi
+ r-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-5e99fb5f4b046674@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Stocked: Gardner Lake (Trout (species not listed))
+LOCATION:Gardner Lake\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/gardner-lake-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/gardner-lake-new-
+ london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-7a89b403c7eff090@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Pickett's Pond (Trout (species not listed))
+LOCATION:Pickett's Pond\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pickett-s-pond-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pickett-s-pond-ne
+ w-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-edb20d92c8f5e080@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Nells Rock Reservoir/Lake Hope/Shelton Res #3 (Trout (spec
+ ies not listed))
+LOCATION:Nells Rock Reservoir/Lake Hope/Shelton Res #3\, Fairfield\, Connec
+ ticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/nells-rock-reservoir-lake-hope-shelton-res-3-fairfiel
+ d/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/nells-rock-reserv
+ oir-lake-hope-shelton-res-3-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-5ed5be68a6679277@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Mashapaug Lake (Trout (species not listed))
+LOCATION:Mashapaug Lake\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mashapaug-lake-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mashapaug-lake-to
+ lland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-6caf19a48b0e34bd@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Great Hollow Lake at Wolfe Park (Trout (species not listed
+ ))
+LOCATION:Great Hollow Lake at Wolfe Park\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/great-hollow-lake-at-wolfe-park-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/great-hollow-lake
+ -at-wolfe-park-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-7a9c091100452003@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Coventry Lake (Trout (species not listed))
+LOCATION:Coventry Lake\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/coventry-lake-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/coventry-lake-tol
+ land/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-3c21be9a378a7691@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Colony Park Pond (Trout (species not listed))
+LOCATION:Colony Park Pond\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/colony-park-pond-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/colony-park-pond-
+ new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f1b2f295f7ff988d@trout-stocking
+DTSTAMP:20261221T201425Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Stocked: Bigelow Pond (Trout (species not listed))
+LOCATION:Bigelow Pond\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/bigelow-pond-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/bigelow-pond-toll
+ and/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:CT-6a454f49aa0078ac@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Stocked: West Side Pond (Trout (species not listed))
@@ -22,7 +392,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-25daa04454468671@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Stocked: Tyler Lake (Trout (species not listed))
@@ -36,7 +406,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-5fe623ea5d816800@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Stocked: Stillwater Pond (Trout (species not listed))
@@ -50,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-3c580dd6b7282bf5@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Stocked: Naugatuck River (TMA) (Trout (species not listed))
@@ -64,7 +434,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-ed052edd6fdc95b4@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Stocked: Naugatuck River (Lower) (Trout (species not listed))
@@ -78,7 +448,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-ddecf4b6e9432606@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Stocked: Long Pond (Trout (species not listed))
@@ -92,7 +462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-9bec5b8d7456c153@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Stocked: Billings Lake (Trout (species not listed))
@@ -106,7 +476,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-bd24c18ab659a177@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Stocked: Shetucket River (Trout (species not listed))
@@ -120,7 +490,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-8a8477c088725e5f@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Stocked: Black Pond (Meriden/Middlefield) (Trout (species not liste
@@ -135,7 +505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-60fa6ecbeee3662e@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Stocked: Highland Lake (Trout (species not listed))
@@ -149,7 +519,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-8e3fa2ec1bfc34ae@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Stocked: East Twin Lake (Trout (species not listed))
@@ -163,7 +533,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-b4338a46678eda39@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Stocked: Beach Pond (Trout (species not listed))
@@ -177,7 +547,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-373f984dc50c1dce@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Stocked: Pequabuck River (Rockwell Park - Blvd.) (Trout (species no
@@ -192,7 +562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-28006c81824a1f8a@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Stocked: Pequabuck River (RT 229 to 177) (Trout (species not listed
@@ -207,7 +577,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-df56c3e917a7ec51@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Stocked: Rogers Lake (Trout (species not listed))
@@ -221,7 +591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-8b4343fd632ad773@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Stocked: Lake Wintergreen (Trout (species not listed))
@@ -235,7 +605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-3eb8d484333b55a7@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Stocked: Crystal Lake (Trout (species not listed))
@@ -249,7 +619,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-4a2c7cdc6af73e66@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Wharton Brook Pond (Trout (species not listed))
@@ -263,7 +633,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-532685eb43f00f99@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: West Hill Pond (Trout (species not listed))
@@ -277,7 +647,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-3bcdf37eeccd8b73@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Valley Falls Park Pond (Trout (species not listed))
@@ -291,7 +661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-457bfaf2e15cd686@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Squantz Pond (Trout (species not listed))
@@ -305,7 +675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-a59864293776a158@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Southford Falls Pond (Trout (species not listed))
@@ -319,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-c35d520150516912@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Mohegan Park Pond (Trout (species not listed))
@@ -333,7 +703,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-01a034067693edc4@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: McGovern Pond (Trout (species not listed))
@@ -347,7 +717,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-59c8980a5cd7b30e@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Day Pond (Trout (species not listed))
@@ -361,7 +731,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-b573e0a86087eedf@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Chatfield Hollow POND/Schreeder Pond (Trout (species not l
@@ -376,7 +746,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-b0dd992b3e96720b@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Black Rock Pond (Trout (species not listed))
@@ -390,7 +760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-3eae7863deff175a@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Beaver Brook Park Ponds (Trout (species not listed))
@@ -404,7 +774,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-dc46517a391faaff@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Stocked: Ball Pond (Trout (species not listed))
@@ -418,7 +788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-ed02e72bc1eabb16@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Stocked: Natchaug River Trout Park (Trout (species not listed))
@@ -432,7 +802,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-e36e6d1c49693456@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Stocked: Natchaug River (Trout (species not listed))
@@ -446,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-9f3ae1d066c1d6db@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Stocked: Willimantic River (below TMA) (Trout (species not listed))
@@ -460,7 +830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-ab05ce2acfcb5e54@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Stocked: Willimantic River (above TMA) (Trout (species not listed))
@@ -474,7 +844,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-fce22243b41a307b@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Stocked: Wauregan Reservoir (Trout (species not listed))
@@ -488,7 +858,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-930b628c31b1a76e@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Stocked: Little River (Oxford)\, WTMA (Trout (species not listed))
@@ -502,7 +872,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-fe8693f67d3c347d@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Stocked: Little River (Oxford)\, Open (Trout (species not listed))
@@ -516,7 +886,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-bfc29f7ab42ddd58@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Stocked: Shunock Brook (Trout (species not listed))
@@ -530,7 +900,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-01c179cbbeec29c2@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Stocked: Pachaug River (Trout (species not listed))
@@ -544,7 +914,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-f8873b4d329a301a@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Stocked: Fenton River (Trout (species not listed))
@@ -558,7 +928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-35a2e3f151e74f25@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Stocked: Blackwells Brook (Trout (species not listed))
@@ -572,7 +942,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-d69e150b5348b5c7@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Stocked: Naugatuck River (Upper) (Trout (species not listed))
@@ -586,7 +956,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-697c27d17fe41451@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Stocked: Blackledge River (lower) (Trout (species not listed))
@@ -600,7 +970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-10c309f4847bb257@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Stocked: Wepawaug River (Trout (species not listed))
@@ -614,7 +984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-8d8e2d4382159d65@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Stocked: Quinebaug River (Thompson) (Trout (species not listed))
@@ -628,7 +998,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-130226ed45b64308@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Stocked: Quinebaug River (Putnam) (Trout (species not listed))
@@ -642,7 +1012,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-f528e16cf6dced5f@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Stocked: Quinebaug River (Killingly\, Plainfield\, Canterbury) (Tro
@@ -659,7 +1029,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-09afe5773de6a75e@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Stocked: Quinebaug River (Killingly) (Trout (species not listed))
@@ -673,7 +1043,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-b5ca08f762c49803@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Stocked: Moosup River (Trout (species not listed))
@@ -687,7 +1057,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-ad479b00e845f6e6@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Stocked: Stanley Quarter Park Pond (Trout (species not listed))
@@ -701,7 +1071,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-e55137e5bf0b3c0b@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Stocked: Rogers Park Pond (Trout (species not listed))
@@ -715,7 +1085,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-bfd66446830167f7@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Stocked: Pine Lake (Trout (species not listed))
@@ -729,7 +1099,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-14d83091db2fa6b1@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:Stocked: Salmon River TMA (Trout (species not listed))
@@ -743,7 +1113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-fff8cd6b3be9de0a@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:Stocked: Salmon River (Trout (species not listed))
@@ -757,7 +1127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-2851ba3a4f19c956@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:Stocked: Mill River\, TMA (Trout (species not listed))
@@ -771,7 +1141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-2c1ed589b2743a47@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:Stocked: Great Hollow Lake at Wolfe Park (Trout (species not listed
@@ -786,7 +1156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-2dd5bb3e8437abd7@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Stocked: Candlewood Lake (Trout (species not listed))
@@ -800,7 +1170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-a225e500076400fd@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Stocked: Mohawk Pond (Trout (species not listed))
@@ -814,7 +1184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-2184bce6c095cc44@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Stocked: Bunnells Pond (Beardsley Park Pond) (Trout (species not li
@@ -829,7 +1199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-a5f07e77b6b5690e@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Stocked: Black Pond (Woodstock) (Trout (species not listed))
@@ -843,7 +1213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-bfe351aa57f813d8@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Stocked: Quonnipaug Lake (Trout (species not listed))
@@ -857,7 +1227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-830ed8740b10c58e@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Stocked: Pickett's Pond (Trout (species not listed))
@@ -871,7 +1241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-661b675e4f908f3a@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Stocked: Pequonnock River (Trumbull Basin) (Trout (species not list
@@ -886,7 +1256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-63e5d27cdb451a3a@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Stocked: Colony Park Pond (Trout (species not listed))
@@ -900,7 +1270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-8902cc3a6656c912@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Stocked: Cedar Lake (Trout (species not listed))
@@ -914,7 +1284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-72e13c2d7278caee@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Stocked: Scantic River (upper) (Trout (species not listed))
@@ -928,7 +1298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-08bd84dbe4b567db@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Stocked: Sawmill Pond (Trout (species not listed))
@@ -942,7 +1312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-0c69e66ddeec5cb0@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Stocked: Mianus River\, TMA (Trout (species not listed))
@@ -956,7 +1326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-8d362d721ce7d4ca@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Stocked: Mashapaug Lake (Trout (species not listed))
@@ -970,7 +1340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-93348eb18f068528@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Stocked: Hewitt Fly Pond-Gallup Pond (Trout (species not listed))
@@ -984,7 +1354,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-9da65b6c22441ef9@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Stocked: Bigelow Pond (Trout (species not listed))
@@ -998,7 +1368,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-a6c154364843defa@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Stocked: Roaring Brook (Glastonbury) (Trout (species not listed))
@@ -1012,7 +1382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-2dcd80f38823d247@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Stocked: Pomperaug River (Trout (species not listed))
@@ -1026,7 +1396,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-f0ac4cdbc52e4058@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Stocked: Mill River (Sleeping Giant SP) (Trout (species not listed)
@@ -1041,7 +1411,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-8f1a5d715eddd453@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Stocked: Hockanum River TMA (Trout (species not listed))
@@ -1055,7 +1425,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-e7df4a23c9832b5c@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Stocked: Angus Park Pond (Trout (species not listed))
@@ -1069,7 +1439,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-871c5ae4030db13c@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Stocked: Stratton Brook Trout Park (Trout (species not listed))
@@ -1083,7 +1453,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-98adb7a9cc2c9b0c@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Stocked: Salmon Brook\, E. Branch (WTMA) (Trout (species not listed
@@ -1098,7 +1468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-f79d46386fdb17e8@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Stocked: Salmon Brook\, E. Branch (Open) (Trout (species not listed
@@ -1113,7 +1483,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-2b49d65c948be84c@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Stocked: Gardner Lake (Trout (species not listed))
@@ -1127,7 +1497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-80e4d771280ac39f@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Stocked: Christensen's Pond (Trout (species not listed))
@@ -1141,7 +1511,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-da1c3c07d55512e9@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Stocked: Amos Lake (Trout (species not listed))
@@ -1155,7 +1525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-156b46ffce0c39dc@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Stocked: Yantic River TMA (Trout (species not listed))
@@ -1169,7 +1539,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-a2ab1ad3b6fe7f43@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Stocked: Mt. Tom Pond (Trout (species not listed))
@@ -1183,7 +1553,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-4fde6312e8bd7e87@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Stocked: Hammonasset River TMA (Trout (species not listed))
@@ -1197,7 +1567,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-c8bcbbd1e63491e5@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Stocked: Hammonasset River (Trout (species not listed))
@@ -1211,7 +1581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-c595d96064cc6a32@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Stocked: Coventry Lake (Trout (species not listed))
@@ -1225,7 +1595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-3dd9d8764efbf3f0@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Stocked: Center Springs Park Pond (Trout (species not listed))
@@ -1239,7 +1609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-606dbb2e3e7f62db@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:Stocked: Saugatuck River (Fly) (Trout (species not listed))
@@ -1253,7 +1623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-1d6b7c45f02ad0e3@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:Stocked: Moosup River TMA (Trout (species not listed))
@@ -1267,7 +1637,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-4a809017c4d22bb5@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:Stocked: East Aspetuck River (Trout (species not listed))
@@ -1281,7 +1651,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-91ebe10ae25151e4@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 SUMMARY:Stocked: Willimantic River TMA (Trout (species not listed))
@@ -1295,7 +1665,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-7db8e735aba648c6@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:Stocked: Roseland Lake (Trout (species not listed))
@@ -1309,7 +1679,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-a4dbf7db695958a7@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:Stocked: Mashamoquet Brook (Trout (species not listed))
@@ -1323,7 +1693,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-31f10877410f612d@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Stocked: Quinnipiac River (Trout (species not listed))
@@ -1337,7 +1707,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-49df7670c4f7227b@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Stocked: Farmington River 5 (RT 177 Downstream to Rte 4.) (Trout (s
@@ -1354,7 +1724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-2a010b3d84d6f376@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Stocked: Farmington River 4 (Lower Collinsville to RT 177) (Trout (
@@ -1371,7 +1741,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-4a687e975e6094d9@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Stocked: Blackberry River\, WTMA (Trout (species not listed))
@@ -1385,7 +1755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-f54ce0b6dd21f46a@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Stocked: Tenmile River (Bulls Bridge TMA) (Trout (species not liste
@@ -1400,7 +1770,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-f677e7814faeec1c@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Stocked: Housatonic River (Upper TMA) (Trout (species not listed))
@@ -1414,7 +1784,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-e47e734531e83005@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Stocked: Housatonic River (Bulls Bridge TMA) (Trout (species not li
@@ -1429,7 +1799,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CT-dcfffb9ada8bfc25@trout-stocking
-DTSTAMP:20261221T083637Z
+DTSTAMP:20261221T201425Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Stocked: Farmington River 3 (Rt. 219 to Rt. 177) (Trout (species no

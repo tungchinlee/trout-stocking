@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WATCH LK (LEWI) (Lewis\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-bd122a1a0a837970@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Stocked: WATCH LK (LEWI) (Cutthroat Trout\, 800 fish)
+LOCATION:WATCH LK (LEWI)\, Lewis\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/watch-lk-lewi-lewis/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/watch-lk-lewi-lew
+ is/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

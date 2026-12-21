@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TOAD LK (WHAT) (Whatcom\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-7da27af038ffd8f9@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Stocked: TOAD LK (WHAT) (Rainbow Trout\, 2\,700 fish)
+LOCATION:TOAD LK (WHAT)\, Whatcom\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/toad-lk-what-whatcom/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/toad-lk-what-what
+ com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e8020fb983f1978d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Stocked: TOAD LK (WHAT) (Rainbow Trout\, 2\,100 fish)
+LOCATION:TOAD LK (WHAT)\, Whatcom\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/toad-lk-what-whatcom/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/toad-lk-what-what
+ com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

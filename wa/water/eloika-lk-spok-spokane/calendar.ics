@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ELOIKA LK (SPOK) (Spokane\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-6bd7a6253e983bf5@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: ELOIKA LK (SPOK) (Brown Trout\, 2\,000 fish)
+LOCATION:ELOIKA LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/eloika-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/eloika-lk-spok-sp
+ okane/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

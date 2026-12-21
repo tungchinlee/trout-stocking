@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Middle Fork Holston River (Marion) (Smyth County\, VA) trout s
+ tocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-867e42c6b4079adc@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-bd7e9086a00668fe@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7b188be5a7b855bd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ba8657c15d329a64@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a3fc22149c3fde21@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout\, Brown 
+ Trout\, Brook Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ad43c124c019cf85@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d5890955f01e43d1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-efcaedc6040c9ad7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:Stocked: Middle Fork Holston River (Marion) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Marion)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-marion-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-marion-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

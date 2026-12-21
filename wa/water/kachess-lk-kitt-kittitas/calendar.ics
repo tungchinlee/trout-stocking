@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KACHESS LK (KITT) (Kittitas\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-49f9778adad3d57f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Stocked: KACHESS LK (KITT) (Cutthroat Trout\, 79\,453 fish)
+LOCATION:KACHESS LK (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/kachess-lk-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/kachess-lk-kitt-k
+ ittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-541f4ed462fec0cf@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:Stocked: KACHESS LK (KITT) (Kokanee\, 153\,300 fish)
+LOCATION:KACHESS LK (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/kachess-lk-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/kachess-lk-kitt-k
+ ittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-db86e6a217fc41da@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:Stocked: KACHESS LK (KITT) (Kokanee\, 146\,300 fish)
+LOCATION:KACHESS LK (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/kachess-lk-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/kachess-lk-kitt-k
+ ittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

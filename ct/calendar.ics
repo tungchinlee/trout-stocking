@@ -1,0 +1,1445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CT trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-6a454f49aa0078ac@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: West Side Pond (Trout (species not listed))
+LOCATION:West Side Pond\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/west-side-pond-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/west-side-pond-li
+ tchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-25daa04454468671@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Tyler Lake (Trout (species not listed))
+LOCATION:Tyler Lake\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/tyler-lake-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/tyler-lake-litchf
+ ield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-5fe623ea5d816800@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Stillwater Pond (Trout (species not listed))
+LOCATION:Stillwater Pond\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/stillwater-pond-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/stillwater-pond-l
+ itchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-3c580dd6b7282bf5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Naugatuck River (TMA) (Trout (species not listed))
+LOCATION:Naugatuck River (TMA)\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/naugatuck-river-tma-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/naugatuck-river-t
+ ma-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-ed052edd6fdc95b4@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Naugatuck River (Lower) (Trout (species not listed))
+LOCATION:Naugatuck River (Lower)\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/naugatuck-river-lower-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/naugatuck-river-l
+ ower-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-ddecf4b6e9432606@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Long Pond (Trout (species not listed))
+LOCATION:Long Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/long-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/long-pond-new-lon
+ don/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-9bec5b8d7456c153@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Billings Lake (Trout (species not listed))
+LOCATION:Billings Lake\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/billings-lake-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/billings-lake-new
+ -london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-bd24c18ab659a177@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Stocked: Shetucket River (Trout (species not listed))
+LOCATION:Shetucket River\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/shetucket-river-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/shetucket-river-n
+ ew-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-8a8477c088725e5f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Stocked: Black Pond (Meriden/Middlefield) (Trout (species not liste
+ d))
+LOCATION:Black Pond (Meriden/Middlefield)\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/black-pond-meriden-middlefield-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/black-pond-meride
+ n-middlefield-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-60fa6ecbeee3662e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Stocked: Highland Lake (Trout (species not listed))
+LOCATION:Highland Lake\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/highland-lake-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/highland-lake-lit
+ chfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-8e3fa2ec1bfc34ae@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Stocked: East Twin Lake (Trout (species not listed))
+LOCATION:East Twin Lake\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/east-twin-lake-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/east-twin-lake-li
+ tchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-b4338a46678eda39@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Stocked: Beach Pond (Trout (species not listed))
+LOCATION:Beach Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/beach-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/beach-pond-new-lo
+ ndon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-373f984dc50c1dce@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Stocked: Pequabuck River (Rockwell Park - Blvd.) (Trout (species no
+ t listed))
+LOCATION:Pequabuck River (Rockwell Park - Blvd.)\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pequabuck-river-rockwell-park-blvd-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pequabuck-river-r
+ ockwell-park-blvd-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-28006c81824a1f8a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Stocked: Pequabuck River (RT 229 to 177) (Trout (species not listed
+ ))
+LOCATION:Pequabuck River (RT 229 to 177)\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pequabuck-river-rt-229-to-177-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pequabuck-river-r
+ t-229-to-177-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-df56c3e917a7ec51@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Stocked: Rogers Lake (Trout (species not listed))
+LOCATION:Rogers Lake\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/rogers-lake-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/rogers-lake-new-l
+ ondon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-8b4343fd632ad773@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Stocked: Lake Wintergreen (Trout (species not listed))
+LOCATION:Lake Wintergreen\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/lake-wintergreen-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/lake-wintergreen-
+ new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-3eb8d484333b55a7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Stocked: Crystal Lake (Trout (species not listed))
+LOCATION:Crystal Lake\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/crystal-lake-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/crystal-lake-toll
+ and/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-4a2c7cdc6af73e66@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Wharton Brook Pond (Trout (species not listed))
+LOCATION:Wharton Brook Pond\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/wharton-brook-pond-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/wharton-brook-pon
+ d-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-532685eb43f00f99@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: West Hill Pond (Trout (species not listed))
+LOCATION:West Hill Pond\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/west-hill-pond-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/west-hill-pond-li
+ tchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-3bcdf37eeccd8b73@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Valley Falls Park Pond (Trout (species not listed))
+LOCATION:Valley Falls Park Pond\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/valley-falls-park-pond-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/valley-falls-park
+ -pond-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-457bfaf2e15cd686@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Squantz Pond (Trout (species not listed))
+LOCATION:Squantz Pond\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/squantz-pond-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/squantz-pond-fair
+ field/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-a59864293776a158@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Southford Falls Pond (Trout (species not listed))
+LOCATION:Southford Falls Pond\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/southford-falls-pond-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/southford-falls-p
+ ond-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-c35d520150516912@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Mohegan Park Pond (Trout (species not listed))
+LOCATION:Mohegan Park Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mohegan-park-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mohegan-park-pond
+ -new-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-01a034067693edc4@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: McGovern Pond (Trout (species not listed))
+LOCATION:McGovern Pond\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mcgovern-pond-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mcgovern-pond-har
+ tford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-59c8980a5cd7b30e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Day Pond (Trout (species not listed))
+LOCATION:Day Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/day-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/day-pond-new-lond
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-b573e0a86087eedf@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Chatfield Hollow POND/Schreeder Pond (Trout (species not l
+ isted))
+LOCATION:Chatfield Hollow POND/Schreeder Pond\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/chatfield-hollow-pond-schreeder-pond-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/chatfield-hollow-
+ pond-schreeder-pond-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-b0dd992b3e96720b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Black Rock Pond (Trout (species not listed))
+LOCATION:Black Rock Pond\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/black-rock-pond-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/black-rock-pond-l
+ itchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-3eae7863deff175a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Beaver Brook Park Ponds (Trout (species not listed))
+LOCATION:Beaver Brook Park Ponds\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/beaver-brook-park-ponds-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/beaver-brook-park
+ -ponds-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-dc46517a391faaff@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Ball Pond (Trout (species not listed))
+LOCATION:Ball Pond\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/ball-pond-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/ball-pond-fairfie
+ ld/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-ed02e72bc1eabb16@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Stocked: Natchaug River Trout Park (Trout (species not listed))
+LOCATION:Natchaug River Trout Park\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/natchaug-river-trout-park-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/natchaug-river-tr
+ out-park-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-e36e6d1c49693456@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Stocked: Natchaug River (Trout (species not listed))
+LOCATION:Natchaug River\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/natchaug-river-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/natchaug-river-wi
+ ndham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-9f3ae1d066c1d6db@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: Willimantic River (below TMA) (Trout (species not listed))
+LOCATION:Willimantic River (below TMA)\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/willimantic-river-below-tma-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/willimantic-river
+ -below-tma-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-ab05ce2acfcb5e54@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: Willimantic River (above TMA) (Trout (species not listed))
+LOCATION:Willimantic River (above TMA)\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/willimantic-river-above-tma-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/willimantic-river
+ -above-tma-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-fce22243b41a307b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: Wauregan Reservoir (Trout (species not listed))
+LOCATION:Wauregan Reservoir\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/wauregan-reservoir-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/wauregan-reservoi
+ r-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-930b628c31b1a76e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: Little River (Oxford)\, WTMA (Trout (species not listed))
+LOCATION:Little River (Oxford)\, WTMA\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/little-river-oxford-wtma-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/little-river-oxfo
+ rd-wtma-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-fe8693f67d3c347d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: Little River (Oxford)\, Open (Trout (species not listed))
+LOCATION:Little River (Oxford)\, Open\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/little-river-oxford-open-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/little-river-oxfo
+ rd-open-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-bfc29f7ab42ddd58@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Stocked: Shunock Brook (Trout (species not listed))
+LOCATION:Shunock Brook\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/shunock-brook-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/shunock-brook-new
+ -london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-01c179cbbeec29c2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Stocked: Pachaug River (Trout (species not listed))
+LOCATION:Pachaug River\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pachaug-river-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pachaug-river-new
+ -london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f8873b4d329a301a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Stocked: Fenton River (Trout (species not listed))
+LOCATION:Fenton River\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/fenton-river-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/fenton-river-toll
+ and/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-35a2e3f151e74f25@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Stocked: Blackwells Brook (Trout (species not listed))
+LOCATION:Blackwells Brook\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/blackwells-brook-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/blackwells-brook-
+ windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-d69e150b5348b5c7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Stocked: Naugatuck River (Upper) (Trout (species not listed))
+LOCATION:Naugatuck River (Upper)\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/naugatuck-river-upper-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/naugatuck-river-u
+ pper-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-697c27d17fe41451@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Stocked: Blackledge River (lower) (Trout (species not listed))
+LOCATION:Blackledge River (lower)\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/blackledge-river-lower-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/blackledge-river-
+ lower-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-10c309f4847bb257@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Stocked: Wepawaug River (Trout (species not listed))
+LOCATION:Wepawaug River\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/wepawaug-river-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/wepawaug-river-ne
+ w-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-8d8e2d4382159d65@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Stocked: Quinebaug River (Thompson) (Trout (species not listed))
+LOCATION:Quinebaug River (Thompson)\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quinebaug-river-thompson-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quinebaug-river-t
+ hompson-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-130226ed45b64308@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Stocked: Quinebaug River (Putnam) (Trout (species not listed))
+LOCATION:Quinebaug River (Putnam)\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quinebaug-river-putnam-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quinebaug-river-p
+ utnam-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f528e16cf6dced5f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Stocked: Quinebaug River (Killingly\, Plainfield\, Canterbury) (Tro
+ ut (species not listed))
+LOCATION:Quinebaug River (Killingly\, Plainfield\, Canterbury)\, Windham\, 
+ Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quinebaug-river-killingly-plainfield-canterbury-windh
+ am/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quinebaug-river-k
+ illingly-plainfield-canterbury-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-09afe5773de6a75e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Stocked: Quinebaug River (Killingly) (Trout (species not listed))
+LOCATION:Quinebaug River (Killingly)\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quinebaug-river-killingly-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quinebaug-river-k
+ illingly-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-b5ca08f762c49803@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Stocked: Moosup River (Trout (species not listed))
+LOCATION:Moosup River\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/moosup-river-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/moosup-river-wind
+ ham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-ad479b00e845f6e6@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Stocked: Stanley Quarter Park Pond (Trout (species not listed))
+LOCATION:Stanley Quarter Park Pond\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/stanley-quarter-park-pond-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/stanley-quarter-p
+ ark-pond-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-e55137e5bf0b3c0b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Stocked: Rogers Park Pond (Trout (species not listed))
+LOCATION:Rogers Park Pond\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/rogers-park-pond-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/rogers-park-pond-
+ fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-bfd66446830167f7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Stocked: Pine Lake (Trout (species not listed))
+LOCATION:Pine Lake\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pine-lake-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pine-lake-hartfor
+ d/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-14d83091db2fa6b1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: Salmon River TMA (Trout (species not listed))
+LOCATION:Salmon River TMA\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/salmon-river-tma-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/salmon-river-tma-
+ new-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-fff8cd6b3be9de0a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: Salmon River (Trout (species not listed))
+LOCATION:Salmon River\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/salmon-river-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/salmon-river-new-
+ london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-2851ba3a4f19c956@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Stocked: Mill River\, TMA (Trout (species not listed))
+LOCATION:Mill River\, TMA\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mill-river-tma-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mill-river-tma-fa
+ irfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-2c1ed589b2743a47@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Stocked: Great Hollow Lake at Wolfe Park (Trout (species not listed
+ ))
+LOCATION:Great Hollow Lake at Wolfe Park\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/great-hollow-lake-at-wolfe-park-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/great-hollow-lake
+ -at-wolfe-park-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-2dd5bb3e8437abd7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Stocked: Candlewood Lake (Trout (species not listed))
+LOCATION:Candlewood Lake\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/candlewood-lake-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/candlewood-lake-f
+ airfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-a225e500076400fd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Stocked: Mohawk Pond (Trout (species not listed))
+LOCATION:Mohawk Pond\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mohawk-pond-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mohawk-pond-litch
+ field/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-2184bce6c095cc44@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Stocked: Bunnells Pond (Beardsley Park Pond) (Trout (species not li
+ sted))
+LOCATION:Bunnells Pond (Beardsley Park Pond)\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/bunnells-pond-beardsley-park-pond-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/bunnells-pond-bea
+ rdsley-park-pond-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-a5f07e77b6b5690e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Stocked: Black Pond (Woodstock) (Trout (species not listed))
+LOCATION:Black Pond (Woodstock)\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/black-pond-woodstock-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/black-pond-woodst
+ ock-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-bfe351aa57f813d8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: Quonnipaug Lake (Trout (species not listed))
+LOCATION:Quonnipaug Lake\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quonnipaug-lake-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quonnipaug-lake-n
+ ew-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-830ed8740b10c58e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: Pickett's Pond (Trout (species not listed))
+LOCATION:Pickett's Pond\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pickett-s-pond-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pickett-s-pond-ne
+ w-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-661b675e4f908f3a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: Pequonnock River (Trumbull Basin) (Trout (species not list
+ ed))
+LOCATION:Pequonnock River (Trumbull Basin)\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pequonnock-river-trumbull-basin-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pequonnock-river-
+ trumbull-basin-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-63e5d27cdb451a3a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: Colony Park Pond (Trout (species not listed))
+LOCATION:Colony Park Pond\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/colony-park-pond-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/colony-park-pond-
+ new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-8902cc3a6656c912@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: Cedar Lake (Trout (species not listed))
+LOCATION:Cedar Lake\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/cedar-lake-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/cedar-lake-middle
+ sex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-72e13c2d7278caee@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Scantic River (upper) (Trout (species not listed))
+LOCATION:Scantic River (upper)\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/scantic-river-upper-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/scantic-river-upp
+ er-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-08bd84dbe4b567db@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Sawmill Pond (Trout (species not listed))
+LOCATION:Sawmill Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/sawmill-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/sawmill-pond-new-
+ london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-0c69e66ddeec5cb0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Mianus River\, TMA (Trout (species not listed))
+LOCATION:Mianus River\, TMA\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mianus-river-tma-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mianus-river-tma-
+ fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-8d362d721ce7d4ca@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Mashapaug Lake (Trout (species not listed))
+LOCATION:Mashapaug Lake\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mashapaug-lake-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mashapaug-lake-to
+ lland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-93348eb18f068528@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Hewitt Fly Pond-Gallup Pond (Trout (species not listed))
+LOCATION:Hewitt Fly Pond-Gallup Pond\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/hewitt-fly-pond-gallup-pond-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/hewitt-fly-pond-g
+ allup-pond-new-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-9da65b6c22441ef9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Bigelow Pond (Trout (species not listed))
+LOCATION:Bigelow Pond\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/bigelow-pond-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/bigelow-pond-toll
+ and/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-a6c154364843defa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Roaring Brook (Glastonbury) (Trout (species not listed))
+LOCATION:Roaring Brook (Glastonbury)\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/roaring-brook-glastonbury-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/roaring-brook-gla
+ stonbury-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-2dcd80f38823d247@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Pomperaug River (Trout (species not listed))
+LOCATION:Pomperaug River\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pomperaug-river-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pomperaug-river-n
+ ew-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f0ac4cdbc52e4058@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Mill River (Sleeping Giant SP) (Trout (species not listed)
+ )
+LOCATION:Mill River (Sleeping Giant SP)\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mill-river-sleeping-giant-sp-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mill-river-sleepi
+ ng-giant-sp-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-8f1a5d715eddd453@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Hockanum River TMA (Trout (species not listed))
+LOCATION:Hockanum River TMA\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/hockanum-river-tma-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/hockanum-river-tm
+ a-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-e7df4a23c9832b5c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Angus Park Pond (Trout (species not listed))
+LOCATION:Angus Park Pond\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/angus-park-pond-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/angus-park-pond-h
+ artford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-871c5ae4030db13c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Stratton Brook Trout Park (Trout (species not listed))
+LOCATION:Stratton Brook Trout Park\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/stratton-brook-trout-park-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/stratton-brook-tr
+ out-park-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-98adb7a9cc2c9b0c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Salmon Brook\, E. Branch (WTMA) (Trout (species not listed
+ ))
+LOCATION:Salmon Brook\, E. Branch (WTMA)\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/salmon-brook-e-branch-wtma-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/salmon-brook-e-br
+ anch-wtma-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f79d46386fdb17e8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Salmon Brook\, E. Branch (Open) (Trout (species not listed
+ ))
+LOCATION:Salmon Brook\, E. Branch (Open)\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/salmon-brook-e-branch-open-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/salmon-brook-e-br
+ anch-open-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-2b49d65c948be84c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Gardner Lake (Trout (species not listed))
+LOCATION:Gardner Lake\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/gardner-lake-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/gardner-lake-new-
+ london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-80e4d771280ac39f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Christensen's Pond (Trout (species not listed))
+LOCATION:Christensen's Pond\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/christensen-s-pond-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/christensen-s-pon
+ d-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-da1c3c07d55512e9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Amos Lake (Trout (species not listed))
+LOCATION:Amos Lake\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/amos-lake-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/amos-lake-new-lon
+ don/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-156b46ffce0c39dc@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Yantic River TMA (Trout (species not listed))
+LOCATION:Yantic River TMA\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/yantic-river-tma-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/yantic-river-tma-
+ new-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-a2ab1ad3b6fe7f43@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Mt. Tom Pond (Trout (species not listed))
+LOCATION:Mt. Tom Pond\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mt-tom-pond-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mt-tom-pond-litch
+ field/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-4fde6312e8bd7e87@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Hammonasset River TMA (Trout (species not listed))
+LOCATION:Hammonasset River TMA\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/hammonasset-river-tma-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/hammonasset-river
+ -tma-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-c8bcbbd1e63491e5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Hammonasset River (Trout (species not listed))
+LOCATION:Hammonasset River\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/hammonasset-river-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/hammonasset-river
+ -middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-c595d96064cc6a32@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Coventry Lake (Trout (species not listed))
+LOCATION:Coventry Lake\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/coventry-lake-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/coventry-lake-tol
+ land/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-3dd9d8764efbf3f0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Center Springs Park Pond (Trout (species not listed))
+LOCATION:Center Springs Park Pond\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/center-springs-park-pond-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/center-springs-pa
+ rk-pond-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-606dbb2e3e7f62db@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stocked: Saugatuck River (Fly) (Trout (species not listed))
+LOCATION:Saugatuck River (Fly)\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/saugatuck-river-fly-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/saugatuck-river-f
+ ly-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-1d6b7c45f02ad0e3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stocked: Moosup River TMA (Trout (species not listed))
+LOCATION:Moosup River TMA\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/moosup-river-tma-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/moosup-river-tma-
+ windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-4a809017c4d22bb5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stocked: East Aspetuck River (Trout (species not listed))
+LOCATION:East Aspetuck River\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/east-aspetuck-river-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/east-aspetuck-riv
+ er-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-91ebe10ae25151e4@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Stocked: Willimantic River TMA (Trout (species not listed))
+LOCATION:Willimantic River TMA\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/willimantic-river-tma-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/willimantic-river
+ -tma-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-7db8e735aba648c6@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Stocked: Roseland Lake (Trout (species not listed))
+LOCATION:Roseland Lake\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/roseland-lake-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/roseland-lake-win
+ dham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-a4dbf7db695958a7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Stocked: Mashamoquet Brook (Trout (species not listed))
+LOCATION:Mashamoquet Brook\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mashamoquet-brook-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mashamoquet-brook
+ -windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-31f10877410f612d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Stocked: Quinnipiac River (Trout (species not listed))
+LOCATION:Quinnipiac River\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quinnipiac-river-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quinnipiac-river-
+ new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-49df7670c4f7227b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Stocked: Farmington River 5 (RT 177 Downstream to Rte 4.) (Trout (s
+ pecies not listed))
+LOCATION:Farmington River 5 (RT 177 Downstream to Rte 4.)\, Hartford\, Conn
+ ecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/farmington-river-5-rt-177-downstream-to-rte-4-hartfor
+ d/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/farmington-river-
+ 5-rt-177-downstream-to-rte-4-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-2a010b3d84d6f376@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Stocked: Farmington River 4 (Lower Collinsville to RT 177) (Trout (
+ species not listed))
+LOCATION:Farmington River 4 (Lower Collinsville to RT 177)\, Hartford\, Con
+ necticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/farmington-river-4-lower-collinsville-to-rt-177-hartf
+ ord/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/farmington-river-
+ 4-lower-collinsville-to-rt-177-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-4a687e975e6094d9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Stocked: Blackberry River\, WTMA (Trout (species not listed))
+LOCATION:Blackberry River\, WTMA\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/blackberry-river-wtma-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/blackberry-river-
+ wtma-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f54ce0b6dd21f46a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Stocked: Tenmile River (Bulls Bridge TMA) (Trout (species not liste
+ d))
+LOCATION:Tenmile River (Bulls Bridge TMA)\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/tenmile-river-bulls-bridge-tma-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/tenmile-river-bul
+ ls-bridge-tma-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-f677e7814faeec1c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Stocked: Housatonic River (Upper TMA) (Trout (species not listed))
+LOCATION:Housatonic River (Upper TMA)\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/housatonic-river-upper-tma-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/housatonic-river-
+ upper-tma-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-e47e734531e83005@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Stocked: Housatonic River (Bulls Bridge TMA) (Trout (species not li
+ sted))
+LOCATION:Housatonic River (Bulls Bridge TMA)\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/housatonic-river-bulls-bridge-tma-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/housatonic-river-
+ bulls-bridge-tma-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:CT-dcfffb9ada8bfc25@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Stocked: Farmington River 3 (Rt. 219 to Rt. 177) (Trout (species no
+ t listed))
+LOCATION:Farmington River 3 (Rt. 219 to Rt. 177)\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/farmington-river-3-rt-219-to-rt-177-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/farmington-river-
+ 3-rt-219-to-rt-177-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

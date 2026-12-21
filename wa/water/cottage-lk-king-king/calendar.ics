@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COTTAGE LK (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-3c9a8b8e305dbfb6@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: COTTAGE LK (KING) (Rainbow Trout\, 5\,000 fish)
+LOCATION:COTTAGE LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cottage-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cottage-lk-king-k
+ ing/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1b83e8a12a0d0137@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Stocked: COTTAGE LK (KING) (Rainbow Trout\, 5\,200 fish)
+LOCATION:COTTAGE LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cottage-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cottage-lk-king-k
+ ing/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

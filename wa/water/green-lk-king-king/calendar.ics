@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GREEN LK (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-e7534c8ee52824ee@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Stocked: GREEN LK (KING) (Rainbow Trout\, 1\,500 fish)
+LOCATION:GREEN LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/green-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/green-lk-king-kin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e500cb4be72c8740@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Stocked: GREEN LK (KING) (Brown Trout\, 14\,688 fish)
+LOCATION:GREEN LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/green-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/green-lk-king-kin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1e4ee5af306365c9@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: GREEN LK (KING) (Rainbow Trout\, 1\,632 fish)
+LOCATION:GREEN LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/green-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/green-lk-king-kin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-ff3acbb7111907dd@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Stocked: GREEN LK (KING) (Rainbow Trout\, 5\,000 fish)
+LOCATION:GREEN LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/green-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/green-lk-king-kin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-15e9fd2db1bb81d0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Stocked: GREEN LK (KING) (Rainbow Trout\, 5\,700 fish)
+LOCATION:GREEN LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/green-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/green-lk-king-kin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e1d69acdecb64eba@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:Stocked: GREEN LK (KING) (Brown Trout\, 16\,500 fish)
+LOCATION:GREEN LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/green-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/green-lk-king-kin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

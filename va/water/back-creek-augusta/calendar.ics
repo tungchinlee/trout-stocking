@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Back Creek (Augusta County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-11db5b0b6d04b677@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Stocked: Back Creek (Rainbow Trout\, Brown Trout\, Brook Trout)
+LOCATION:Back Creek\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ back-creek-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/back-creek-august
+ a/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-98c3de462043c70a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: Back Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Back Creek\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ back-creek-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/back-creek-august
+ a/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5f23f41a9ea01420@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Stocked: Back Creek (Rainbow Trout)
+LOCATION:Back Creek\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ back-creek-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/back-creek-august
+ a/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-154651a3b5cf1932@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Stocked: Back Creek (Rainbow Trout)
+LOCATION:Back Creek\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ back-creek-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/back-creek-august
+ a/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pequabuck River (RT 229 to 177) (Hartford\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-28006c81824a1f8a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Stocked: Pequabuck River (RT 229 to 177) (Trout (species not listed
+ ))
+LOCATION:Pequabuck River (RT 229 to 177)\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pequabuck-river-rt-229-to-177-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pequabuck-river-r
+ t-229-to-177-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

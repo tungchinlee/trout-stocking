@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BIG BUCK LK (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-33b0b36c6a913703@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:Stocked: BIG BUCK LK (OKAN) (Rainbow Trout\, 750 fish)
+LOCATION:BIG BUCK LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/big-buck-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/big-buck-lk-okan-
+ okanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

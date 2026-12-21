@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:German River (Rockingham County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-1e7b2d4d1a657e59@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: German River (Brook Trout)
+LOCATION:German River\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ german-river-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/german-river-rock
+ ingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e1e0b25542b50c54@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:Stocked: German River (Brook Trout)
+LOCATION:German River\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ german-river-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/german-river-rock
+ ingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b68b1d76bee7031f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:Stocked: German River (Brook Trout)
+LOCATION:German River\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ german-river-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/german-river-rock
+ ingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shields Lake (City of Richmond\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-0db0878777db59a3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Stocked: Shields Lake (Brown Trout)
+LOCATION:Shields Lake\, City of Richmond\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ shields-lake-city-of-richmond/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/shields-lake-city
+ -of-richmond/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7df39334380b2779@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Stocked: Shields Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Shields Lake\, City of Richmond\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ shields-lake-city-of-richmond/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/shields-lake-city
+ -of-richmond/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-21f820c31cf0eb4f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:Stocked: Shields Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Shields Lake\, City of Richmond\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ shields-lake-city-of-richmond/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/shields-lake-city
+ -of-richmond/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-0ae903053742f09c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:Stocked: Shields Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Shields Lake\, City of Richmond\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ shields-lake-city-of-richmond/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/shields-lake-city
+ -of-richmond/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-efe84d46b0e2011a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Stocked: Shields Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Shields Lake\, City of Richmond\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ shields-lake-city-of-richmond/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/shields-lake-city
+ -of-richmond/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

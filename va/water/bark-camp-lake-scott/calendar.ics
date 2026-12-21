@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bark Camp Lake (Scott County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-dc5e9c27acd15a72@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Stocked: Bark Camp Lake (Rainbow Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-6e14b10c9cd3ba0f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Stocked: Bark Camp Lake (Brook Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5088694378bdc37c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Stocked: Bark Camp Lake (Rainbow Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4c1a828a7389fbb1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: Bark Camp Lake (Rainbow Trout\, Brown Trout\, Brook Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e5f0289e29e3d07a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: Bark Camp Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-750fe1525599ee77@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Stocked: Bark Camp Lake (Brown Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-338e54839bda93e7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: Bark Camp Lake (Rainbow Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4416bb729e70506b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:Stocked: Bark Camp Lake (Rainbow Trout)
+LOCATION:Bark Camp Lake\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bark-camp-lake-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bark-camp-lake-sc
+ ott/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

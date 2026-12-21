@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK WOOTEN (MASO) (Mason\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-fef10c2def7e36f5@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: LK WOOTEN (MASO) (Rainbow Trout\, 2\,790 fish)
+LOCATION:LK WOOTEN (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-wooten-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-wooten-maso-ma
+ son/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

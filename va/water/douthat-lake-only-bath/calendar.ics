@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Douthat Lake (Only) (Bath County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-3c9ff83172454c08@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Stocked: Douthat Lake (Only) (Rainbow Trout\, Brown Trout)
+LOCATION:Douthat Lake (Only)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ douthat-lake-only-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/douthat-lake-only
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7e1e568dd667485f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:Stocked: Douthat Lake (Only) (Rainbow Trout\, Brook Trout)
+LOCATION:Douthat Lake (Only)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ douthat-lake-only-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/douthat-lake-only
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-326ef27eb1bbbd9f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:Stocked: Douthat Lake (Only) (Rainbow Trout)
+LOCATION:Douthat Lake (Only)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ douthat-lake-only-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/douthat-lake-only
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e600a38875582623@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:Stocked: Douthat Lake (Only) (Rainbow Trout)
+LOCATION:Douthat Lake (Only)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ douthat-lake-only-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/douthat-lake-only
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-88ab7f81f3918604@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:Stocked: Douthat Lake (Only) (Rainbow Trout)
+LOCATION:Douthat Lake (Only)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ douthat-lake-only-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/douthat-lake-only
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

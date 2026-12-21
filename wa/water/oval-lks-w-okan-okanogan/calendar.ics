@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OVAL LKS W (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-73b79179c07b40d8@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:Stocked: OVAL LKS W (OKAN) (Cutthroat Trout\, 750 fish)
+LOCATION:OVAL LKS W (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/oval-lks-w-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/oval-lks-w-okan-o
+ kanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cripple Creek (Collins Cove) (Wythe County\, VA) trout stockin
+ g
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-2bfd4fbb7883ad35@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Stocked: Cripple Creek (Collins Cove) (Rainbow Trout)
+LOCATION:Cripple Creek (Collins Cove)\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cripple-creek-collins-cove-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cripple-creek-col
+ lins-cove-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e9abb476dda826ad@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stocked: Cripple Creek (Collins Cove) (Rainbow Trout)
+LOCATION:Cripple Creek (Collins Cove)\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cripple-creek-collins-cove-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cripple-creek-col
+ lins-cove-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

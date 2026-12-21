@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mad River Impoundment (Litchfield\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-95285fe3657f1f9c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: Mad River Impoundment (Trout (species not listed))
+LOCATION:Mad River Impoundment\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mad-river-impoundment-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mad-river-impound
+ ment-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BEAVER LK (OKAN) T39 (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-f4e09be234c547dd@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Stocked: BEAVER LK (OKAN) T39 (Rainbow Trout\, 4\,000 fish)
+LOCATION:BEAVER LK (OKAN) T39\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/beaver-lk-okan-t39-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/beaver-lk-okan-t3
+ 9-okanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a0ca115842717f67@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Stocked: BEAVER LK (OKAN) T39 (Tiger Trout\, 2\,000 fish)
+LOCATION:BEAVER LK (OKAN) T39\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/beaver-lk-okan-t39-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/beaver-lk-okan-t3
+ 9-okanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-694548f15264c21f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: BEAVER LK (OKAN) T39 (Rainbow Trout\, 300 fish)
+LOCATION:BEAVER LK (OKAN) T39\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/beaver-lk-okan-t39-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/beaver-lk-okan-t3
+ 9-okanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

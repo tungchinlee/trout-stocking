@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Middle Fox Creek (Grayson County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-894f6dc1d051fa86@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Middle Fox Creek (Rainbow Trout)
+LOCATION:Middle Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fox-creek-
+ grayson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c32412079e00a294@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: Middle Fox Creek (Rainbow Trout)
+LOCATION:Middle Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fox-creek-
+ grayson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-6ed2205cdd215271@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Middle Fox Creek (Brook Trout)
+LOCATION:Middle Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fox-creek-
+ grayson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-119e756be4b87855@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:Stocked: Middle Fox Creek (Rainbow Trout)
+LOCATION:Middle Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fox-creek-
+ grayson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f671b795c863dc0d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251209
+DTEND;VALUE=DATE:20251210
+SUMMARY:Stocked: Middle Fox Creek (Rainbow Trout)
+LOCATION:Middle Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fox-creek-
+ grayson/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

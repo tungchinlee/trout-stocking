@@ -1,0 +1,24 @@
+{
+ "name": "Trout Stocking Schedules",
+ "short_name": "Trout Stocking",
+ "description": "Recently stocked trout waters from official state data, updated daily.",
+ "start_url": "/trout-stocking/",
+ "scope": "/trout-stocking/",
+ "display": "standalone",
+ "background_color": "#f7faf7",
+ "theme_color": "#1f6f4a",
+ "icons": [
+  {
+   "src": "/trout-stocking/assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/trout-stocking/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

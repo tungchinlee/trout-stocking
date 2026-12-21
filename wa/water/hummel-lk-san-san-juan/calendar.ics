@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HUMMEL LK (SAN) (San Juan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-71ddcdaeabb72f9c@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:Stocked: HUMMEL LK (SAN) (Rainbow Trout\, 900 fish)
+LOCATION:HUMMEL LK (SAN)\, San Juan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/hummel-lk-san-san-juan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/hummel-lk-san-san
+ -juan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

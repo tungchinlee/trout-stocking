@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Farmington River 3 (Rt. 219 to Rt. 177) (Litchfield\, CT) trou
+ t stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-dcfffb9ada8bfc25@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Stocked: Farmington River 3 (Rt. 219 to Rt. 177) (Trout (species no
+ t listed))
+LOCATION:Farmington River 3 (Rt. 219 to Rt. 177)\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/farmington-river-3-rt-219-to-rt-177-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/farmington-river-
+ 3-rt-219-to-rt-177-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pedlar River (Upper) (Amherst County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-b5db4f0e58b52f76@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Stocked: Pedlar River (Upper) (Rainbow Trout)
+LOCATION:Pedlar River (Upper)\, Amherst County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pedlar-river-upper-amherst/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pedlar-river-uppe
+ r-amherst/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f5ba6db03b0fdf37@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:Stocked: Pedlar River (Upper) (Rainbow Trout\, Brown Trout\, Brook 
+ Trout)
+LOCATION:Pedlar River (Upper)\, Amherst County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pedlar-river-upper-amherst/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pedlar-river-uppe
+ r-amherst/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b25875f938aa47db@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: Pedlar River (Upper) (Rainbow Trout\, Brown Trout\, Brook 
+ Trout\, Tiger Trout)
+LOCATION:Pedlar River (Upper)\, Amherst County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pedlar-river-upper-amherst/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pedlar-river-uppe
+ r-amherst/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-16a64480562db698@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Stocked: Pedlar River (Upper) (Rainbow Trout\, Brook Trout)
+LOCATION:Pedlar River (Upper)\, Amherst County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pedlar-river-upper-amherst/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pedlar-river-uppe
+ r-amherst/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-73e0958659607b0a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:Stocked: Pedlar River (Upper) (Rainbow Trout\, Brown Trout\, Brook 
+ Trout\, Tiger Trout)
+LOCATION:Pedlar River (Upper)\, Amherst County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pedlar-river-upper-amherst/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pedlar-river-uppe
+ r-amherst/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

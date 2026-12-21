@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bantam River\, Outlet and fly area (Litchfield\, CT) trout sto
+ cking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-f5db5a79aab14cd2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: Bantam River\, Outlet and fly area (Trout (species not lis
+ ted))
+LOCATION:Bantam River\, Outlet and fly area\, Litchfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/bantam-river-outlet-and-fly-area-litchfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/bantam-river-outl
+ et-and-fly-area-litchfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glen Alton Pond (Giles County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-07b1c811405cfcb8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:Stocked: Glen Alton Pond (Brook Trout)
+LOCATION:Glen Alton Pond\, Giles County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ glen-alton-pond-giles/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/glen-alton-pond-g
+ iles/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d526459ff34b47db@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Stocked: Glen Alton Pond (Brook Trout)
+LOCATION:Glen Alton Pond\, Giles County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ glen-alton-pond-giles/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/glen-alton-pond-g
+ iles/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4a0f974f35a17b9f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Stocked: Glen Alton Pond (Brook Trout)
+LOCATION:Glen Alton Pond\, Giles County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ glen-alton-pond-giles/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/glen-alton-pond-g
+ iles/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TWILIGHT LK (KITT) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-63b104618f1224e3@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Stocked: TWILIGHT LK (KITT) (Cutthroat Trout\, 160 fish)
+LOCATION:TWILIGHT LK (KITT)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/twilight-lk-kitt-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/twilight-lk-kitt-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

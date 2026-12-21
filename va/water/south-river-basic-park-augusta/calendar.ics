@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South River (Basic Park) (Augusta County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-cc80c56dafbfceaf@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: South River (Basic Park) (Rainbow Trout)
+LOCATION:South River (Basic Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-basic-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-basic
+ -park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b4ec55451530ca69@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: South River (Basic Park) (Rainbow Trout)
+LOCATION:South River (Basic Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-basic-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-basic
+ -park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-48c371a284cc1a33@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: South River (Basic Park) (Rainbow Trout\, Brown Trout)
+LOCATION:South River (Basic Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-basic-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-basic
+ -park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

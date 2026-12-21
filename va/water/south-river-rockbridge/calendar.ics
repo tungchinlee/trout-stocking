@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South River (Rockbridge County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-308bc229b912fc89@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Stocked: South River (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:South River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d96f1f70fffed4e5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Stocked: South River (Brown Trout\, Tiger Trout)
+LOCATION:South River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-0eb4b4a68bf6d742@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:Stocked: South River (Rainbow Trout\, Tiger Trout)
+LOCATION:South River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-dc277ad8dbfdd96f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:Stocked: South River (Brown Trout\, Brook Trout)
+LOCATION:South River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5114d7439758623a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:Stocked: South River (Rainbow Trout\, Brown Trout)
+LOCATION:South River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

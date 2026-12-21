@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MUD LK (LEWI) (Lewis\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-71903aea9472441b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: MUD LK (LEWI) (Cutthroat Trout\, 400 fish)
+LOCATION:MUD LK (LEWI)\, Lewis\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mud-lk-lewi-lewis/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mud-lk-lewi-lewis
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-b55ab7d8266d5782@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:Stocked: MUD LK (LEWI) (Cutthroat Trout\, 400 fish)
+LOCATION:MUD LK (LEWI)\, Lewis\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mud-lk-lewi-lewis/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mud-lk-lewi-lewis
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

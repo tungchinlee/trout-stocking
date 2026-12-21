@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Braley Pond (Augusta County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-f0c8aa0e2223ec90@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Stocked: Braley Pond (Brown Trout)
+LOCATION:Braley Pond\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ braley-pond-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/braley-pond-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-9ecf03a1aec21b7e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:Stocked: Braley Pond (Rainbow Trout\, Brown Trout)
+LOCATION:Braley Pond\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ braley-pond-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/braley-pond-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-6ddef8c03ad7fe4e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Stocked: Braley Pond (Brown Trout)
+LOCATION:Braley Pond\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ braley-pond-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/braley-pond-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f05b734797261100@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Stocked: Braley Pond (Rainbow Trout\, Brown Trout)
+LOCATION:Braley Pond\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ braley-pond-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/braley-pond-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c43bdf97cb1c3d28@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Stocked: Braley Pond (Rainbow Trout\, Brown Trout)
+LOCATION:Braley Pond\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ braley-pond-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/braley-pond-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e5e647623f68392e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:Stocked: Braley Pond (Rainbow Trout)
+LOCATION:Braley Pond\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ braley-pond-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/braley-pond-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

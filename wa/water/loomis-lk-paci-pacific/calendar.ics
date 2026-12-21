@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LOOMIS LK (PACI) (Pacific\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-f539ba230a0da4cf@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: LOOMIS LK (PACI) (Rainbow Trout\, 60 fish)
+LOCATION:LOOMIS LK (PACI)\, Pacific\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loomis-lk-paci-pacific/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loomis-lk-paci-pa
+ cific/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e7453ff59ee2d3be@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: LOOMIS LK (PACI) (Rainbow Trout\, 1\,000 fish)
+LOCATION:LOOMIS LK (PACI)\, Pacific\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loomis-lk-paci-pacific/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loomis-lk-paci-pa
+ cific/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-fbf6cad564c3d012@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Stocked: LOOMIS LK (PACI) (Rainbow Trout\, 1\,000 fish)
+LOCATION:LOOMIS LK (PACI)\, Pacific\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loomis-lk-paci-pacific/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loomis-lk-paci-pa
+ cific/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SWEDES LK (CHEL) (Chelan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-fc9c7b6194e29385@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:Stocked: SWEDES LK (CHEL) (Rainbow Trout\, 180 fish)
+LOCATION:SWEDES LK (CHEL)\, Chelan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/swedes-lk-chel-chelan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/swedes-lk-chel-ch
+ elan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

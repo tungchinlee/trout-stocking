@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MARYHILL PD (KLIC) (Klickitat\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-ba2f3f4f355125a6@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: MARYHILL PD (KLIC) (Rainbow Trout\, 1\,000 fish)
+LOCATION:MARYHILL PD (KLIC)\, Klickitat\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/maryhill-pd-klic-klickitat/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/maryhill-pd-klic-
+ klickitat/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-7091a9e947cf2ebf@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:Stocked: MARYHILL PD (KLIC) (Rainbow Trout\, 500 fish)
+LOCATION:MARYHILL PD (KLIC)\, Klickitat\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/maryhill-pd-klic-klickitat/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/maryhill-pd-klic-
+ klickitat/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

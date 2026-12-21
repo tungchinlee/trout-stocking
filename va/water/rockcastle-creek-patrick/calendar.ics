@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockcastle Creek (Patrick County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-c17aa53bdd7ff50e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Rockcastle Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Rockcastle Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rockcastle-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rockcastle-creek-
+ patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7d2287c2a791e883@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:Stocked: Rockcastle Creek (Rainbow Trout\, Brown Trout\, Tiger Trou
+ t)
+LOCATION:Rockcastle Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rockcastle-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rockcastle-creek-
+ patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ed688a2cfddba3f9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: Rockcastle Creek (Rainbow Trout\, Brown Trout\, Tiger Trou
+ t)
+LOCATION:Rockcastle Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rockcastle-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rockcastle-creek-
+ patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f56965cea1b3fea3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: Rockcastle Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Rockcastle Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rockcastle-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rockcastle-creek-
+ patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-0524a452e4dbdb35@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:Stocked: Rockcastle Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Rockcastle Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rockcastle-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rockcastle-creek-
+ patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

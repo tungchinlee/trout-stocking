@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MILL PD (PACI) (Pacific\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-a3bc06e5b26d80ef@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Stocked: MILL PD (PACI) (Rainbow Trout\, 200 fish)
+LOCATION:MILL PD (PACI)\, Pacific\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mill-pd-paci-pacific/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mill-pd-paci-paci
+ fic/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-4335ceae6531d70b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: MILL PD (PACI) (Rainbow Trout\, 400 fish)
+LOCATION:MILL PD (PACI)\, Pacific\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mill-pd-paci-pacific/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mill-pd-paci-paci
+ fic/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-0b0bb5a1248073b9@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:Stocked: MILL PD (PACI) (Rainbow Trout\, 25 fish)
+LOCATION:MILL PD (PACI)\, Pacific\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mill-pd-paci-pacific/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mill-pd-paci-paci
+ fic/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

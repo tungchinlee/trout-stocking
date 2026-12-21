@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KNUPPENBURG LK (LEWI) (Lewis\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-2f44c0ad62fb2745@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:Stocked: KNUPPENBURG LK (LEWI) (Brown Trout\, 780 fish)
+LOCATION:KNUPPENBURG LK (LEWI)\, Lewis\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/knuppenburg-lk-lewi-lewis/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/knuppenburg-lk-le
+ wi-lewis/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

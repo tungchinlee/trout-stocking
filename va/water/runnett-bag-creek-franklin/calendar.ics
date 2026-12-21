@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Runnett Bag Creek (Franklin County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-f5ca3c52d02b2df8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Stocked: Runnett Bag Creek (Rainbow Trout\, Brook Trout)
+LOCATION:Runnett Bag Creek\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ runnett-bag-creek-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/runnett-bag-creek
+ -franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-fc8f38dd6fc44ead@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Runnett Bag Creek (Rainbow Trout\, Brown Trout\, Brook Tro
+ ut\, Tiger Trout)
+LOCATION:Runnett Bag Creek\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ runnett-bag-creek-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/runnett-bag-creek
+ -franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-95664ddfd7c79747@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Stocked: Runnett Bag Creek (Rainbow Trout\, Brown Trout\, Brook Tro
+ ut)
+LOCATION:Runnett Bag Creek\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ runnett-bag-creek-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/runnett-bag-creek
+ -franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-3741e728c348c11a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: Runnett Bag Creek (Rainbow Trout\, Brown Trout\, Brook Tro
+ ut\, Tiger Trout)
+LOCATION:Runnett Bag Creek\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ runnett-bag-creek-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/runnett-bag-creek
+ -franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-19fc0c31eee0f351@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:Stocked: Runnett Bag Creek (Rainbow Trout)
+LOCATION:Runnett Bag Creek\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ runnett-bag-creek-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/runnett-bag-creek
+ -franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d739aa7534cdf77c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251120
+DTEND;VALUE=DATE:20251121
+SUMMARY:Stocked: Runnett Bag Creek (Rainbow Trout)
+LOCATION:Runnett Bag Creek\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ runnett-bag-creek-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/runnett-bag-creek
+ -franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

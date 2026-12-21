@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northern Fauquier Community Park Pond (Fauquier County\, VA) t
+ rout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-51aa516854283463@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: Northern Fauquier Community Park Pond (Rainbow Trout)
+LOCATION:Northern Fauquier Community Park Pond\, Fauquier County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ northern-fauquier-community-park-pond-fauquier/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/northern-fauquier
+ -community-park-pond-fauquier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-73696eaa9ab023f5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: Northern Fauquier Community Park Pond (Rainbow Trout\, Bro
+ wn Trout)
+LOCATION:Northern Fauquier Community Park Pond\, Fauquier County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ northern-fauquier-community-park-pond-fauquier/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/northern-fauquier
+ -community-park-pond-fauquier/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson River (Rt. 623) (Bath County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-119fa9bfeec7c584@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Stocked: Jackson River (Rt. 623) (Rainbow Trout\, Brown Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-33980b2023943892@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:Stocked: Jackson River (Rt. 623) (Brown Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2ea3ad9bbffc9f0d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:Stocked: Jackson River (Rt. 623) (Rainbow Trout\, Brown Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-0fdddf9fa0e26edd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: Jackson River (Rt. 623) (Rainbow Trout\, Brown Trout\, Tig
+ er Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-bacd1e9e635b7e58@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:Stocked: Jackson River (Rt. 623) (Brown Trout\, Brook Trout\, Tiger
+  Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d37e8f2e13758471@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: Jackson River (Rt. 623) (Rainbow Trout\, Tiger Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1f87817103db3972@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:Stocked: Jackson River (Rt. 623) (Rainbow Trout\, Brown Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5a0479098dc55cf1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251120
+DTEND;VALUE=DATE:20251121
+SUMMARY:Stocked: Jackson River (Rt. 623) (Brown Trout)
+LOCATION:Jackson River (Rt. 623)\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ jackson-river-rt-623-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/jackson-river-rt-
+ 623-bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

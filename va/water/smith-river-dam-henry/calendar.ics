@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smith River (Dam) (Henry County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-c1bf12db0950daa9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Smith River (Dam) (Rainbow Trout)
+LOCATION:Smith River (Dam)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-dam-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-dam-h
+ enry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-974f9cfde0fc318f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Smith River (Dam) (Rainbow Trout)
+LOCATION:Smith River (Dam)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-dam-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-dam-h
+ enry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d28daad92b23fc8b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:Stocked: Smith River (Dam) (Rainbow Trout)
+LOCATION:Smith River (Dam)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-dam-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-dam-h
+ enry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2eb27a94f39794e7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Stocked: Smith River (Dam) (Rainbow Trout)
+LOCATION:Smith River (Dam)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-dam-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-dam-h
+ enry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-30b3045eb0e35768@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:Stocked: Smith River (Dam) (Rainbow Trout)
+LOCATION:Smith River (Dam)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-dam-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-dam-h
+ enry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-aaca11cad834720a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251118
+DTEND;VALUE=DATE:20251119
+SUMMARY:Stocked: Smith River (Dam) (Rainbow Trout\, Tiger Trout)
+LOCATION:Smith River (Dam)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-dam-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-dam-h
+ enry/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

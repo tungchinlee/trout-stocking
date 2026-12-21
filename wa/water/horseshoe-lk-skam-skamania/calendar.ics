@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HORSESHOE LK (SKAM) (Skamania\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-5bc16ca31ef144ff@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Stocked: HORSESHOE LK (SKAM) (Cutthroat Trout\, 1\,600 fish)
+LOCATION:HORSESHOE LK (SKAM)\, Skamania\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/horseshoe-lk-skam-skamania/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/horseshoe-lk-skam
+ -skamania/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-57ca8df897bf9034@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Stocked: HORSESHOE LK (SKAM) (Eastern Brook Trout\, 1\,376 fish)
+LOCATION:HORSESHOE LK (SKAM)\, Skamania\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/horseshoe-lk-skam-skamania/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/horseshoe-lk-skam
+ -skamania/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-56a13ea4cf3f3f34@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Stocked: HORSESHOE LK (SKAM) (Tiger Trout\, 1\,294 fish)
+LOCATION:HORSESHOE LK (SKAM)\, Skamania\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/horseshoe-lk-skam-skamania/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/horseshoe-lk-skam
+ -skamania/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-5398f5a29faae757@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Stocked: HORSESHOE LK (SKAM) (Brown Trout\, 3\,250 fish)
+LOCATION:HORSESHOE LK (SKAM)\, Skamania\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/horseshoe-lk-skam-skamania/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/horseshoe-lk-skam
+ -skamania/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

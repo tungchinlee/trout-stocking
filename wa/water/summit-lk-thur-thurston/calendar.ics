@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SUMMIT LK (THUR) (Thurston\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-c60480aaef3dd867@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: SUMMIT LK (THUR) (Kokanee\, 20\,250 fish)
+LOCATION:SUMMIT LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/summit-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/summit-lk-thur-th
+ urston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-80348868f26ef995@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:Stocked: SUMMIT LK (THUR) (Kokanee\, 203\,950 fish)
+LOCATION:SUMMIT LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/summit-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/summit-lk-thur-th
+ urston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-7e1e00f7bef64420@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: SUMMIT LK (THUR) (Rainbow Trout\, 4\,620 fish)
+LOCATION:SUMMIT LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/summit-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/summit-lk-thur-th
+ urston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-ab11cc2de760ef92@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Stocked: SUMMIT LK (THUR) (Rainbow Trout\, 524 fish)
+LOCATION:SUMMIT LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/summit-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/summit-lk-thur-th
+ urston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-dd332457e6e41797@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: SUMMIT LK (THUR) (Rainbow Trout\, 4\,000 fish)
+LOCATION:SUMMIT LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/summit-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/summit-lk-thur-th
+ urston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-b9d0a28142321358@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: SUMMIT LK (THUR) (Rainbow Trout\, 5\,562 fish)
+LOCATION:SUMMIT LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/summit-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/summit-lk-thur-th
+ urston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-5a9ecf1890decdbf@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: SUMMIT LK (THUR) (Rainbow Trout\, 938 fish)
+LOCATION:SUMMIT LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/summit-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/summit-lk-thur-th
+ urston/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

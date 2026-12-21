@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Russell Fork River (Buchanan County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-a2a1faae1384d19d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Stocked: Russell Fork River (Brook Trout\, Tiger Trout)
+LOCATION:Russell Fork River\, Buchanan County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-buchanan/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-buchanan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-bb5510ae20a262cd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:Stocked: Russell Fork River (Rainbow Trout)
+LOCATION:Russell Fork River\, Buchanan County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-buchanan/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-buchanan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

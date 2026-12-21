@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:U LK (MASO) (Mason\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-25cbae463228e0c5@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:Stocked: U LK (MASO) (Cutthroat Trout\, 3\,400 fish)
+LOCATION:U LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/u-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/u-lk-maso-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

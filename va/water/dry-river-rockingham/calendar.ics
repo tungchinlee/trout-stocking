@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dry River (Rockingham County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-f1270e216b876850@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: Dry River (Brook Trout\, Tiger Trout)
+LOCATION:Dry River\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dry-river-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dry-river-rocking
+ ham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f3b1e3307543fd3f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:Stocked: Dry River (Brook Trout)
+LOCATION:Dry River\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dry-river-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dry-river-rocking
+ ham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-71ce4e35d610c236@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:Stocked: Dry River (Brook Trout)
+LOCATION:Dry River\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dry-river-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dry-river-rocking
+ ham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-8ffb01b3fd93b35d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:Stocked: Dry River (Brook Trout)
+LOCATION:Dry River\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dry-river-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dry-river-rocking
+ ham/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

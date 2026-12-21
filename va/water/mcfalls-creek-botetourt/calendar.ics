@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:McFalls Creek (Botetourt County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-bf72365f777a9609@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Stocked: McFalls Creek (Rainbow Trout\, Brook Trout\, Tiger Trout)
+LOCATION:McFalls Creek\, Botetourt County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mcfalls-creek-botetourt/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mcfalls-creek-bot
+ etourt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-516d3daa07f51efa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:Stocked: McFalls Creek (Rainbow Trout\, Brook Trout\, Tiger Trout)
+LOCATION:McFalls Creek\, Botetourt County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mcfalls-creek-botetourt/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mcfalls-creek-bot
+ etourt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-336ab8cb933fc1b7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:Stocked: McFalls Creek (Rainbow Trout)
+LOCATION:McFalls Creek\, Botetourt County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mcfalls-creek-botetourt/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mcfalls-creek-bot
+ etourt/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

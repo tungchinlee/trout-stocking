@@ -1,0 +1,205 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SPENCER LK (MASO) (Mason\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-6c0ca4f4a83bc230@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stocked: SPENCER LK (MASO) (Cutthroat Trout\, 300 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-75da900e156a18b9@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 700 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-03c5c3a4d1da048b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Stocked: SPENCER LK (MASO) (Cutthroat Trout\, 2\,625 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1bc1dda29c292afe@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 2\,534 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-bfd9fb3456835bf3@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 1\,466 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-6be6a17ac9a89913@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 1\,820 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-7989048609a777b0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 2\,015 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-5ed52ea3b26f6c09@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 3\,000 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-42c8d924d8eb898a@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 3\,800 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-0aec9a6c845e3c5a@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 680 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-601f28a549212676@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 143 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-cd4f0d19207d5948@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 400 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-5bf5ff0f0f470549@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:Stocked: SPENCER LK (MASO) (Cutthroat Trout\, 300 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-927e9978b881cfb2@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251124
+DTEND;VALUE=DATE:20251125
+SUMMARY:Stocked: SPENCER LK (MASO) (Rainbow Trout\, 657 fish)
+LOCATION:SPENCER LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/spencer-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/spencer-lk-maso-m
+ ason/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

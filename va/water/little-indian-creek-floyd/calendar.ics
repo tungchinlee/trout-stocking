@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Little Indian Creek (Floyd County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-83fbb5e1bb5e8e9c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Stocked: Little Indian Creek (Rainbow Trout\, Brook Trout)
+LOCATION:Little Indian Creek\, Floyd County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ little-indian-creek-floyd/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/little-indian-cre
+ ek-floyd/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-3f6da4dde72c6034@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: Little Indian Creek (Rainbow Trout)
+LOCATION:Little Indian Creek\, Floyd County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ little-indian-creek-floyd/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/little-indian-cre
+ ek-floyd/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5bd220c920a7cabe@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Stocked: Little Indian Creek (Rainbow Trout)
+LOCATION:Little Indian Creek\, Floyd County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ little-indian-creek-floyd/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/little-indian-cre
+ ek-floyd/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b5eaef8dd8d5d393@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:Stocked: Little Indian Creek (Rainbow Trout\, Brook Trout)
+LOCATION:Little Indian Creek\, Floyd County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ little-indian-creek-floyd/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/little-indian-cre
+ ek-floyd/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BADGER LK (SPOK) (Spokane\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-da0f561910dd3505@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Stocked: BADGER LK (SPOK) (Kokanee\, 15\,022 fish)
+LOCATION:BADGER LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/badger-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/badger-lk-spok-sp
+ okane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a50b6a58f27acb5b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Stocked: BADGER LK (SPOK) (Cutthroat Trout\, 20\,017 fish)
+LOCATION:BADGER LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/badger-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/badger-lk-spok-sp
+ okane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-187839790bafd3a1@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Stocked: BADGER LK (SPOK) (Rainbow Trout\, 9\,849 fish)
+LOCATION:BADGER LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/badger-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/badger-lk-spok-sp
+ okane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1f640c0c233be957@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: BADGER LK (SPOK) (Rainbow Trout\, 20\,085 fish)
+LOCATION:BADGER LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/badger-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/badger-lk-spok-sp
+ okane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-f53be3b458f37add@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Stocked: BADGER LK (SPOK) (Rainbow Trout\, 100 fish)
+LOCATION:BADGER LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/badger-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/badger-lk-spok-sp
+ okane/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

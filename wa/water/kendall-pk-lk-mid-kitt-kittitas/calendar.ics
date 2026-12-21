@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KENDALL PK LK MID (KITT) (Kittitas\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-466c0b1c3d6b50cb@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Stocked: KENDALL PK LK MID (KITT) (Rainbow Trout\, 140 fish)
+LOCATION:KENDALL PK LK MID (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/kendall-pk-lk-mid-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/kendall-pk-lk-mid
+ -kitt-kittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

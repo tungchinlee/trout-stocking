@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FIVEMILE LK (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-2d3e2f17a3725bd0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:Stocked: FIVEMILE LK (KING) (Rainbow Trout\, 3\,000 fish)
+LOCATION:FIVEMILE LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/fivemile-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/fivemile-lk-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

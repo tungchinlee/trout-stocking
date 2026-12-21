@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK LEO (PEND/STEV) (Pend Oreille\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-c3d28d47fc265516@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:Stocked: LK LEO (PEND/STEV) (Rainbow Trout\, 2\,200 fish)
+LOCATION:LK LEO (PEND/STEV)\, Pend Oreille\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-leo-pend-stev-pend-oreille/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-leo-pend-stev-
+ pend-oreille/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

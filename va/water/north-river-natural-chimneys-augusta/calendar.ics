@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North River (Natural Chimneys) (Augusta County\, VA) trout sto
+ cking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-6e6cb2b20b3a27ec@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Stocked: North River (Natural Chimneys) (Rainbow Trout\, Brown Trou
+ t)
+LOCATION:North River (Natural Chimneys)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-natural-chimneys-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-natur
+ al-chimneys-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c9916abca28ff43b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: North River (Natural Chimneys) (Brown Trout)
+LOCATION:North River (Natural Chimneys)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-natural-chimneys-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-natur
+ al-chimneys-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b8f631999ef129c1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: North River (Natural Chimneys) (Rainbow Trout)
+LOCATION:North River (Natural Chimneys)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-natural-chimneys-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-natur
+ al-chimneys-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5ddff6429c489c46@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Stocked: North River (Natural Chimneys) (Brook Trout)
+LOCATION:North River (Natural Chimneys)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-natural-chimneys-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-natur
+ al-chimneys-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-424e413e5f953682@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Stocked: North River (Natural Chimneys) (Brown Trout)
+LOCATION:North River (Natural Chimneys)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-natural-chimneys-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-natur
+ al-chimneys-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

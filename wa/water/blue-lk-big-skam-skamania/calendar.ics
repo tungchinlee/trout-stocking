@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLUE LK BIG (SKAM) (Skamania\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-10d33fb285814b03@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:Stocked: BLUE LK BIG (SKAM) (Eastern Brook Trout\, 300 fish)
+LOCATION:BLUE LK BIG (SKAM)\, Skamania\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/blue-lk-big-skam-skamania/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/blue-lk-big-skam-
+ skamania/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

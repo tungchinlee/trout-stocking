@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Farmington River 4 (Lower Collinsville to RT 177) (Hartford\, 
+ CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-2a010b3d84d6f376@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Stocked: Farmington River 4 (Lower Collinsville to RT 177) (Trout (
+ species not listed))
+LOCATION:Farmington River 4 (Lower Collinsville to RT 177)\, Hartford\, Con
+ necticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/farmington-river-4-lower-collinsville-to-rt-177-hartf
+ ord/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/farmington-river-
+ 4-lower-collinsville-to-rt-177-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

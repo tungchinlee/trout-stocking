@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK KETCHUM (SNOH) (Snohomish\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-93fb0794e79e5e72@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:Stocked: LK KETCHUM (SNOH) (Rainbow Trout\, 2\,000 fish)
+LOCATION:LK KETCHUM (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-ketchum-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-ketchum-snoh-s
+ nohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

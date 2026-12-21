@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Little Irish Creek (Amherst County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-6d31f7a611912a61@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:Stocked: Little Irish Creek (Brook Trout)
+LOCATION:Little Irish Creek\, Amherst County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ little-irish-creek-amherst/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/little-irish-cree
+ k-amherst/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b8b1e40c4410f7f3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Stocked: Little Irish Creek (Brook Trout)
+LOCATION:Little Irish Creek\, Amherst County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ little-irish-creek-amherst/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/little-irish-cree
+ k-amherst/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

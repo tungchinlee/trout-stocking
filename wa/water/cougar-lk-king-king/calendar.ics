@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COUGAR LK (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-ecae18f5048f94a8@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:Stocked: COUGAR LK (KING) (Rainbow Trout\, 530 fish)
+LOCATION:COUGAR LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cougar-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cougar-lk-king-ki
+ ng/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-4ad350e89c4cf20b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:Stocked: COUGAR LK (KING) (Golden Trout\, 530 fish)
+LOCATION:COUGAR LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cougar-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cougar-lk-king-ki
+ ng/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

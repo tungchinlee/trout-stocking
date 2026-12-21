@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South River (Ridgeview Park) (Augusta County\, VA) trout stock
+ ing
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-e41111a0c2ab4f68@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: South River (Ridgeview Park) (Brown Trout)
+LOCATION:South River (Ridgeview Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-ridgeview-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-ridge
+ view-park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-0cf1be508bdd8dfc@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: South River (Ridgeview Park) (Rainbow Trout\, Brown Trout)
+LOCATION:South River (Ridgeview Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-ridgeview-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-ridge
+ view-park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-85db9a090d8157d2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Stocked: South River (Ridgeview Park) (Rainbow Trout\, Brown Trout)
+LOCATION:South River (Ridgeview Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-ridgeview-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-ridge
+ view-park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-01113ca62895d608@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: South River (Ridgeview Park) (Rainbow Trout\, Brown Trout\
+ , Brook Trout)
+LOCATION:South River (Ridgeview Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-ridgeview-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-ridge
+ view-park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d4c672acb704ad5a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: South River (Ridgeview Park) (Brown Trout\, Brook Trout)
+LOCATION:South River (Ridgeview Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-ridgeview-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-ridge
+ view-park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2a6a0b87f939f044@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:Stocked: South River (Ridgeview Park) (Rainbow Trout\, Brown Trout)
+LOCATION:South River (Ridgeview Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-ridgeview-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-ridge
+ view-park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-aa40ad88b363b4ac@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251213
+SUMMARY:Stocked: South River (Ridgeview Park) (Brown Trout)
+LOCATION:South River (Ridgeview Park)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-ridgeview-park-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-ridge
+ view-park-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

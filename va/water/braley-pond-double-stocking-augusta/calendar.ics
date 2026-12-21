@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Braley Pond (Double stocking) (Augusta County\, VA) trout stoc
+ king
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-30e45657fc35e52a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: Braley Pond (Double stocking) (Brown Trout)
+LOCATION:Braley Pond (Double stocking)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ braley-pond-double-stocking-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/braley-pond-doubl
+ e-stocking-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

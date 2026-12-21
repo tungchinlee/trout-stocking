@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mill Creek (Rockbridge County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-a24093fac3f55b3e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Stocked: Mill Creek (Brown Trout\, Brook Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-43dc5e4756abca12@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:Stocked: Mill Creek (Brown Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-bba638f82c758b80@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Stocked: Mill Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ec2b7c823809d93f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Stocked: Mill Creek (Rainbow Trout\, Tiger Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-113c9b8271e2d830@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Stocked: Mill Creek (Brown Trout\, Brook Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-9c828a7e33506b7b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+SUMMARY:Stocked: Mill Creek (Rainbow Trout\, Brook Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b08686cec25c8a7c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:Stocked: Mill Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4b066eb099ec0fbf@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251222
+DTEND;VALUE=DATE:20251223
+SUMMARY:Stocked: Mill Creek (Brown Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-62b60247f59129e3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Stocked: Mill Creek (Rainbow Trout)
+LOCATION:Mill Creek\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mill-creek-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mill-creek-rockbr
+ idge/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

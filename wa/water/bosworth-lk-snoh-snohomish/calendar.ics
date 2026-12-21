@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BOSWORTH LK (SNOH) (Snohomish\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-4def7e89bbb2ba83@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: BOSWORTH LK (SNOH) (Rainbow Trout\, 2\,000 fish)
+LOCATION:BOSWORTH LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/bosworth-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/bosworth-lk-snoh-
+ snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-efe4d07e3e36e834@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: BOSWORTH LK (SNOH) (Rainbow Trout\, 3\,000 fish)
+LOCATION:BOSWORTH LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/bosworth-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/bosworth-lk-snoh-
+ snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-febe15256d717c17@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Stocked: BOSWORTH LK (SNOH) (Rainbow Trout\, 3\,600 fish)
+LOCATION:BOSWORTH LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/bosworth-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/bosworth-lk-snoh-
+ snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

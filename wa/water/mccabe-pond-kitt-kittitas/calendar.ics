@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MCCABE POND (KITT) (Kittitas\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-e78c35efbe09e6a4@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: MCCABE POND (KITT) (Rainbow Trout\, 1\,008 fish)
+LOCATION:MCCABE POND (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mccabe-pond-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mccabe-pond-kitt-
+ kittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-98eac8b20b9d47e5@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Stocked: MCCABE POND (KITT) (Rainbow Trout\, 1\,001 fish)
+LOCATION:MCCABE POND (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mccabe-pond-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mccabe-pond-kitt-
+ kittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-57a05d42413d93c0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: MCCABE POND (KITT) (Rainbow Trout\, 200 fish)
+LOCATION:MCCABE POND (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mccabe-pond-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mccabe-pond-kitt-
+ kittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-8087c26dadcddf3b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: MCCABE POND (KITT) (Rainbow Trout\, 1\,001 fish)
+LOCATION:MCCABE POND (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mccabe-pond-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mccabe-pond-kitt-
+ kittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-23398c870324d941@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: MCCABE POND (KITT) (Rainbow Trout\, 1\,035 fish)
+LOCATION:MCCABE POND (KITT)\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mccabe-pond-kitt-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mccabe-pond-kitt-
+ kittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Birge Pond (Hartford\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-15783d9148b0ccdf@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Stocked: Birge Pond (Trout (species not listed))
+LOCATION:Birge Pond\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/birge-pond-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/birge-pond-hartfo
+ rd/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:C&E LAKE (CHEL) (Chelan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-9e5c7ccdc86b7993@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Stocked: C&E LAKE (CHEL) (Golden Trout\, 130 fish)
+LOCATION:C&E LAKE (CHEL)\, Chelan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/c-e-lake-chel-chelan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/c-e-lake-chel-che
+ lan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRAMER LK (YAKI) (Yakima\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-c85fea3a1b411558@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Stocked: CRAMER LK (YAKI) (Rainbow Trout\, 2\,008 fish)
+LOCATION:CRAMER LK (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cramer-lk-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cramer-lk-yaki-ya
+ kima/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

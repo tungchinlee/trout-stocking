@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GISSBURG PD SOUTH (SNOH) (Snohomish\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-83bc4f59585b0efd@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Stocked: GISSBURG PD SOUTH (SNOH) (Rainbow Trout\, 350 fish)
+LOCATION:GISSBURG PD SOUTH (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/gissburg-pd-south-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/gissburg-pd-south
+ -snoh-snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-76194f90a13b3bd0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Stocked: GISSBURG PD SOUTH (SNOH) (Rainbow Trout\, 395 fish)
+LOCATION:GISSBURG PD SOUTH (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/gissburg-pd-south-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/gissburg-pd-south
+ -snoh-snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-330f5c89e1dc77f3@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: GISSBURG PD SOUTH (SNOH) (Rainbow Trout\, 257 fish)
+LOCATION:GISSBURG PD SOUTH (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/gissburg-pd-south-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/gissburg-pd-south
+ -snoh-snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-c21ead0c44b7dede@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:Stocked: GISSBURG PD SOUTH (SNOH) (Rainbow Trout\, 1\,008 fish)
+LOCATION:GISSBURG PD SOUTH (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/gissburg-pd-south-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/gissburg-pd-south
+ -snoh-snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1291385ab98410ee@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: GISSBURG PD SOUTH (SNOH) (Rainbow Trout\, 1\,200 fish)
+LOCATION:GISSBURG PD SOUTH (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/gissburg-pd-south-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/gissburg-pd-south
+ -snoh-snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1202de746ab80a3b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:Stocked: GISSBURG PD SOUTH (SNOH) (Rainbow Trout\, 900 fish)
+LOCATION:GISSBURG PD SOUTH (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/gissburg-pd-south-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/gissburg-pd-south
+ -snoh-snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

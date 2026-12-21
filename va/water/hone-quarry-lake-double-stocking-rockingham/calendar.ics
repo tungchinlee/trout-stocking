@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hone Quarry Lake (Double stocking) (Rockingham County\, VA) tr
+ out stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-308dd7126059c4d8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Hone Quarry Lake (Double stocking) (Rainbow Trout)
+LOCATION:Hone Quarry Lake (Double stocking)\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hone-quarry-lake-double-stocking-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hone-quarry-lake-
+ double-stocking-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

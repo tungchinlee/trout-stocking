@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MELBOURNE LK (MASO) (Mason\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-dec752dae9165a62@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Stocked: MELBOURNE LK (MASO) (Cutthroat Trout\, 1\,022 fish)
+LOCATION:MELBOURNE LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/melbourne-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/melbourne-lk-maso
+ -mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-7b21261d8ec06561@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Stocked: MELBOURNE LK (MASO) (Rainbow Trout\, 2\,120 fish)
+LOCATION:MELBOURNE LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/melbourne-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/melbourne-lk-maso
+ -mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-ba32c65ac27d2158@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: MELBOURNE LK (MASO) (Cutthroat Trout\, 1\,085 fish)
+LOCATION:MELBOURNE LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/melbourne-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/melbourne-lk-maso
+ -mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

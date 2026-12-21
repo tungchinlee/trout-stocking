@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ivy Creek Park Pond (Clemmons Lake) (City of Lynchburg\, VA) t
+ rout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-df461212b8fa33df@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Stocked: Ivy Creek Park Pond (Clemmons Lake) (Brown Trout)
+LOCATION:Ivy Creek Park Pond (Clemmons Lake)\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-park-pond-clemmons-lake-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-park-po
+ nd-clemmons-lake-city-of-lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-47501f9870885251@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: Ivy Creek Park Pond (Clemmons Lake) (Rainbow Trout)
+LOCATION:Ivy Creek Park Pond (Clemmons Lake)\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-park-pond-clemmons-lake-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-park-po
+ nd-clemmons-lake-city-of-lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ab7eca4ed73d19ff@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: Ivy Creek Park Pond (Clemmons Lake) (Rainbow Trout\, Brown
+  Trout\, Tiger Trout)
+LOCATION:Ivy Creek Park Pond (Clemmons Lake)\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-park-pond-clemmons-lake-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-park-po
+ nd-clemmons-lake-city-of-lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2424f35777dc95f9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:Stocked: Ivy Creek Park Pond (Clemmons Lake) (Rainbow Trout\, Brown
+  Trout\, Tiger Trout)
+LOCATION:Ivy Creek Park Pond (Clemmons Lake)\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-park-pond-clemmons-lake-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-park-po
+ nd-clemmons-lake-city-of-lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-473bd6b453a0288f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Stocked: Ivy Creek Park Pond (Clemmons Lake) (Rainbow Trout\, Brown
+  Trout\, Tiger Trout)
+LOCATION:Ivy Creek Park Pond (Clemmons Lake)\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-park-pond-clemmons-lake-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-park-po
+ nd-clemmons-lake-city-of-lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

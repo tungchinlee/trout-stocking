@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mint Springs Lake (Upper) (Albemarle County\, VA) trout stocki
+ ng
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-e9c476d51fc6f023@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Rainbow Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-0b4beaf88f8371e6@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Brown Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-06b96176b88c1292@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Rainbow Trout\, Brown Trout\, B
+ rook Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a1c03fcec92f5b90@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Rainbow Trout\, Brown Trout\, B
+ rook Trout\, Tiger Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1d30dba267d52c9f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Rainbow Trout\, Brown Trout\, B
+ rook Trout\, Tiger Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-cb1e1cf77343f359@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Rainbow Trout\, Brown Trout\, B
+ rook Trout\, Tiger Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a7d48007c95ec78e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Rainbow Trout\, Brook Trout\, T
+ iger Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c563260172435cc5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:Stocked: Mint Springs Lake (Upper) (Rainbow Trout\, Brook Trout)
+LOCATION:Mint Springs Lake (Upper)\, Albemarle County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mint-springs-lake-upper-albemarle/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mint-springs-lake
+ -upper-albemarle/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

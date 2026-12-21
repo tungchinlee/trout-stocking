@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Peters Mill Creek (Shenandoah County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-d88b349dfcded735@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Stocked: Peters Mill Creek (Brook Trout)
+LOCATION:Peters Mill Creek\, Shenandoah County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ peters-mill-creek-shenandoah/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/peters-mill-creek
+ -shenandoah/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7e506277c88776fe@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:Stocked: Peters Mill Creek (Brook Trout)
+LOCATION:Peters Mill Creek\, Shenandoah County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ peters-mill-creek-shenandoah/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/peters-mill-creek
+ -shenandoah/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c67d0e2be290e0cc@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Stocked: Peters Mill Creek (Brook Trout)
+LOCATION:Peters Mill Creek\, Shenandoah County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ peters-mill-creek-shenandoah/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/peters-mill-creek
+ -shenandoah/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

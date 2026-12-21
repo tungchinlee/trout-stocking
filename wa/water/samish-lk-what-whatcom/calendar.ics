@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAMISH LK (WHAT) (Whatcom\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-58513c06335b3508@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Stocked: SAMISH LK (WHAT) (Kokanee\, 68\,333 fish)
+LOCATION:SAMISH LK (WHAT)\, Whatcom\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/samish-lk-what-whatcom/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/samish-lk-what-wh
+ atcom/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

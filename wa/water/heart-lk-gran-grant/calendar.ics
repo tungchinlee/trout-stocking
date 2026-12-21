@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HEART LK (GRAN) (Grant\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-c1e3a205376c5d67@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: HEART LK (GRAN) (Rainbow Trout\, 7\,825 fish)
+LOCATION:HEART LK (GRAN)\, Grant\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/heart-lk-gran-grant/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/heart-lk-gran-gra
+ nt/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

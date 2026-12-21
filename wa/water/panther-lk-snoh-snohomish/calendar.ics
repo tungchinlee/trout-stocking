@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PANTHER LK (SNOH) (Snohomish\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-bfab1b9fbf66f160@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: PANTHER LK (SNOH) (Rainbow Trout\, 1\,300 fish)
+LOCATION:PANTHER LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/panther-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/panther-lk-snoh-s
+ nohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

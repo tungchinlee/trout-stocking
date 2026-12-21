@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DEER LK (LINC) (Lincoln\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-fd92aa9a9186af10@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Stocked: DEER LK (LINC) (Rainbow Trout\, 10\,080 fish)
+LOCATION:DEER LK (LINC)\, Lincoln\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deer-lk-linc-lincoln/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deer-lk-linc-linc
+ oln/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-62e0d1a3cfe31c1a@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Stocked: DEER LK (LINC) (Brown Trout\, 1\,000 fish)
+LOCATION:DEER LK (LINC)\, Lincoln\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deer-lk-linc-lincoln/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deer-lk-linc-linc
+ oln/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

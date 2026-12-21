@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Middle Fork of Powell River (Wise County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-639be2247623d602@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Stocked: Middle Fork of Powell River (Rainbow Trout)
+LOCATION:Middle Fork of Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-of-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-of-po
+ well-river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ac928def183e2193@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: Middle Fork of Powell River (Brook Trout)
+LOCATION:Middle Fork of Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-of-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-of-po
+ well-river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-03a066b2ba4120aa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: Middle Fork of Powell River (Rainbow Trout)
+LOCATION:Middle Fork of Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-of-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-of-po
+ well-river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

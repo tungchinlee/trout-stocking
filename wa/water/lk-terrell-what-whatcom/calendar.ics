@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK TERRELL (WHAT) (Whatcom\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-18e8e4be7a8ea1c3@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Stocked: LK TERRELL (WHAT) (Cutthroat Trout\, 15\,156 fish)
+LOCATION:LK TERRELL (WHAT)\, Whatcom\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-terrell-what-whatcom/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-terrell-what-w
+ hatcom/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a1b7f0e28295a8d2@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:Stocked: LK TERRELL (WHAT) (Rainbow Trout\, 1\,500 fish)
+LOCATION:LK TERRELL (WHAT)\, Whatcom\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-terrell-what-whatcom/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-terrell-what-w
+ hatcom/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-69ce816b943507e1@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:Stocked: LK TERRELL (WHAT) (Rainbow Trout\, 300 fish)
+LOCATION:LK TERRELL (WHAT)\, Whatcom\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-terrell-what-whatcom/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-terrell-what-w
+ hatcom/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-d1949c1371b79a5f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:Stocked: LK TERRELL (WHAT) (Rainbow Trout\, 750 fish)
+LOCATION:LK TERRELL (WHAT)\, Whatcom\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-terrell-what-whatcom/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-terrell-what-w
+ hatcom/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holliday Creek (Appomattox County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-2e62af0c4280ab88@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Stocked: Holliday Creek (Brown Trout)
+LOCATION:Holliday Creek\, Appomattox County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ holliday-creek-appomattox/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/holliday-creek-ap
+ pomattox/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-34875385e1e4e1d8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Stocked: Holliday Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Holliday Creek\, Appomattox County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ holliday-creek-appomattox/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/holliday-creek-ap
+ pomattox/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-3fd0a8ed2a5fe8db@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:Stocked: Holliday Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Holliday Creek\, Appomattox County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ holliday-creek-appomattox/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/holliday-creek-ap
+ pomattox/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

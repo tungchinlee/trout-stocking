@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Briery Branch Lake (Rockingham County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-785d4cbe6f290252@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Stocked: Briery Branch Lake (Rainbow Trout)
+LOCATION:Briery Branch Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ briery-branch-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/briery-branch-lak
+ e-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-bedd8b997f2bb414@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Stocked: Briery Branch Lake (Rainbow Trout)
+LOCATION:Briery Branch Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ briery-branch-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/briery-branch-lak
+ e-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f749ac24778b3947@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Stocked: Briery Branch Lake (Rainbow Trout)
+LOCATION:Briery Branch Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ briery-branch-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/briery-branch-lak
+ e-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-caec182170ec19d2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:Stocked: Briery Branch Lake (Rainbow Trout)
+LOCATION:Briery Branch Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ briery-branch-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/briery-branch-lak
+ e-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-55cf5fb2c5067170@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Stocked: Briery Branch Lake (Rainbow Trout)
+LOCATION:Briery Branch Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ briery-branch-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/briery-branch-lak
+ e-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-39b86308f6dd5993@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Stocked: Briery Branch Lake (Rainbow Trout)
+LOCATION:Briery Branch Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ briery-branch-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/briery-branch-lak
+ e-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-989a2fc448093f80@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251118
+DTEND;VALUE=DATE:20251119
+SUMMARY:Stocked: Briery Branch Lake (Rainbow Trout)
+LOCATION:Briery Branch Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ briery-branch-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/briery-branch-lak
+ e-rockingham/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

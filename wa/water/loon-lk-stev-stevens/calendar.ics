@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LOON LK (STEV) (Stevens\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-90f8df3963368608@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Stocked: LOON LK (STEV) (Kokanee\, 35\,100 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-c20f959994884add@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:Stocked: LOON LK (STEV) (Kokanee\, 112\,073 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-6ae605ec4b7b5bb7@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Stocked: LOON LK (STEV) (Kokanee\, 70\,300 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-beb89417b2f88aa9@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: LOON LK (STEV) (Kokanee\, 50\,940 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-8555c8cc385791d0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: LOON LK (STEV) (Kokanee\, 50\,720 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-013731a46c38712e@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:Stocked: LOON LK (STEV) (Rainbow Trout\, 3\,255 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-ad685018484d3958@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:Stocked: LOON LK (STEV) (Rainbow Trout\, 650 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-d4fd455056a7973d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Stocked: LOON LK (STEV) (Rainbow Trout\, 7\,662 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-8d97fdcac5fb53bc@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Stocked: LOON LK (STEV) (Rainbow Trout\, 6\,260 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e09a91caac4024fb@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Stocked: LOON LK (STEV) (Rainbow Trout\, 6\,130 fish)
+LOCATION:LOON LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/loon-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/loon-lk-stev-stev
+ ens/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

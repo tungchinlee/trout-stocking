@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CLEAR LK (SPOK) (Spokane\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-1de83fdc88d2d993@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 12\,940 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-0e3dd5a302d51a07@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 7\,069 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-0f048995363834c5@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Stocked: CLEAR LK (SPOK) (Tiger Trout\, 14\,007 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-ece52817ad97d360@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: CLEAR LK (SPOK) (Brown Trout\, 17\,468 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-9b0bb84f357eb3c6@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stocked: CLEAR LK (SPOK) (Brown Trout\, 27\,552 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a0ad403c31896f96@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 20\,001 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-683b6bd33cbedc14@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 1\,928 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e659e47fbc0bc76d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 576 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-5d13bc7c7cbc97d5@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 6\,000 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-f6c2ee0b08108268@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 2\,469 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a56fee4f0536feb7@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 6\,531 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-73d145fbe4ce33b2@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 350 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-db214d90897f2af4@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 7\,768 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-de5d97ca5f05de33@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: CLEAR LK (SPOK) (Rainbow Trout\, 2\,362 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e27b07b9530c9e66@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: CLEAR LK (SPOK) (Brown Trout\, 9\,000 fish)
+LOCATION:CLEAR LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-spok-spo
+ kane/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

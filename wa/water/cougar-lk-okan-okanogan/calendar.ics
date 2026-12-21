@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COUGAR LK (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-df5c5f407fac12ca@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Stocked: COUGAR LK (OKAN) (Cutthroat Trout\, 300 fish)
+LOCATION:COUGAR LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cougar-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cougar-lk-okan-ok
+ anogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-dd9dd0faf88ae02c@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Stocked: COUGAR LK (OKAN) (Rainbow Trout\, 500 fish)
+LOCATION:COUGAR LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cougar-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cougar-lk-okan-ok
+ anogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e370ef5408d3a77b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: COUGAR LK (OKAN) (Rainbow Trout\, 107 fish)
+LOCATION:COUGAR LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cougar-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cougar-lk-okan-ok
+ anogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

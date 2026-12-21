@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maury River (Rockbridge County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-7c4c6470e2339165@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Stocked: Maury River (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Maury River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ maury-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/maury-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a5ca0a2683bb8df0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:Stocked: Maury River (Brown Trout)
+LOCATION:Maury River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ maury-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/maury-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-812af65c9f66d47d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Stocked: Maury River (Rainbow Trout\, Brown Trout)
+LOCATION:Maury River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ maury-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/maury-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7b392bc2e533c0aa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Stocked: Maury River (Rainbow Trout\, Tiger Trout)
+LOCATION:Maury River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ maury-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/maury-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-70d4aaa71608b212@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Stocked: Maury River (Brown Trout\, Brook Trout)
+LOCATION:Maury River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ maury-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/maury-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-cb93fc712891044c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+SUMMARY:Stocked: Maury River (Rainbow Trout\, Brook Trout)
+LOCATION:Maury River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ maury-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/maury-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d8e0850583cce468@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251222
+DTEND;VALUE=DATE:20251223
+SUMMARY:Stocked: Maury River (Brown Trout)
+LOCATION:Maury River\, Rockbridge County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ maury-river-rockbridge/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/maury-river-rockb
+ ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

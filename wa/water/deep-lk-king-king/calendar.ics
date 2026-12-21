@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DEEP LK (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-813d8c577a3b394b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: DEEP LK (KING) (Rainbow Trout\, 35 fish)
+LOCATION:DEEP LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deep-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deep-lk-king-king
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-c718ec56136192a7@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: DEEP LK (KING) (Rainbow Trout\, 3\,600 fish)
+LOCATION:DEEP LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deep-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deep-lk-king-king
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

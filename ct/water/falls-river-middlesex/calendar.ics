@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Falls River (Middlesex\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-563f30cd4eaba2a0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: Falls River (Trout (species not listed))
+LOCATION:Falls River\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/falls-river-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/falls-river-middl
+ esex/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

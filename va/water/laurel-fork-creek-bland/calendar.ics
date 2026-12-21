@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laurel Fork Creek (Bland County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-5f5d42fd06ffe003@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: Laurel Fork Creek (Rainbow Trout)
+LOCATION:Laurel Fork Creek\, Bland County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ laurel-fork-creek-bland/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/laurel-fork-creek
+ -bland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-938aab943bf3cbcb@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Stocked: Laurel Fork Creek (Rainbow Trout)
+LOCATION:Laurel Fork Creek\, Bland County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ laurel-fork-creek-bland/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/laurel-fork-creek
+ -bland/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7b902375f5348bd4@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:Stocked: Laurel Fork Creek (Rainbow Trout)
+LOCATION:Laurel Fork Creek\, Bland County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ laurel-fork-creek-bland/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/laurel-fork-creek
+ -bland/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

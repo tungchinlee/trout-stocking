@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HARTS LK (PIER) (Pierce\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-2e003dc1ef504a8e@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Stocked: HARTS LK (PIER) (Rainbow Trout\, 735 fish)
+LOCATION:HARTS LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/harts-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/harts-lk-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-749801327a33d18f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Stocked: HARTS LK (PIER) (Rainbow Trout\, 5\,000 fish)
+LOCATION:HARTS LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/harts-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/harts-lk-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-595c1cfd0cd1c591@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:Stocked: HARTS LK (PIER) (Rainbow Trout\, 576 fish)
+LOCATION:HARTS LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/harts-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/harts-lk-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

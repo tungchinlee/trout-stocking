@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SKOOKUM LK N (PEND) (Pend Oreille\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-257b9c5f49840a0b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:Stocked: SKOOKUM LK N (PEND) (Rainbow Trout\, 8\,000 fish)
+LOCATION:SKOOKUM LK N (PEND)\, Pend Oreille\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/skookum-lk-n-pend-pend-oreille/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/skookum-lk-n-pend
+ -pend-oreille/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DEEP LK (THUR) (Thurston\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-86dff28b218c8a75@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: DEEP LK (THUR) (Rainbow Trout\, 550 fish)
+LOCATION:DEEP LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deep-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deep-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a6bb4376717cfacf@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: DEEP LK (THUR) (Rainbow Trout\, 2\,500 fish)
+LOCATION:DEEP LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deep-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deep-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-9d1bf3f54b2b7d1d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Stocked: DEEP LK (THUR) (Rainbow Trout\, 3\,000 fish)
+LOCATION:DEEP LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deep-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deep-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-12a494c9906803b1@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Stocked: DEEP LK (THUR) (Rainbow Trout\, 3\,005 fish)
+LOCATION:DEEP LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/deep-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/deep-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

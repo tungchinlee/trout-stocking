@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRANBERRY LK (ISLA) (Island\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-a313ae1b1a221748@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 1\,350 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1a2ab06960839124@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 1\,799 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-f662ee47baf3a79d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 743 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-55c52136f2e6fdeb@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 650 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-e9dc1e291bef3957@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 2\,525 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-3cdd0f9beadbcb1c@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 2\,534 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-885e097118af6886@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 1\,950 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a44d519591729291@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 1\,835 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-cc55fdaadebaffb4@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251126
+DTEND;VALUE=DATE:20251127
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 814 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-294ea16f8484bf77@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251121
+DTEND;VALUE=DATE:20251122
+SUMMARY:Stocked: CRANBERRY LK (ISLA) (Rainbow Trout\, 819 fish)
+LOCATION:CRANBERRY LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/cranberry-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/cranberry-lk-isla
+ -island/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

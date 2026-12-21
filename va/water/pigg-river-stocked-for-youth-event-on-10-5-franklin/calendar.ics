@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pigg River (stocked for youth event on 10/5) (Franklin County\
+ , VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-f3e5f9644eafceb1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Stocked: Pigg River (stocked for youth event on 10/5) (Rainbow Trou
+ t\, Brook Trout)
+LOCATION:Pigg River (stocked for youth event on 10/5)\, Franklin County\, V
+ irginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-stocked-for-youth-event-on-10-5-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-stocke
+ d-for-youth-event-on-10-5-franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

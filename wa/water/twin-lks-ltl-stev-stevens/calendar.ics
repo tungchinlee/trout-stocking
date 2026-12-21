@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TWIN LKS LTL (STEV) (Stevens\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-271ce77a2fe3e62a@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: TWIN LKS LTL (STEV) (Cutthroat Trout\, 12\,060 fish)
+LOCATION:TWIN LKS LTL (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/twin-lks-ltl-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/twin-lks-ltl-stev
+ -stevens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-50d5f2335905e985@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: TWIN LKS LTL (STEV) (Cutthroat Trout\, 3\,003 fish)
+LOCATION:TWIN LKS LTL (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/twin-lks-ltl-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/twin-lks-ltl-stev
+ -stevens/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

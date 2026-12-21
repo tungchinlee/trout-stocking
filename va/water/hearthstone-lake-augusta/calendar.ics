@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hearthstone Lake (Augusta County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-685b6d9c885a5c10@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:Stocked: Hearthstone Lake (Brook Trout)
+LOCATION:Hearthstone Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hearthstone-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hearthstone-lake-
+ augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d01d049bc9769467@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:Stocked: Hearthstone Lake (Brook Trout)
+LOCATION:Hearthstone Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hearthstone-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hearthstone-lake-
+ augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ab5d7812cb6a04e2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:Stocked: Hearthstone Lake (Brook Trout)
+LOCATION:Hearthstone Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hearthstone-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hearthstone-lake-
+ augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

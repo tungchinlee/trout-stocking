@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Forest Service Office Youth Ponds (Smyth County\, VA) trout st
+ ocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-ca88331cf3f71c75@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Stocked: Forest Service Office Youth Ponds (Rainbow Trout)
+LOCATION:Forest Service Office Youth Ponds\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ forest-service-office-youth-ponds-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/forest-service-of
+ fice-youth-ponds-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-27f2dd1a6b01970b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: Forest Service Office Youth Ponds (Rainbow Trout)
+LOCATION:Forest Service Office Youth Ponds\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ forest-service-office-youth-ponds-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/forest-service-of
+ fice-youth-ponds-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ab2e8f669ed459ab@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: Forest Service Office Youth Ponds (Rainbow Trout)
+LOCATION:Forest Service Office Youth Ponds\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ forest-service-office-youth-ponds-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/forest-service-of
+ fice-youth-ponds-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

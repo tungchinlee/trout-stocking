@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elkhorn Lake (Double Stocking) (Augusta County\, VA) trout sto
+ cking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-6f8f3d1f89651bed@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: Elkhorn Lake (Double Stocking) (Rainbow Trout\, Tiger Trou
+ t)
+LOCATION:Elkhorn Lake (Double Stocking)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ elkhorn-lake-double-stocking-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/elkhorn-lake-doub
+ le-stocking-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

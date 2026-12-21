@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HI BOX LK (KITT) T22 (Kittitas\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-8716770b20dc4392@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:Stocked: HI BOX LK (KITT) T22 (Rainbow Trout\, 130 fish)
+LOCATION:HI BOX LK (KITT) T22\, Kittitas\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/hi-box-lk-kitt-t22-kittitas/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/hi-box-lk-kitt-t2
+ 2-kittitas/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

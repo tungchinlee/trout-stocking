@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clearbrook Lake (Frederick County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-226cf50e3c9c59ea@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout\, Brown Trout\, Brook Trout
+ )
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-70a1d2c6e3c273ef@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-3c69b23d661b3af1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-fe8c31a7b7669188@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1eb168bbedc7b6f5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout)
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a1b243ec8c3d1720@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout)
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-69b4997c283daf56@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY:Stocked: Clearbrook Lake (Rainbow Trout)
+LOCATION:Clearbrook Lake\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clearbrook-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clearbrook-lake-f
+ rederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

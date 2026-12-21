@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Big Cedar Creek (Russell County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-a8a23a52a3c350fd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Big Cedar Creek (Rainbow Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1ca8c78281bb2aad@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: Big Cedar Creek (Rainbow Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c4c1490f72d657d0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: Big Cedar Creek (Rainbow Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-7139d47b26f87773@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Stocked: Big Cedar Creek (Brook Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e85bae6c0c4b4a84@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Stocked: Big Cedar Creek (Brown Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c37fb32ff04ddaa7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:Stocked: Big Cedar Creek (Rainbow Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e3f5f0a3c9bc9943@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:Stocked: Big Cedar Creek (Rainbow Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-515be5764e240878@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Stocked: Big Cedar Creek (Rainbow Trout)
+LOCATION:Big Cedar Creek\, Russell County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ big-cedar-creek-russell/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/big-cedar-creek-r
+ ussell/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

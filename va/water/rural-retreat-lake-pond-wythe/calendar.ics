@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rural Retreat Lake Pond (Wythe County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-1a302fd94b0c53db@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ec6f1fc5cc1ed4ea@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-980f36e7db67e63d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-fba5f8734afbee0d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5180f238009fe5b6@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f3ddfd24d524637f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-9b95dd8093cdca32@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-dc077c163176116e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1e4b009e421f712f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:Stocked: Rural Retreat Lake Pond (Rainbow Trout)
+LOCATION:Rural Retreat Lake Pond\, Wythe County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ rural-retreat-lake-pond-wythe/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/rural-retreat-lak
+ e-pond-wythe/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

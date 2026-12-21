@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Old Cossey Pond (City of Fredericksburg\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-2e3066504782215e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Stocked: Old Cossey Pond (Rainbow Trout\, Brown Trout)
+LOCATION:Old Cossey Pond\, City of Fredericksburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ old-cossey-pond-city-of-fredericksburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/old-cossey-pond-c
+ ity-of-fredericksburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c8c4a78a182c975f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Stocked: Old Cossey Pond (Rainbow Trout\, Brown Trout\, Tiger Trout
+ )
+LOCATION:Old Cossey Pond\, City of Fredericksburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ old-cossey-pond-city-of-fredericksburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/old-cossey-pond-c
+ ity-of-fredericksburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-9f67a0b9c28b72d0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: Old Cossey Pond (Rainbow Trout\, Brown Trout\, Tiger Trout
+ )
+LOCATION:Old Cossey Pond\, City of Fredericksburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ old-cossey-pond-city-of-fredericksburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/old-cossey-pond-c
+ ity-of-fredericksburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-415af6c2030ef3a2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:Stocked: Old Cossey Pond (Rainbow Trout\, Brown Trout\, Tiger Trout
+ )
+LOCATION:Old Cossey Pond\, City of Fredericksburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ old-cossey-pond-city-of-fredericksburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/old-cossey-pond-c
+ ity-of-fredericksburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-863165381e8f252c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY:Stocked: Old Cossey Pond (Rainbow Trout\, Brown Trout\, Tiger Trout
+ )
+LOCATION:Old Cossey Pond\, City of Fredericksburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ old-cossey-pond-city-of-fredericksburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/old-cossey-pond-c
+ ity-of-fredericksburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

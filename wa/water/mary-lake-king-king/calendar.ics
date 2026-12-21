@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MARY LAKE (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-7adb43a3b0351a64@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Stocked: MARY LAKE (KING) (Golden Trout\, 150 fish)
+LOCATION:MARY LAKE (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/mary-lake-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/mary-lake-king-ki
+ ng/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

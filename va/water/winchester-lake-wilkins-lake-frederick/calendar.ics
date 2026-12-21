@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Winchester Lake (Wilkins Lake) (Frederick County\, VA) trout s
+ tocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-b35db23a068988cd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout\, Brown Trou
+ t\, Brook Trout)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-546c578ed2e89acd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout\, Brown Trou
+ t)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c0ec00f7e176f19a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b370f47eccc24fda@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout\, Brown Trou
+ t)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-cce2d2acc19f22fe@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout\, Brown Trou
+ t)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ce8b01d0ccc00e59@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a6e3944a4492195b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b4c244dd81a21744@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY:Stocked: Winchester Lake (Wilkins Lake) (Rainbow Trout)
+LOCATION:Winchester Lake (Wilkins Lake)\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ winchester-lake-wilkins-lake-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/winchester-lake-w
+ ilkins-lake-frederick/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

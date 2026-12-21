@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hales Lake (Grayson County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-02385624fccfaa23@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Stocked: Hales Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-cd130a7c0a99ca58@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Hales Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c138e9075857038d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Stocked: Hales Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-45752ba9402dca79@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:Stocked: Hales Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-70fa18fa430f9490@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: Hales Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d0a8a6ff0448e4d8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: Hales Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b8be237f11f5de46@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Stocked: Hales Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-76a926e073fb86bc@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Stocked: Hales Lake (Rainbow Trout)
+LOCATION:Hales Lake\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hales-lake-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hales-lake-grayso
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

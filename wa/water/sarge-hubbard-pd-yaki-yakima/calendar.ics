@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SARGE HUBBARD PD (YAKI) (Yakima\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-8bb238403bdf18f8@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 11 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-3807c95d1896c450@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 49 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-59095bf77b0efb02@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 720 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-7db3cb7b1b8a7e0c@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 100 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a9be0b1be80375c1@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 504 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-0f287f52b6ca0354@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 60 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-210af69049317473@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 75 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-4f906181fb3de71a@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 252 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-b44acea10d2076de@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 4\,500 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-42da138a4f7cde37@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Stocked: SARGE HUBBARD PD (YAKI) (Rainbow Trout\, 1\,035 fish)
+LOCATION:SARGE HUBBARD PD (YAKI)\, Yakima\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/sarge-hubbard-pd-yaki-yakima/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/sarge-hubbard-pd-
+ yaki-yakima/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

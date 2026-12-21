@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TRAILS END LK (MASO) (Mason\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-b3778c36d5e64f7d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Stocked: TRAILS END LK (MASO) (Cutthroat Trout\, 50 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-9bb7972206b9499f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Stocked: TRAILS END LK (MASO) (Cutthroat Trout\, 2\,000 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-6d194bfb6994f4c8@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Stocked: TRAILS END LK (MASO) (Rainbow Trout\, 95 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-abd41754b1cb4d4e@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Stocked: TRAILS END LK (MASO) (Rainbow Trout\, 605 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-ec20441e96f08dd4@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:Stocked: TRAILS END LK (MASO) (Rainbow Trout\, 620 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a24e54ac58178f89@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Stocked: TRAILS END LK (MASO) (Rainbow Trout\, 3\,700 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-bfecb3b0ceb133dc@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:Stocked: TRAILS END LK (MASO) (Rainbow Trout\, 70 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-daa7b35d950268d0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251213
+SUMMARY:Stocked: TRAILS END LK (MASO) (Cutthroat Trout\, 100 fish)
+LOCATION:TRAILS END LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/trails-end-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/trails-end-lk-mas
+ o-mason/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

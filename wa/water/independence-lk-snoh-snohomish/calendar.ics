@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INDEPENDENCE LK (SNOH) (Snohomish\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-73cd57a734df4ad1@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:Stocked: INDEPENDENCE LK (SNOH) (Rainbow Trout\, 250 fish)
+LOCATION:INDEPENDENCE LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/independence-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/independence-lk-s
+ noh-snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

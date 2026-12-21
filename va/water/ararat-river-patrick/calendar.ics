@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ararat River (Patrick County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-ca22391d35b01034@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Stocked: Ararat River (Rainbow Trout)
+LOCATION:Ararat River\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ararat-river-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ararat-river-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-68c5425c4ec727de@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Stocked: Ararat River (Brook Trout)
+LOCATION:Ararat River\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ararat-river-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ararat-river-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e82ad965a2ccbe69@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Ararat River (Rainbow Trout\, Brook Trout)
+LOCATION:Ararat River\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ararat-river-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ararat-river-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4fa5f5a352f59bc7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: Ararat River (Brook Trout)
+LOCATION:Ararat River\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ararat-river-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ararat-river-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2ac018f161f2e1cd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:Stocked: Ararat River (Rainbow Trout)
+LOCATION:Ararat River\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ararat-river-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ararat-river-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

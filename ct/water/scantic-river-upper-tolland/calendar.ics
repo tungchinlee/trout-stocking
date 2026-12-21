@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scantic River (upper) (Tolland\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-72e13c2d7278caee@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Stocked: Scantic River (upper) (Trout (species not listed))
+LOCATION:Scantic River (upper)\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/scantic-river-upper-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/scantic-river-upp
+ er-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

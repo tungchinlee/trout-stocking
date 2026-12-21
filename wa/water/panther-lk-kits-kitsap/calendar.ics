@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PANTHER LK (KITS) (Kitsap\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-6e0f746ecacd9f12@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Stocked: PANTHER LK (KITS) (Cutthroat Trout\, 2\,500 fish)
+LOCATION:PANTHER LK (KITS)\, Kitsap\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/panther-lk-kits-kitsap/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/panther-lk-kits-k
+ itsap/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-407402423540ae81@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Stocked: PANTHER LK (KITS) (Cutthroat Trout\, 15\,000 fish)
+LOCATION:PANTHER LK (KITS)\, Kitsap\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/panther-lk-kits-kitsap/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/panther-lk-kits-k
+ itsap/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-3d20fe67a246bd55@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: PANTHER LK (KITS) (Rainbow Trout\, 5\,330 fish)
+LOCATION:PANTHER LK (KITS)\, Kitsap\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/panther-lk-kits-kitsap/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/panther-lk-kits-k
+ itsap/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

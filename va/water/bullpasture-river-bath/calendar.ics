@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bullpasture River (Bath County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-a9ee45c38654377f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Stocked: Bullpasture River (Rainbow Trout\, Brown Trout)
+LOCATION:Bullpasture River\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c503cf2b613f47a3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Bullpasture River (Rainbow Trout\, Brown Trout)
+LOCATION:Bullpasture River\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-8acdd1fe1dd918a5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: Bullpasture River (Brown Trout\, Tiger Trout)
+LOCATION:Bullpasture River\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1704394378558e41@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Stocked: Bullpasture River (Rainbow Trout\, Tiger Trout)
+LOCATION:Bullpasture River\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c7a7d5fe6b025845@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:Stocked: Bullpasture River (Rainbow Trout\, Tiger Trout)
+LOCATION:Bullpasture River\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-eda3c52f878fe160@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:Stocked: Bullpasture River (Rainbow Trout\, Brown Trout)
+LOCATION:Bullpasture River\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ab71a6cf4b71a4c3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251223
+DTEND;VALUE=DATE:20251224
+SUMMARY:Stocked: Bullpasture River (Brown Trout)
+LOCATION:Bullpasture River\, Bath County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ bullpasture-river-bath/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/bullpasture-river
+ -bath/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

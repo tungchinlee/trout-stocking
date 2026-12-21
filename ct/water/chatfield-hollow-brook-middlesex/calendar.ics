@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chatfield Hollow Brook (Middlesex\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-08fe3e3247341dbe@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Stocked: Chatfield Hollow Brook (Trout (species not listed))
+LOCATION:Chatfield Hollow Brook\, Middlesex\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/chatfield-hollow-brook-middlesex/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/chatfield-hollow-
+ brook-middlesex/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

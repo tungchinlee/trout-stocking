@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WINDMILL LK N S22 (GRAN) (Grant\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-d02b721ff0044093@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: WINDMILL LK N S22 (GRAN) (Rainbow Trout\, 6\,000 fish)
+LOCATION:WINDMILL LK N S22 (GRAN)\, Grant\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/windmill-lk-n-s22-gran-grant/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/windmill-lk-n-s22
+ -gran-grant/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:COLUMBIA PARK PD (BENT) (Benton\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-42cd338eee0da2dc@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: COLUMBIA PARK PD (BENT) (Rainbow Trout\, 56 fish)
+LOCATION:COLUMBIA PARK PD (BENT)\, Benton\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/columbia-park-pd-bent-benton/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/columbia-park-pd-
+ bent-benton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-16c04485f2738afe@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: COLUMBIA PARK PD (BENT) (Rainbow Trout\, 5\,530 fish)
+LOCATION:COLUMBIA PARK PD (BENT)\, Benton\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/columbia-park-pd-bent-benton/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/columbia-park-pd-
+ bent-benton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-892405e1cf7468fb@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: COLUMBIA PARK PD (BENT) (Rainbow Trout\, 500 fish)
+LOCATION:COLUMBIA PARK PD (BENT)\, Benton\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/columbia-park-pd-bent-benton/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/columbia-park-pd-
+ bent-benton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-226147694d6008fc@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: COLUMBIA PARK PD (BENT) (Rainbow Trout\, 2\,035 fish)
+LOCATION:COLUMBIA PARK PD (BENT)\, Benton\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/columbia-park-pd-bent-benton/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/columbia-park-pd-
+ bent-benton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-2964bebfe9cdf615@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: COLUMBIA PARK PD (BENT) (Rainbow Trout\, 200 fish)
+LOCATION:COLUMBIA PARK PD (BENT)\, Benton\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/columbia-park-pd-bent-benton/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/columbia-park-pd-
+ bent-benton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-87bf24b4a5b0dd74@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:Stocked: COLUMBIA PARK PD (BENT) (Rainbow Trout\, 2\,012 fish)
+LOCATION:COLUMBIA PARK PD (BENT)\, Benton\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/columbia-park-pd-bent-benton/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/columbia-park-pd-
+ bent-benton/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

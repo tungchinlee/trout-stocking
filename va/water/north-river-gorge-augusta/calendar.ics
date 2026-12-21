@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North River (Gorge) (Augusta County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-5ce55ec6e95232fa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Stocked: North River (Gorge) (Rainbow Trout\, Brown Trout\, Brook T
+ rout)
+LOCATION:North River (Gorge)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-gorge-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-gorge
+ -augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1e540381250f7780@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:Stocked: North River (Gorge) (Rainbow Trout\, Brown Trout)
+LOCATION:North River (Gorge)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-gorge-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-gorge
+ -augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a17646d3f96cc477@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:Stocked: North River (Gorge) (Rainbow Trout\, Brown Trout)
+LOCATION:North River (Gorge)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-gorge-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-gorge
+ -augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5f4160fdbeb6d299@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:Stocked: North River (Gorge) (Rainbow Trout\, Brook Trout)
+LOCATION:North River (Gorge)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-gorge-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-gorge
+ -augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-183cf1bee8ce6093@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:Stocked: North River (Gorge) (Rainbow Trout\, Brown Trout)
+LOCATION:North River (Gorge)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-gorge-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-gorge
+ -augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-28f8590153655132@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251230
+DTEND;VALUE=DATE:20251231
+SUMMARY:Stocked: North River (Gorge) (Brown Trout)
+LOCATION:North River (Gorge)\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-river-gorge-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-river-gorge
+ -augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Indian Creek (Lee County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-cd6f4712471476ae@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Indian Creek (Rainbow Trout)
+LOCATION:Indian Creek\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ indian-creek-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/indian-creek-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-653a64c6adfc584d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Stocked: Indian Creek (Brook Trout)
+LOCATION:Indian Creek\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ indian-creek-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/indian-creek-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-cc13517814f56f7c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Stocked: Indian Creek (Rainbow Trout)
+LOCATION:Indian Creek\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ indian-creek-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/indian-creek-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

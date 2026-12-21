@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Russell Fork River (Bartlick) (Dickenson County\, VA) trout st
+ ocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-1a9fbb131cab7c51@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Rainbow Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f690dda76bcc8b8f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Rainbow Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-16f90c5dec3d7751@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Rainbow Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e87f650455c8dc8f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Brook Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-02c013ab4a1ce75a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Brown Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-79516b73158f06a5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Rainbow Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d5d0548dc8d78c25@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Rainbow Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-9d70aa55045c478c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:Stocked: Russell Fork River (Bartlick) (Rainbow Trout)
+LOCATION:Russell Fork River (Bartlick)\, Dickenson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ russell-fork-river-bartlick-dickenson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/russell-fork-rive
+ r-bartlick-dickenson/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

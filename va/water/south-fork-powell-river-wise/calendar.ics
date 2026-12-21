@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Fork Powell River (Wise County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-b371419a8fbf651b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f2813348569854c6@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-640dd57b434823d3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-045fa5b4f34350a1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout\, Brown Trout\, Bro
+ ok Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-740ed28d9198b132@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a14caf2b30456c61@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c0c916ad04cb89e7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e8df0ac629af88f3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251121
+DTEND;VALUE=DATE:20251122
+SUMMARY:Stocked: South Fork Powell River (Rainbow Trout)
+LOCATION:South Fork Powell River\, Wise County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-fork-powell-river-wise/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-fork-powell
+ -river-wise/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

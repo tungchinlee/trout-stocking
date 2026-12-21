@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pigg River (Franklin County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-76b8400cda7389d7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Pigg River (Rainbow Trout\, Brook Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e37d460a0765adc1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Stocked: Pigg River (Rainbow Trout\, Brook Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f33d87798287f5cd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: Pigg River (Rainbow Trout\, Brook Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-35b1eeb1c03ed328@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:Stocked: Pigg River (Rainbow Trout\, Brook Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e95d10ed79fd94d4@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: Pigg River (Rainbow Trout\, Brook Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-513b7fedbaa0dd7f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:Stocked: Pigg River (Rainbow Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-8a44e53b6ea00db9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251120
+DTEND;VALUE=DATE:20251121
+SUMMARY:Stocked: Pigg River (Rainbow Trout)
+LOCATION:Pigg River\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ pigg-river-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/pigg-river-frankl
+ in/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

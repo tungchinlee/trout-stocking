@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eightmile Brook (Southford Falls State Park) (New Haven\, CT) 
+ trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-aa05567111fb0af8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: Eightmile Brook (Southford Falls State Park) (Trout (speci
+ es not listed))
+LOCATION:Eightmile Brook (Southford Falls State Park)\, New Haven\, Connect
+ icut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/eightmile-brook-southford-falls-state-park-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/eightmile-brook-s
+ outhford-falls-state-park-new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

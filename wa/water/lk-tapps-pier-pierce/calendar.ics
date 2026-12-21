@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK TAPPS (PIER) (Pierce\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-fe815c60adf9034d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:Stocked: LK TAPPS (PIER) (Rainbow Trout\, 7\,000 fish)
+LOCATION:LK TAPPS (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-tapps-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-tapps-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-9c427cde8fdd42a2@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:Stocked: LK TAPPS (PIER) (Rainbow Trout\, 75\,000 fish)
+LOCATION:LK TAPPS (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-tapps-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-tapps-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-143e82749b5cdfce@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:Stocked: LK TAPPS (PIER) (Rainbow Trout\, 88\,803 fish)
+LOCATION:LK TAPPS (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-tapps-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-tapps-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-8963883b1051291c@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:Stocked: LK TAPPS (PIER) (Rainbow Trout\, 8\,880 fish)
+LOCATION:LK TAPPS (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-tapps-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-tapps-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-19a81f3f89da7b27@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: LK TAPPS (PIER) (Rainbow Trout\, 8\,000 fish)
+LOCATION:LK TAPPS (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-tapps-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-tapps-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-b5329e033a19fd48@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: LK TAPPS (PIER) (Rainbow Trout\, 7\,000 fish)
+LOCATION:LK TAPPS (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-tapps-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-tapps-pier-pie
+ rce/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

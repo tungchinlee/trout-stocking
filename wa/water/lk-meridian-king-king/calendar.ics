@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK MERIDIAN (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-4792e4d7035d8c4f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Stocked: LK MERIDIAN (KING) (Kokanee\, 15\,000 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-df48f994028b0451@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Stocked: LK MERIDIAN (KING) (Rainbow Trout\, 5\,314 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-67979d8e052dda32@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: LK MERIDIAN (KING) (Rainbow Trout\, 2\,000 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-9bdd110e23628823@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Stocked: LK MERIDIAN (KING) (Rainbow Trout\, 2\,000 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-c9f965ed131d265f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Stocked: LK MERIDIAN (KING) (Kokanee\, 50\,000 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-d9208a461a459776@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: LK MERIDIAN (KING) (Rainbow Trout\, 200 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-20655efa21dfe173@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: LK MERIDIAN (KING) (Rainbow Trout\, 2\,600 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a7450742bddfab74@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Stocked: LK MERIDIAN (KING) (Rainbow Trout\, 8\,000 fish)
+LOCATION:LK MERIDIAN (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-meridian-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-meridian-king-
+ king/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

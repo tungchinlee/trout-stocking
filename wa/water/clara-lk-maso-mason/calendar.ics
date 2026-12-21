@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CLARA LK (MASO) (Mason\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-e044dea4d6662c8d@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stocked: CLARA LK (MASO) (Cutthroat Trout\, 700 fish)
+LOCATION:CLARA LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clara-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clara-lk-maso-mas
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-3ac4173fc74c2e09@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:Stocked: CLARA LK (MASO) (Rainbow Trout\, 100 fish)
+LOCATION:CLARA LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clara-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clara-lk-maso-mas
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-344d700c04091b07@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Stocked: CLARA LK (MASO) (Cutthroat Trout\, 3\,400 fish)
+LOCATION:CLARA LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clara-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clara-lk-maso-mas
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-19d34613d6ff1049@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Stocked: CLARA LK (MASO) (Rainbow Trout\, 717 fish)
+LOCATION:CLARA LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clara-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clara-lk-maso-mas
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-90dad5b4174930bb@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:Stocked: CLARA LK (MASO) (Rainbow Trout\, 20 fish)
+LOCATION:CLARA LK (MASO)\, Mason\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clara-lk-maso-mason/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clara-lk-maso-mas
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

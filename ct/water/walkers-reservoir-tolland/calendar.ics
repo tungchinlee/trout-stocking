@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Walkers Reservoir (Tolland\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-f64128ef7382e306@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Walkers Reservoir (Trout (species not listed))
+LOCATION:Walkers Reservoir\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/walkers-reservoir-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/walkers-reservoir
+ -tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

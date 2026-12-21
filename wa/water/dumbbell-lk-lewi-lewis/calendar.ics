@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DUMBBELL LK (LEWI) (Lewis\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-e6ba876029731523@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Stocked: DUMBBELL LK (LEWI) (Cutthroat Trout\, 1\,680 fish)
+LOCATION:DUMBBELL LK (LEWI)\, Lewis\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/dumbbell-lk-lewi-lewis/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/dumbbell-lk-lewi-
+ lewis/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

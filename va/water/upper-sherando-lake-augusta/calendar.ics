@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Upper Sherando Lake (Augusta County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-5422a4bc826f2515@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Stocked: Upper Sherando Lake (Rainbow Trout)
+LOCATION:Upper Sherando Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ upper-sherando-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/upper-sherando-la
+ ke-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5a4f9ebed1a966fc@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: Upper Sherando Lake (Rainbow Trout)
+LOCATION:Upper Sherando Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ upper-sherando-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/upper-sherando-la
+ ke-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d4670e22b3168b84@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251215
+DTEND;VALUE=DATE:20251216
+SUMMARY:Stocked: Upper Sherando Lake (Rainbow Trout)
+LOCATION:Upper Sherando Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ upper-sherando-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/upper-sherando-la
+ ke-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-8fcb9617c3c99d8d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251124
+DTEND;VALUE=DATE:20251125
+SUMMARY:Stocked: Upper Sherando Lake (Rainbow Trout)
+LOCATION:Upper Sherando Lake\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ upper-sherando-lake-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/upper-sherando-la
+ ke-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

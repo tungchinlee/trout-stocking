@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WARDEN LK S (GRAN) (Grant\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-006e54094c52164a@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: WARDEN LK S (GRAN) (Rainbow Trout\, 7\,550 fish)
+LOCATION:WARDEN LK S (GRAN)\, Grant\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/warden-lk-s-gran-grant/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/warden-lk-s-gran-
+ grant/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

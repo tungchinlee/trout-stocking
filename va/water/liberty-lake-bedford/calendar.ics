@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liberty Lake (Bedford County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-6594ebd4c900e7d1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Stocked: Liberty Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Liberty Lake\, Bedford County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ liberty-lake-bedford/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/liberty-lake-bedf
+ ord/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-76347d62b6d57120@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Stocked: Liberty Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Liberty Lake\, Bedford County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ liberty-lake-bedford/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/liberty-lake-bedf
+ ord/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ba1a3933724e8359@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Stocked: Liberty Lake (Rainbow Trout\, Brook Trout)
+LOCATION:Liberty Lake\, Bedford County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ liberty-lake-bedford/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/liberty-lake-bedf
+ ord/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-bbe4debf4f7081be@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: Liberty Lake (Rainbow Trout\, Brook Trout)
+LOCATION:Liberty Lake\, Bedford County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ liberty-lake-bedford/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/liberty-lake-bedf
+ ord/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e24586c472327e26@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251222
+DTEND;VALUE=DATE:20251223
+SUMMARY:Stocked: Liberty Lake (Rainbow Trout\, Tiger Trout)
+LOCATION:Liberty Lake\, Bedford County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ liberty-lake-bedford/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/liberty-lake-bedf
+ ord/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

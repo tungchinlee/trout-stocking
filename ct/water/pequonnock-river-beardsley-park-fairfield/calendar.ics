@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pequonnock River (Beardsley Park) (Fairfield\, CT) trout stock
+ ing
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-62fb35b844abe31d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Stocked: Pequonnock River (Beardsley Park) (Trout (species not list
+ ed))
+LOCATION:Pequonnock River (Beardsley Park)\, Fairfield\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/pequonnock-river-beardsley-park-fairfield/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/pequonnock-river-
+ beardsley-park-fairfield/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

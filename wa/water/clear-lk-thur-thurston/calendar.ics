@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CLEAR LK (THUR) (Thurston\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-7f2a465a4b9c08b7@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Stocked: CLEAR LK (THUR) (Rainbow Trout\, 3\,000 fish)
+LOCATION:CLEAR LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-thur-thu
+ rston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-8657e9aa1a38a7b3@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: CLEAR LK (THUR) (Rainbow Trout\, 3\,000 fish)
+LOCATION:CLEAR LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-thur-thu
+ rston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-9b33a25ab8b4f890@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Stocked: CLEAR LK (THUR) (Rainbow Trout\, 3\,000 fish)
+LOCATION:CLEAR LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-thur-thu
+ rston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-9ff43cd3f169e147@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Stocked: CLEAR LK (THUR) (Rainbow Trout\, 1\,190 fish)
+LOCATION:CLEAR LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-thur-thu
+ rston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1e202e0973fb301c@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: CLEAR LK (THUR) (Rainbow Trout\, 3\,000 fish)
+LOCATION:CLEAR LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-thur-thu
+ rston/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

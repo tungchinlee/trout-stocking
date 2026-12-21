@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Willimantic River (above TMA) (Tolland\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-ab05ce2acfcb5e54@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Stocked: Willimantic River (above TMA) (Trout (species not listed))
+LOCATION:Willimantic River (above TMA)\, Tolland\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/willimantic-river-above-tma-tolland/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/willimantic-river
+ -above-tma-tolland/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

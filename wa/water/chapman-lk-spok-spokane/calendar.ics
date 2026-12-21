@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CHAPMAN LK (SPOK) (Spokane\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-c237cdfef36dac77@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Stocked: CHAPMAN LK (SPOK) (Kokanee\, 50\,320 fish)
+LOCATION:CHAPMAN LK (SPOK)\, Spokane\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/chapman-lk-spok-spokane/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/chapman-lk-spok-s
+ pokane/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

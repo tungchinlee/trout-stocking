@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mount Misery Brook (New London\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-c741a97728cd90f0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:Stocked: Mount Misery Brook (Trout (species not listed))
+LOCATION:Mount Misery Brook\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/mount-misery-brook-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/mount-misery-broo
+ k-new-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

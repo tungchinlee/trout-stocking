@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fox Creek (Grayson County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-ad1ec12478f956d8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Stocked: Fox Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/fox-creek-grayson
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2f0112514a2ee396@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: Fox Creek (Rainbow Trout)
+LOCATION:Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/fox-creek-grayson
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-82b6284a27fe9bf0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Fox Creek (Brook Trout)
+LOCATION:Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/fox-creek-grayson
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-72230899e9d85fee@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:Stocked: Fox Creek (Rainbow Trout)
+LOCATION:Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/fox-creek-grayson
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b037762f3f3d0a8d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251209
+DTEND;VALUE=DATE:20251210
+SUMMARY:Stocked: Fox Creek (Rainbow Trout)
+LOCATION:Fox Creek\, Grayson County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ fox-creek-grayson/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/fox-creek-grayson
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

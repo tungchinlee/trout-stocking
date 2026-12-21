@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Fork Powell River (Lee County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-6dfba852e06cb763@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Stocked: North Fork Powell River (Rainbow Trout)
+LOCATION:North Fork Powell River\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-fork-powell-river-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-fork-powell
+ -river-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-3e801296e5f8af7b@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:Stocked: North Fork Powell River (Rainbow Trout)
+LOCATION:North Fork Powell River\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-fork-powell-river-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-fork-powell
+ -river-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4198c7d97bd0f4b1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Stocked: North Fork Powell River (Rainbow Trout)
+LOCATION:North Fork Powell River\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-fork-powell-river-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-fork-powell
+ -river-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d6ff0e61b7676a46@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: North Fork Powell River (Brook Trout)
+LOCATION:North Fork Powell River\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-fork-powell-river-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-fork-powell
+ -river-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c455b0ef37d9e000@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: North Fork Powell River (Brown Trout)
+LOCATION:North Fork Powell River\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-fork-powell-river-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-fork-powell
+ -river-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f4bdcc078aa2a75f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Stocked: North Fork Powell River (Rainbow Trout)
+LOCATION:North Fork Powell River\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-fork-powell-river-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-fork-powell
+ -river-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-85cbc1772cd92dd8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:Stocked: North Fork Powell River (Rainbow Trout)
+LOCATION:North Fork Powell River\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ north-fork-powell-river-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/north-fork-powell
+ -river-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

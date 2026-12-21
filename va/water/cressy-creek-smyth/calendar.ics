@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cressy Creek (Smyth County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-dd249cd94c1b13bf@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: Cressy Creek (Rainbow Trout)
+LOCATION:Cressy Creek\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cressy-creek-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cressy-creek-smyt
+ h/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5430df06f4295bb4@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:Stocked: Cressy Creek (Rainbow Trout)
+LOCATION:Cressy Creek\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cressy-creek-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cressy-creek-smyt
+ h/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

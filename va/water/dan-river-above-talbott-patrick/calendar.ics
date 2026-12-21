@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dan River (Above Talbott) (Patrick County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-65c719e9e6f5c419@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: Dan River (Above Talbott) (Brook Trout)
+LOCATION:Dan River (Above Talbott)\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dan-river-above-talbott-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dan-river-above-t
+ albott-patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4f917b0dac365409@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Dan River (Above Talbott) (Brook Trout)
+LOCATION:Dan River (Above Talbott)\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dan-river-above-talbott-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dan-river-above-t
+ albott-patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e709edf746914754@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Stocked: Dan River (Above Talbott) (Brook Trout)
+LOCATION:Dan River (Above Talbott)\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dan-river-above-talbott-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dan-river-above-t
+ albott-patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-86d73c3874fa9e79@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:Stocked: Dan River (Above Talbott) (Brook Trout)
+LOCATION:Dan River (Above Talbott)\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ dan-river-above-talbott-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/dan-river-above-t
+ albott-patrick/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

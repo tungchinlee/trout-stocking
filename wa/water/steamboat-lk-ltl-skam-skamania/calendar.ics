@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:STEAMBOAT LK LTL (SKAM) (Skamania\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-955a6b71619d4baf@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Stocked: STEAMBOAT LK LTL (SKAM) (Eastern Brook Trout\, 200 fish)
+LOCATION:STEAMBOAT LK LTL (SKAM)\, Skamania\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/steamboat-lk-ltl-skam-skamania/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/steamboat-lk-ltl-
+ skam-skamania/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

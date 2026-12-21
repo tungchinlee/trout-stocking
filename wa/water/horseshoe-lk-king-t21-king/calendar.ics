@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HORSESHOE LK (KING) T21 (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-601333d4af145796@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:Stocked: HORSESHOE LK (KING) T21 (Golden Trout\, 390 fish)
+LOCATION:HORSESHOE LK (KING) T21\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/horseshoe-lk-king-t21-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/horseshoe-lk-king
+ -t21-king/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

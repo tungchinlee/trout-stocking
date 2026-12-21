@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RAT LK (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-60da6579c90566db@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Stocked: RAT LK (OKAN) (Brown Trout\, 1\,500 fish)
+LOCATION:RAT LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/rat-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/rat-lk-okan-okano
+ gan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-c6c3eb168e269501@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Stocked: RAT LK (OKAN) (Rainbow Trout\, 2\,000 fish)
+LOCATION:RAT LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/rat-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/rat-lk-okan-okano
+ gan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-034bb20f4d19ff62@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:Stocked: RAT LK (OKAN) (Tiger Trout\, 2\,000 fish)
+LOCATION:RAT LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/rat-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/rat-lk-okan-okano
+ gan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-803df8d6af97da93@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:Stocked: RAT LK (OKAN) (Rainbow Trout\, 2\,000 fish)
+LOCATION:RAT LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/rat-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/rat-lk-okan-okano
+ gan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

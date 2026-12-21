@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LONE LK (ISLA) (Island\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-8672d4da974a0e7f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: LONE LK (ISLA) (Rainbow Trout\, 2\,700 fish)
+LOCATION:LONE LK (ISLA)\, Island\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lone-lk-isla-island/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lone-lk-isla-isla
+ nd/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

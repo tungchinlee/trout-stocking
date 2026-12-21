@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South River (Catch and Release section) (Augusta County\, VA) 
+ trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-19ad81b23a8b9136@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: South River (Catch and Release section) (Rainbow Trout\, B
+ rown Trout)
+LOCATION:South River (Catch and Release section)\, Augusta County\, Virgini
+ a
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-catch-and-release-section-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-catch
+ -and-release-section-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-cf598a4d80d0d778@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Stocked: South River (Catch and Release section) (Rainbow Trout\, B
+ rown Trout)
+LOCATION:South River (Catch and Release section)\, Augusta County\, Virgini
+ a
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-catch-and-release-section-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-catch
+ -and-release-section-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a2da730b18a37a01@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:Stocked: South River (Catch and Release section) (Brown Trout)
+LOCATION:South River (Catch and Release section)\, Augusta County\, Virgini
+ a
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ south-river-catch-and-release-section-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/south-river-catch
+ -and-release-section-augusta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

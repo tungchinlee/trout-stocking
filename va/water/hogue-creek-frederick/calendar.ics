@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hogue Creek (Frederick County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-830024b150e3582f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Stocked: Hogue Creek (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Hogue Creek\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hogue-creek-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hogue-creek-frede
+ rick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4732ec2b7a7078c8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: Hogue Creek ()
+LOCATION:Hogue Creek\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hogue-creek-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hogue-creek-frede
+ rick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a43ffd537bb3cbfe@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: Hogue Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Hogue Creek\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hogue-creek-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hogue-creek-frede
+ rick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-580683ceab4e1520@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Stocked: Hogue Creek (Rainbow Trout\, Brown Trout)
+LOCATION:Hogue Creek\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hogue-creek-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hogue-creek-frede
+ rick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-219a443e763bdeee@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Stocked: Hogue Creek (Rainbow Trout)
+LOCATION:Hogue Creek\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hogue-creek-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hogue-creek-frede
+ rick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-11946a4c391c1e7e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251120
+DTEND;VALUE=DATE:20251121
+SUMMARY:Stocked: Hogue Creek (Rainbow Trout)
+LOCATION:Hogue Creek\, Frederick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hogue-creek-frederick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hogue-creek-frede
+ rick/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

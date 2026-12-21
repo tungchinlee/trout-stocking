@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TWIN LKS BIG (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-08f67eb2c07f8cc2@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Stocked: TWIN LKS BIG (OKAN) (Rainbow Trout\, 5\,000 fish)
+LOCATION:TWIN LKS BIG (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/twin-lks-big-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/twin-lks-big-okan
+ -okanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-0174fd79cb5b1541@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: TWIN LKS BIG (OKAN) (Rainbow Trout\, 550 fish)
+LOCATION:TWIN LKS BIG (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/twin-lks-big-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/twin-lks-big-okan
+ -okanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

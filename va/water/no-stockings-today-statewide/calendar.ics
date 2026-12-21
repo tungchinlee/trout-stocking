@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:No Stockings Today (Statewide\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-eb6a8328b731bcff@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b5bf18cd1e34855d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-30ab83ed11642160@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c68b45afeb7931f0@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5963a8dc702eb84f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-894cb3ec8186ff8f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-97d61127cc669c78@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-fd5133b39b5b65ab@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2deaa3428173c0c2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-24a5953d38ab7319@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-18707dd72b9bd611@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-07e87d652dfeb6fa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-8abc3b400ba06386@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-bed8bfa57e07168d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-55f85c209c60cff6@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-aab1f4ccde7ac817@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-847e372424eec0de@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e2c53d9c76e2d067@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251205
+DTEND;VALUE=DATE:20251206
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c17d009432e56cc9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:Stocked: No Stockings Today ()
+LOCATION:No Stockings Today\, Statewide\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ no-stockings-today-statewide/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/no-stockings-toda
+ y-statewide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stratton Brook Trout Park (Hartford\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-871c5ae4030db13c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Stratton Brook Trout Park (Trout (species not listed))
+LOCATION:Stratton Brook Trout Park\, Hartford\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/stratton-brook-trout-park-hartford/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/stratton-brook-tr
+ out-park-hartford/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

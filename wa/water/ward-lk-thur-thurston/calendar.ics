@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WARD LK (THUR) (Thurston\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-5530b42b50167a32@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Stocked: WARD LK (THUR) (Rainbow Trout\, 765 fish)
+LOCATION:WARD LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ward-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ward-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-25e9e8dcf25d2057@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Stocked: WARD LK (THUR) (Cutthroat Trout\, 306 fish)
+LOCATION:WARD LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ward-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ward-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-0bdbe12225ce9f08@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:Stocked: WARD LK (THUR) (Kokanee\, 30\,488 fish)
+LOCATION:WARD LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ward-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ward-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-09a2e7c6fd510a36@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: WARD LK (THUR) (Rainbow Trout\, 2\,020 fish)
+LOCATION:WARD LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ward-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ward-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-b05786f711703d23@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:Stocked: WARD LK (THUR) (Rainbow Trout\, 565 fish)
+LOCATION:WARD LK (THUR)\, Thurston\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ward-lk-thur-thurston/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ward-lk-thur-thur
+ ston/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

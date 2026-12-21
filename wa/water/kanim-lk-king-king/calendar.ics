@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KANIM LK (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-5c568ce72ea9c386@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Stocked: KANIM LK (KING) (Cutthroat Trout\, 400 fish)
+LOCATION:KANIM LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/kanim-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/kanim-lk-king-kin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Silver Lake (Rockingham County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-592d35bba29c3cfd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Stocked: Silver Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Silver Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ silver-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/silver-lake-rocki
+ ngham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e65a98436d3fa5ce@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:Stocked: Silver Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Silver Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ silver-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/silver-lake-rocki
+ ngham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-88ee265d092a39d3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: Silver Lake (Rainbow Trout)
+LOCATION:Silver Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ silver-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/silver-lake-rocki
+ ngham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-10a4a2a618f4d46d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Stocked: Silver Lake (Brook Trout)
+LOCATION:Silver Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ silver-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/silver-lake-rocki
+ ngham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d34877ea79ac4c0a@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251121
+DTEND;VALUE=DATE:20251122
+SUMMARY:Stocked: Silver Lake (Brown Trout)
+LOCATION:Silver Lake\, Rockingham County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ silver-lake-rockingham/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/silver-lake-rocki
+ ngham/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

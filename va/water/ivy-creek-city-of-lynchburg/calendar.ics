@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ivy Creek (City of Lynchburg\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-3647a349990329ed@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:Stocked: Ivy Creek (Rainbow Trout)
+LOCATION:Ivy Creek\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-city-of
+ -lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a67d88ae12675ee8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:Stocked: Ivy Creek (Rainbow Trout)
+LOCATION:Ivy Creek\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-city-of
+ -lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-6f0a1898988efce7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Stocked: Ivy Creek (Rainbow Trout)
+LOCATION:Ivy Creek\, City of Lynchburg\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ ivy-creek-city-of-lynchburg/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/ivy-creek-city-of
+ -lynchburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

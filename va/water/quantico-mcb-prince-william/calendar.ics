@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quantico MCB (Prince William County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-23451f4488a1735f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Stocked: Quantico MCB (Rainbow Trout\, Brown Trout)
+LOCATION:Quantico MCB\, Prince William County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ quantico-mcb-prince-william/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/quantico-mcb-prin
+ ce-william/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-fd20c8d0d0110241@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Stocked: Quantico MCB (Rainbow Trout\, Brown Trout)
+LOCATION:Quantico MCB\, Prince William County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ quantico-mcb-prince-william/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/quantico-mcb-prin
+ ce-william/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c884aa678eff41af@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:Stocked: Quantico MCB (Rainbow Trout\, Brown Trout)
+LOCATION:Quantico MCB\, Prince William County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ quantico-mcb-prince-william/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/quantico-mcb-prin
+ ce-william/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-3c11a13507a579df@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Stocked: Quantico MCB (Rainbow Trout\, Brown Trout)
+LOCATION:Quantico MCB\, Prince William County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ quantico-mcb-prince-william/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/quantico-mcb-prin
+ ce-william/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

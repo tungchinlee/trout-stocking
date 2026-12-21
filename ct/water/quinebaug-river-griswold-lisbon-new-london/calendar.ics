@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quinebaug River (Griswold\, Lisbon) (New London\, CT) trout st
+ ocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-dec2ac0699aece28@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: Quinebaug River (Griswold\, Lisbon) (Trout (species not li
+ sted))
+LOCATION:Quinebaug River (Griswold\, Lisbon)\, New London\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/quinebaug-river-griswold-lisbon-new-london/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/quinebaug-river-g
+ riswold-lisbon-new-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

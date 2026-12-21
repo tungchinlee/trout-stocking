@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HERITAGE LK (STEV) (Stevens\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-480fce02c02c0f57@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: HERITAGE LK (STEV) (Rainbow Trout\, 4\,000 fish)
+LOCATION:HERITAGE LK (STEV)\, Stevens\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/heritage-lk-stev-stevens/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/heritage-lk-stev-
+ stevens/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

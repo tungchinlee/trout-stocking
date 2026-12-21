@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BALLINGER LK (SNOH) (Snohomish\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-70011747ece6b887@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Stocked: BALLINGER LK (SNOH) (Rainbow Trout\, 1\,275 fish)
+LOCATION:BALLINGER LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ballinger-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ballinger-lk-snoh
+ -snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-fbe827f4e2997d94@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: BALLINGER LK (SNOH) (Rainbow Trout\, 1\,275 fish)
+LOCATION:BALLINGER LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ballinger-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ballinger-lk-snoh
+ -snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-8d4b1665bcda215f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: BALLINGER LK (SNOH) (Rainbow Trout\, 3\,000 fish)
+LOCATION:BALLINGER LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ballinger-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ballinger-lk-snoh
+ -snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-8e06adf28d804f79@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Stocked: BALLINGER LK (SNOH) (Rainbow Trout\, 3\,600 fish)
+LOCATION:BALLINGER LK (SNOH)\, Snohomish\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/ballinger-lk-snoh-snohomish/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/ballinger-lk-snoh
+ -snohomish/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

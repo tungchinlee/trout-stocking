@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clarks Creek (Patrick County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-8374c6670b10e446@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Stocked: Clarks Creek (Rainbow Trout)
+LOCATION:Clarks Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clarks-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clarks-creek-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b6aeee2af3589871@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Stocked: Clarks Creek (Brook Trout)
+LOCATION:Clarks Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clarks-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clarks-creek-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-32b6e777e0d0f7aa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Clarks Creek (Rainbow Trout\, Brook Trout)
+LOCATION:Clarks Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clarks-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clarks-creek-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c9fac54f9148d470@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: Clarks Creek (Brook Trout)
+LOCATION:Clarks Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clarks-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clarks-creek-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-36a01f5c8efe1fbd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:Stocked: Clarks Creek (Rainbow Trout)
+LOCATION:Clarks Creek\, Patrick County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clarks-creek-patrick/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clarks-creek-patr
+ ick/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

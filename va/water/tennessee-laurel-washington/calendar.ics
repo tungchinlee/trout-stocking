@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tennessee Laurel (Washington County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-6d6b4fb34a5344de@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Stocked: Tennessee Laurel (Brown Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-5f268efc56df46ce@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Stocked: Tennessee Laurel (Rainbow Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-84fce490c70f2ffd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:Stocked: Tennessee Laurel (Rainbow Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e35516098956609e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Stocked: Tennessee Laurel (Rainbow Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d8e6e1a3e78b344d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:Stocked: Tennessee Laurel (Brook Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-8aec0794b0b500ad@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:Stocked: Tennessee Laurel (Rainbow Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-6eacf2e6202cee11@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Stocked: Tennessee Laurel (Rainbow Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-76a3ce4911252bc8@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:Stocked: Tennessee Laurel (Rainbow Trout)
+LOCATION:Tennessee Laurel\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ tennessee-laurel-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/tennessee-laurel-
+ washington/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

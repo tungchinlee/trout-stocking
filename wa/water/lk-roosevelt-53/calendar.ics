@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK ROOSEVELT (53) (\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-adc230865b211ab3@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Stocked: LK ROOSEVELT (53) (Kokanee\, 200 fish)
+LOCATION:LK ROOSEVELT (53)\, \, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-roosevelt-53/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-roosevelt-53/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

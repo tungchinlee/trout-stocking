@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stock Creek (Scott County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-d9994a05b20b489e@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Stocked: Stock Creek (Rainbow Trout)
+LOCATION:Stock Creek\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ stock-creek-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/stock-creek-scott
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-c79ee182280f0ea7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:Stocked: Stock Creek (Rainbow Trout)
+LOCATION:Stock Creek\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ stock-creek-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/stock-creek-scott
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-22bec2d1aa588b13@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Stocked: Stock Creek (Rainbow Trout)
+LOCATION:Stock Creek\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ stock-creek-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/stock-creek-scott
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e1d7afddd7fdfa55@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Stocked: Stock Creek (Rainbow Trout)
+LOCATION:Stock Creek\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ stock-creek-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/stock-creek-scott
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d8e6952be68b8eb9@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: Stock Creek (Rainbow Trout)
+LOCATION:Stock Creek\, Scott County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ stock-creek-scott/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/stock-creek-scott
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

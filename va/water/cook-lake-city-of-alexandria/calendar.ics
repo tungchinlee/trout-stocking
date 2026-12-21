@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cook Lake (City of Alexandria\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-2b9adc8857317689@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Stocked: Cook Lake (Rainbow Trout\, Brown Trout)
+LOCATION:Cook Lake\, City of Alexandria\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cook-lake-city-of-alexandria/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cook-lake-city-of
+ -alexandria/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-fe9578884701bf3d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Stocked: Cook Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Cook Lake\, City of Alexandria\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cook-lake-city-of-alexandria/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cook-lake-city-of
+ -alexandria/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-2e1a4d1c4bfc8c39@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Stocked: Cook Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Cook Lake\, City of Alexandria\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cook-lake-city-of-alexandria/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cook-lake-city-of
+ -alexandria/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-0ddb683942588842@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:Stocked: Cook Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Cook Lake\, City of Alexandria\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cook-lake-city-of-alexandria/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cook-lake-city-of
+ -alexandria/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-71639e7a108dbabd@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY:Stocked: Cook Lake (Rainbow Trout\, Brown Trout\, Tiger Trout)
+LOCATION:Cook Lake\, City of Alexandria\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ cook-lake-city-of-alexandria/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/cook-lake-city-of
+ -alexandria/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

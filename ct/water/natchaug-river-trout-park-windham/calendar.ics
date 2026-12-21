@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Natchaug River Trout Park (Windham\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-ed02e72bc1eabb16@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Stocked: Natchaug River Trout Park (Trout (species not listed))
+LOCATION:Natchaug River Trout Park\, Windham\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/natchaug-river-trout-park-windham/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/natchaug-river-tr
+ out-park-windham/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GRANDY LK (SKAG) (Skagit\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-124145033a6ebbe4@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Stocked: GRANDY LK (SKAG) (Rainbow Trout\, 1\,300 fish)
+LOCATION:GRANDY LK (SKAG)\, Skagit\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/grandy-lk-skag-skagit/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/grandy-lk-skag-sk
+ agit/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-2ada77fe9c159899@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Stocked: GRANDY LK (SKAG) (Rainbow Trout\, 1\,700 fish)
+LOCATION:GRANDY LK (SKAG)\, Skagit\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/grandy-lk-skag-skagit/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/grandy-lk-skag-sk
+ agit/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-d4e7cec864184d96@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Stocked: GRANDY LK (SKAG) (Rainbow Trout\, 1\,700 fish)
+LOCATION:GRANDY LK (SKAG)\, Skagit\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/grandy-lk-skag-skagit/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/grandy-lk-skag-sk
+ agit/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

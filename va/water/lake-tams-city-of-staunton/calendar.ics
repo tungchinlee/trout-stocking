@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lake Tams (City of Staunton\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-fab34f627e462b50@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Stocked: Lake Tams (Rainbow Trout)
+LOCATION:Lake Tams\, City of Staunton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ lake-tams-city-of-staunton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/lake-tams-city-of
+ -staunton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-e77c8203284c96e3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:Stocked: Lake Tams (Brook Trout)
+LOCATION:Lake Tams\, City of Staunton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ lake-tams-city-of-staunton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/lake-tams-city-of
+ -staunton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f56f1af5dda323cf@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Stocked: Lake Tams (Rainbow Trout)
+LOCATION:Lake Tams\, City of Staunton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ lake-tams-city-of-staunton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/lake-tams-city-of
+ -staunton/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

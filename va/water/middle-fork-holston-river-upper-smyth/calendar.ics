@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Middle Fork Holston River (Upper) (Smyth County\, VA) trout st
+ ocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-091ebe8ed0640937@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Stocked: Middle Fork Holston River (Upper) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Upper)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-upper-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-upper-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1d4aa0802a557be2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:Stocked: Middle Fork Holston River (Upper) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Upper)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-upper-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-upper-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-28a50bf9b14a89a5@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Stocked: Middle Fork Holston River (Upper) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Upper)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-upper-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-upper-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-41b6f296986d07fa@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Stocked: Middle Fork Holston River (Upper) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Upper)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-upper-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-upper-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-6a68985c1f763b70@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251229
+DTEND;VALUE=DATE:20251230
+SUMMARY:Stocked: Middle Fork Holston River (Upper) (Rainbow Trout)
+LOCATION:Middle Fork Holston River (Upper)\, Smyth County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ middle-fork-holston-river-upper-smyth/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/middle-fork-holst
+ on-river-upper-smyth/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

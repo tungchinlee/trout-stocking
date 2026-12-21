@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lake Wintergreen (New Haven\, CT) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CT-8b4343fd632ad773@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Stocked: Lake Wintergreen (Trout (species not listed))
+LOCATION:Lake Wintergreen\, New Haven\, Connecticut
+DESCRIPTION:Reported by Connecticut Department of Energy and Environmental 
+ Protection (DEEP). Verify before you go. https://tungchinlee.github.io/tro
+ ut-stocking/ct/water/lake-wintergreen-new-haven/
+URL:https://tungchinlee.github.io/trout-stocking/ct/water/lake-wintergreen-
+ new-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

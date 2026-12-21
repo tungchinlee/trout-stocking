@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Franklin County Park Pond (Franklin County\, VA) trout stockin
+ g
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-482e418f666697ac@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Franklin County Park Pond (Rainbow Trout)
+LOCATION:Franklin County Park Pond\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ franklin-county-park-pond-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/franklin-county-p
+ ark-pond-franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-286f8e8bf1a2ec12@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Stocked: Franklin County Park Pond (Rainbow Trout)
+LOCATION:Franklin County Park Pond\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ franklin-county-park-pond-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/franklin-county-p
+ ark-pond-franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-446321db8af6c111@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Stocked: Franklin County Park Pond (Rainbow Trout)
+LOCATION:Franklin County Park Pond\, Franklin County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ franklin-county-park-pond-franklin/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/franklin-county-p
+ ark-pond-franklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

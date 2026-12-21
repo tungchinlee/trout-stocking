@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norton Reservoir (Upper) (City of Norton\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-a1ff01e9e0c4a7ef@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Stocked: Norton Reservoir (Upper) (Rainbow Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a296095769b707d3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:Stocked: Norton Reservoir (Upper) (Rainbow Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ec5280edc5242d6c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Stocked: Norton Reservoir (Upper) (Rainbow Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4c70c7a9a89ff8a2@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Stocked: Norton Reservoir (Upper) (Brook Trout\, Tiger Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-ce340b81cc948ecc@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:Stocked: Norton Reservoir (Upper) (Rainbow Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-b4272f66798ab924@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:Stocked: Norton Reservoir (Upper) (Rainbow Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-14ab8a6e4f863f30@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:Stocked: Norton Reservoir (Upper) (Rainbow Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a0dbc74896f61542@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:Stocked: Norton Reservoir (Upper) (Rainbow Trout)
+LOCATION:Norton Reservoir (Upper)\, City of Norton\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ norton-reservoir-upper-city-of-norton/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/norton-reservoir-
+ upper-city-of-norton/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

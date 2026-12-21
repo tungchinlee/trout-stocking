@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beartree Lake (Washington County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-2c4e5f92aa143b84@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Stocked: Beartree Lake (Rainbow Trout\, Tiger Trout)
+LOCATION:Beartree Lake\, Washington County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ beartree-lake-washington/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/beartree-lake-was
+ hington/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

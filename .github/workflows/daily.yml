@@ -1,0 +1,70 @@
+# Runs inside the deploy repo (the contents of dist/). The source lives in _src/.
+# 1. fetch -> build -> validate -> health report (scripts/daily.py)
+# 2. commit the refreshed site + data back to main (keeps history across runs)
+# 3. deploy with actions/deploy-pages, because pushes made with GITHUB_TOKEN do not
+#    trigger a branch-based Pages build. Requires Pages "Source: GitHub Actions"
+#    (build_type=workflow), see README.
+name: daily-update
+
+on:
+  schedule:
+    - cron: "17 11 * * *"   # once a day, 11:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch, build, validate
+        id: daily
+        run: |
+          set +e
+          python _src/scripts/daily.py --out .
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 2 = validation failed: do not publish a broken site
+          if [ "$code" = "2" ]; then exit 1; fi
+          exit 0
+
+      - name: Commit refreshed data and pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Daily data update $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Flag failed or stale sources
+        if: steps.daily.outputs.code == '1'
+        run: |
+          echo "::error::One or more states failed to fetch or are stale. See health.json and the log above."
+          exit 1

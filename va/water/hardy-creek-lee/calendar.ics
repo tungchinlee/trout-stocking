@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hardy Creek (Lee County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-8b2d63f215a6a0eb@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Stocked: Hardy Creek (Rainbow Trout)
+LOCATION:Hardy Creek\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hardy-creek-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hardy-creek-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4f19feadc3045c2c@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Stocked: Hardy Creek (Brook Trout)
+LOCATION:Hardy Creek\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hardy-creek-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hardy-creek-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-9635935a13663873@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Stocked: Hardy Creek (Rainbow Trout)
+LOCATION:Hardy Creek\, Lee County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ hardy-creek-lee/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/hardy-creek-lee/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LK ELLEN (FERR) (Ferry\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-ffcc2099db6f45af@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Stocked: LK ELLEN (FERR) (Rainbow Trout\, 10\,000 fish)
+LOCATION:LK ELLEN (FERR)\, Ferry\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-ellen-ferr-ferry/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-ellen-ferr-fer
+ ry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-51fe19ab646a746a@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:Stocked: LK ELLEN (FERR) (Rainbow Trout\, 1\,000 fish)
+LOCATION:LK ELLEN (FERR)\, Ferry\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-ellen-ferr-ferry/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-ellen-ferr-fer
+ ry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-2e94ad2ba42cb65b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Stocked: LK ELLEN (FERR) (Rainbow Trout\, 2\,088 fish)
+LOCATION:LK ELLEN (FERR)\, Ferry\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lk-ellen-ferr-ferry/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lk-ellen-ferr-fer
+ ry/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

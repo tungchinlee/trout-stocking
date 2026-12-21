@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BUCK LK (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-d209497ee8649178@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Stocked: BUCK LK (OKAN) (Cutthroat Trout\, 1\,000 fish)
+LOCATION:BUCK LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/buck-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/buck-lk-okan-okan
+ ogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

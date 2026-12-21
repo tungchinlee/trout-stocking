@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smith River (Lower) (Henry County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-958a1bfdacf25430@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-d451dae2c5f44e28@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-84358c439041968f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-63513ef4612f54c1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-4b3bbd5799535d63@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f5c015d4fab415e6@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-db8fcdd9c0819938@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a95a178ff067f3ae@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-748059e3b562d2ad@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY:Stocked: Smith River (Lower) (Rainbow Trout\, Tiger Trout)
+LOCATION:Smith River (Lower)\, Henry County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ smith-river-lower-henry/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/smith-river-lower
+ -henry/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

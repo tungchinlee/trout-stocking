@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clifton Forge Reservoir (Alleghany County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-b094ae38d24789e1@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Stocked: Clifton Forge Reservoir (Rainbow Trout\, Brown Trout\, Tig
+ er Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-a12e0a41d7b4cf26@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Stocked: Clifton Forge Reservoir (Rainbow Trout\, Brook Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-1cb506a913ef1473@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:Stocked: Clifton Forge Reservoir (Brook Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-071a1da918ab6b5d@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Stocked: Clifton Forge Reservoir (Brook Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-839c4b666cb274e7@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Stocked: Clifton Forge Reservoir (Brook Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-279f8e3f1977116f@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:Stocked: Clifton Forge Reservoir (Rainbow Trout\, Brown Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-74453204d23c0fe3@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:Stocked: Clifton Forge Reservoir (Brook Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-15e710b8dd287b63@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:Stocked: Clifton Forge Reservoir (Rainbow Trout)
+LOCATION:Clifton Forge Reservoir\, Alleghany County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ clifton-forge-reservoir-alleghany/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/clifton-forge-res
+ ervoir-alleghany/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

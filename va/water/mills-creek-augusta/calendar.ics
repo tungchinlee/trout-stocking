@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mills Creek (Augusta County\, VA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:VA-d4696d30b9d5e496@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Stocked: Mills Creek (Brook Trout)
+LOCATION:Mills Creek\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mills-creek-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mills-creek-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-f17b74c10667ec13@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Stocked: Mills Creek (Brook Trout)
+LOCATION:Mills Creek\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mills-creek-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mills-creek-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:VA-6da8d94ea7dde880@trout-stocking
+DTSTAMP:20261221T064156Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Stocked: Mills Creek (Brook Trout)
+LOCATION:Mills Creek\, Augusta County\, Virginia
+DESCRIPTION:Reported by Virginia Department of Wildlife Resources (DWR). Ve
+ rify before you go. https://tungchinlee.github.io/trout-stocking/va/water/
+ mills-creek-augusta/
+URL:https://tungchinlee.github.io/trout-stocking/va/water/mills-creek-augus
+ ta/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

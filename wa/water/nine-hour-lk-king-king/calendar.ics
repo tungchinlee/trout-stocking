@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NINE HOUR LK (KING) (King\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-8d21253ba5099f8b@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Stocked: NINE HOUR LK (KING) (Rainbow Trout\, 280 fish)
+LOCATION:NINE HOUR LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/nine-hour-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/nine-hour-lk-king
+ -king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-7f620f4b9139320f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Stocked: NINE HOUR LK (KING) (Rainbow Trout\, 280 fish)
+LOCATION:NINE HOUR LK (KING)\, King\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/nine-hour-lk-king-king/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/nine-hour-lk-king
+ -king/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

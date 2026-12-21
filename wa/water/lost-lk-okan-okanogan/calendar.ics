@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LOST LK (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-28f8b31ceb2d84fa@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Stocked: LOST LK (OKAN) (Eastern Brook Trout\, 6\,926 fish)
+LOCATION:LOST LK (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/lost-lk-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/lost-lk-okan-okan
+ ogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

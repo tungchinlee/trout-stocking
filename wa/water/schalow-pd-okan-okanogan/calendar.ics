@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCHALOW PD (OKAN) (Okanogan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-c2e0742afc28b347@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Stocked: SCHALOW PD (OKAN) (Rainbow Trout\, 500 fish)
+LOCATION:SCHALOW PD (OKAN)\, Okanogan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/schalow-pd-okan-okanogan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/schalow-pd-okan-o
+ kanogan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

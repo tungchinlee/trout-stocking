@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FISH CR 47.XXX (Chelan\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-c6f38790f5f4b9f2@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:Stocked: FISH CR 47.XXX (Cutthroat Trout\, 6\,000 fish)
+LOCATION:FISH CR 47.XXX\, Chelan\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/fish-cr-47-xxx-chelan/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/fish-cr-47-xxx-ch
+ elan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LONG LK (FERR) (Ferry\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-71d30adf1a8d9c5e@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Stocked: LONG LK (FERR) (Cutthroat Trout\, 14\,070 fish)
+LOCATION:LONG LK (FERR)\, Ferry\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/long-lk-ferr-ferry/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/long-lk-ferr-ferr
+ y/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

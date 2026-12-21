@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CLEAR LK (SKAG) T34 (Skagit\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-29af5c07287f8bb0@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Stocked: CLEAR LK (SKAG) T34 (Cutthroat Trout\, 10\,350 fish)
+LOCATION:CLEAR LK (SKAG) T34\, Skagit\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-skag-t34-skagit/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-skag-t34
+ -skagit/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-6b6aeb4fddaf70b2@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Stocked: CLEAR LK (SKAG) T34 (Rainbow Trout\, 2\,160 fish)
+LOCATION:CLEAR LK (SKAG) T34\, Skagit\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-skag-t34-skagit/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-skag-t34
+ -skagit/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-b1c1e2c4af8c44be@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:Stocked: CLEAR LK (SKAG) T34 (Rainbow Trout\, 2\,400 fish)
+LOCATION:CLEAR LK (SKAG) T34\, Skagit\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/clear-lk-skag-t34-skagit/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/clear-lk-skag-t34
+ -skagit/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

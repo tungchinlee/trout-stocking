@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trout-stocking//static site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TANWAX LK (PIER) (Pierce\, WA) trout stocking
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WA-39694896aa7300fb@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Stocked: TANWAX LK (PIER) (Rainbow Trout\, 900 fish)
+LOCATION:TANWAX LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/tanwax-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/tanwax-lk-pier-pi
+ erce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-60050ff77675c67f@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:Stocked: TANWAX LK (PIER) (Rainbow Trout\, 2\,773 fish)
+LOCATION:TANWAX LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/tanwax-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/tanwax-lk-pier-pi
+ erce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-a602da495f35ee20@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Stocked: TANWAX LK (PIER) (Rainbow Trout\, 50 fish)
+LOCATION:TANWAX LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/tanwax-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/tanwax-lk-pier-pi
+ erce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-6f336ae2b835111e@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Stocked: TANWAX LK (PIER) (Rainbow Trout\, 2\,000 fish)
+LOCATION:TANWAX LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/tanwax-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/tanwax-lk-pier-pi
+ erce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-1ccf3ce872e9cfac@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Stocked: TANWAX LK (PIER) (Rainbow Trout\, 4\,000 fish)
+LOCATION:TANWAX LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/tanwax-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/tanwax-lk-pier-pi
+ erce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-53bf6e828f8737ff@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251124
+DTEND;VALUE=DATE:20251125
+SUMMARY:Stocked: TANWAX LK (PIER) (Rainbow Trout\, 1\,004 fish)
+LOCATION:TANWAX LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/tanwax-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/tanwax-lk-pier-pi
+ erce/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:WA-3e8b75b37e8098c1@trout-stocking
+DTSTAMP:20261221T064817Z
+DTSTART;VALUE=DATE:20251124
+DTEND;VALUE=DATE:20251125
+SUMMARY:Stocked: TANWAX LK (PIER) (Rainbow Trout\, 625 fish)
+LOCATION:TANWAX LK (PIER)\, Pierce\, Washington
+DESCRIPTION:Reported by Washington Department of Fish and Wildlife (WDFW). 
+ Verify before you go. https://tungchinlee.github.io/trout-stocking/wa/wate
+ r/tanwax-lk-pier-pierce/
+URL:https://tungchinlee.github.io/trout-stocking/wa/water/tanwax-lk-pier-pi
+ erce/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

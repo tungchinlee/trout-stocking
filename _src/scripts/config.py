@@ -20,7 +20,7 @@ SITE_NAME = "Trout Stocking Schedules"
 FOOTER_LINK = "https://tungchinlee.github.io/coloring-pages/"
 
 # Sponsor slot (see scripts/sponsors.py). The Buy button on /advertise/ shows only when this is set.
-GUMROAD_SPONSOR_URL = ""
+GUMROAD_SPONSOR_URL = "https://tungli.gumroad.com/l/trout-map-sponsor"
 SPONSOR_PRICE = "US$15"
 SPONSOR_DAYS = 30
 

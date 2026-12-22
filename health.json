@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:48:18+00:00",
+ "generated": "2026-12-22T06:33:15+00:00",
  "states": {
   "VA": {
    "status": "ok",
@@ -7,10 +7,10 @@
    "warnings": [],
    "entries": 1173,
    "waters": 209,
-   "this_week": 7,
+   "this_week": 5,
    "newest_stocking": "2026-12-21",
-   "last_success": "2026-12-21T20:14:25+00:00",
-   "last_attempt": "2026-12-21T20:14:25+00:00"
+   "last_success": "2026-12-22T06:33:07+00:00",
+   "last_attempt": "2026-12-22T06:33:07+00:00"
   },
   "WA": {
    "status": "ok",
@@ -20,8 +20,8 @@
    "waters": 711,
    "this_week": 8,
    "newest_stocking": "2026-12-17",
-   "last_success": "2026-12-21T20:14:25+00:00",
-   "last_attempt": "2026-12-21T20:14:25+00:00"
+   "last_success": "2026-12-22T06:33:07+00:00",
+   "last_attempt": "2026-12-22T06:33:07+00:00"
   },
   "CT": {
    "status": "ok",
@@ -29,10 +29,10 @@
    "warnings": [],
    "entries": 281,
    "waters": 255,
-   "this_week": 10,
+   "this_week": 7,
    "newest_stocking": "2026-12-17",
-   "last_success": "2026-12-21T20:14:25+00:00",
-   "last_attempt": "2026-12-21T20:14:25+00:00"
+   "last_success": "2026-12-22T06:33:07+00:00",
+   "last_attempt": "2026-12-22T06:33:07+00:00"
   }
  }
 }

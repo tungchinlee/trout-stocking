@@ -11,6 +11,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
 
 import build  # noqa: E402
+import daily  # noqa: E402
+import sponsors as SP  # noqa: E402
 import fetch  # noqa: E402
 import geo  # noqa: E402
 import icons  # noqa: E402
@@ -302,6 +304,47 @@ class SiteTests(unittest.TestCase):
         csp = (self.out / "index.html").read_text()
         self.assertIn("img-src 'self' data: https://tile.openstreetmap.org", csp)
 
+    def test_unsold_sponsor_slot_and_advertise_page(self):
+        home = (self.out / "index.html").read_text()
+        self.assertEqual(home.count('class="sponsor sponsor--open"'), 1)
+        self.assertIn("Your brand here", home)
+        self.assertIn("/advertise/", (self.out / "va" / "index.html").read_text())
+        adv = (self.out / "advertise" / "index.html").read_text()
+        self.assertIn("New site, traffic numbers coming soon", adv)
+        self.assertIn(build.config.SPONSOR_PRICE, adv)
+        self.assertEqual('class="btn" href="https://' in adv, bool(build.config.GUMROAD_SPONSOR_URL))
+        self.assertNotRegex(adv, r"\d[\d,]* (page ?views|visitors|monthly readers)")
+
+    def test_live_sponsor_is_built_and_validated(self):
+        data = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, data)
+        for f in self.data.glob("*.json"):
+            shutil.copy(f, data / f.name)
+        shutil.copytree(self.data / "geo", data / "geo")
+        sp = dict(SponsorTests.SAMPLE[1], end="2027-01-10")
+        (data / "sponsors.json").write_text(json.dumps([sp]))
+        out = data.parent / (data.name + "-site")
+        self.addCleanup(shutil.rmtree, out, True)
+        orig = SP.LOGO_DIR
+        logo_dir = data / "logos"
+        logo_dir.mkdir()
+        (logo_dir / "x.png").write_bytes(icons.png_bytes(32))
+        SP.LOGO_DIR = logo_dir
+        self.addCleanup(setattr, SP, "LOGO_DIR", orig)
+        build.build(out, data_dir=data, now=NOW, ship_src=False)
+        build._SPONSOR = None
+        home = (out / "index.html").read_text()
+        self.assertIn('rel="sponsored noopener"', home)
+        self.assertNotIn("Your brand here", home)
+        (out / "assets" / "sponsors").mkdir(exist_ok=True)
+        (out / "assets" / "sponsors" / "x.png").write_bytes(icons.png_bytes(32))
+        errors, _ = validate.validate(out, data)
+        self.assertEqual([e for e in errors if "sponsor" in e.lower()], [])
+        bad = out / "about" / "index.html"
+        bad.write_text(bad.read_text().replace("</main>", '<a class="sponsor__link" href="https://x.test">x</a></main>'))
+        errors, _ = validate.validate(out, data)
+        self.assertTrue(any("rel=" in e for e in errors))
+
     def test_validate_catches_map_violations(self):
         out = self.fresh_copy()
         js = out / "assets" / "app.js"
@@ -320,6 +363,47 @@ class SiteTests(unittest.TestCase):
         self.assertIn("inline", joined)
         self.assertIn("style", joined)
         self.assertIn("is outside WA", joined)
+
+
+class SponsorTests(unittest.TestCase):
+    SAMPLE = [
+        {"name": "Old Shop", "url": "https://old.test", "logo": "x.png", "line": "Gone", "start": "2026-11-01", "end": "2026-12-01"},
+        {"name": "Fly Co", "url": "https://fly.test/?a=1&b=2", "logo": "x.png", "line": "Hand-tied trout flies",
+         "start": "2026-12-01", "end": "2026-12-23"},
+        {"name": "Later", "url": "https://later.test", "logo": "x.png", "line": "Soon", "start": "2027-01-01", "end": "2027-01-30"},
+    ]
+    TODAY = dt.date(2026, 12, 21)
+
+    def test_active_prune_ending_soon(self):
+        self.assertEqual(SP.active(self.SAMPLE, self.TODAY)["name"], "Fly Co")
+        self.assertIsNone(SP.active(self.SAMPLE, dt.date(2026, 12, 25)))
+        kept, removed = SP.prune(self.SAMPLE, self.TODAY)
+        self.assertEqual([s["name"] for s in removed], ["Old Shop"])
+        self.assertEqual([s["name"] for s in SP.ending_soon(kept, self.TODAY)], ["Fly Co"])
+
+    def test_problems(self):
+        bad = [{"name": "A", "url": "http://a.test", "logo": "../a.png", "line": "x" * 61, "start": "2026-12-02", "end": "2026-12-01"}, {"name": "B"}]
+        probs = "\n".join(SP.problems(bad))
+        for want in ("https", "longer than", "logo", "end is before start", "missing"):
+            self.assertIn(want, probs)
+
+    def test_card_live_and_placeholder(self):
+        live = build.sponsor_card(self.SAMPLE[1])
+        self.assertIn(">Sponsored<", live)
+        self.assertIn('rel="sponsored noopener"', live)
+        self.assertIn('href="https://fly.test/?a=1&amp;b=2"', live)
+        self.assertIn("/assets/sponsors/x.png", live)
+        self.assertNotIn("style=", live)
+
+    def test_daily_removes_expired_and_warns(self):
+        d = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, d)
+        p = d / "sponsors.json"
+        p.write_text(json.dumps(self.SAMPLE))
+        out = "\n".join(daily.sponsor_report(self.TODAY, p))
+        self.assertIn("removed (ended 2026-12-01): Old Shop", out)
+        self.assertIn("WARN ends 2026-12-23", out)
+        self.assertEqual([s["name"] for s in json.loads(p.read_text())], ["Fly Co", "Later"])
 
 
 if __name__ == "__main__":

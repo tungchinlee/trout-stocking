@@ -94,6 +94,14 @@ Add an entry to `STATES` in `config.py`, a `fetch_<st>` + `parse_<st>` in `fetch
 the format looks different), a fixture in `tests/fixtures/`, and a parser test. Only add a state when its
 robots.txt allows the path, its terms don't forbid reuse, and it needs no login or bot challenge.
 
+## Sponsor slot
+
+One "Sponsored" card in the map panel (home + state maps); "Your brand here" with a link to `/advertise/` while unsold.
+Sponsors live in `data/sponsors.json` (format in `scripts/sponsors.py`), logos in `web/sponsors/` (served from our origin, so the
+CSP stays `img-src 'self'`). The build shows the entry whose start..end covers the build date; links are `rel="sponsored noopener"`
+(validate checks it). `config.py`: the Buy button on `/advertise/` shows only when `GUMROAD_SPONSOR_URL` is set.
+`daily.py` (and so the daily Action) drops expired sponsors and prints a WARN 3 days before one ends.
+
 ## Affiliate
 
 There is only a commented placeholder (`AFFILIATE PLACEHOLDER` in `build.py`). No affiliate accounts exist.

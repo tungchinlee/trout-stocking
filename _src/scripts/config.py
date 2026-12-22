@@ -19,6 +19,11 @@ USER_AGENT = (
 SITE_NAME = "Trout Stocking Schedules"
 FOOTER_LINK = "https://tungchinlee.github.io/coloring-pages/"
 
+# Sponsor slot (see scripts/sponsors.py). The Buy button on /advertise/ shows only when this is set.
+GUMROAD_SPONSOR_URL = ""
+SPONSOR_PRICE = "US$15"
+SPONSOR_DAYS = 30
+
 # Keep this much history in data/<state>.json (days).
 HISTORY_DAYS = 730
 # A state is "stale" if its last successful fetch is older than this (hours).

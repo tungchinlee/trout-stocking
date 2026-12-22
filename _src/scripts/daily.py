@@ -12,6 +12,7 @@ The site is always built from the last good data when one state fails.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import sys
 from pathlib import Path
@@ -20,7 +21,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
 import config  # noqa: E402
 import fetch  # noqa: E402
+import sponsors as SP  # noqa: E402
 import validate  # noqa: E402
+
+
+def sponsor_report(today: dt.date | None = None, path: Path = SP.PATH) -> list[str]:
+    """Remove expired sponsors from data/sponsors.json; warn when one ends within 3 days."""
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    kept, removed = SP.prune(SP.load(path), today)
+    if removed:
+        SP.save(kept, path)
+    lines = [f"removed (ended {s['end']}): {s['name']}" for s in removed]
+    lines += [f"WARN ends {s['end']} (within 3 days): {s['name']}, ask about renewal" for s in SP.ending_soon(kept, today)]
+    live = [s for s in kept if SP.is_active(s, today)]
+    lines.append(f"{len(live)} active, {len(kept) - len(live)} scheduled")
+    return lines
 
 
 def main(argv=None) -> int:
@@ -34,6 +49,9 @@ def main(argv=None) -> int:
     if not a.skip_fetch:
         for st, msg in fetch.run(list(config.STATES), a.days).items():
             print(f"[fetch] {st.upper()}: {msg}")
+
+    for line in sponsor_report():
+        print(f"[sponsors] {line}")
 
     res = build.build(out)
     print(f"[build] {res['pages']} pages -> {out}")

@@ -276,3 +276,12 @@ ul.az { columns: 2; padding-left: 18px; } @media (max-width: 640px) { ul.az { co
 .minimap { height: 300px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); margin: 12px 0 6px; background: var(--surface-2); }
 .minimap-cap { font-size: .84rem; color: var(--muted); margin: 0 0 14px; }
 .reach { stroke: var(--warm); }
+
+/* ---------- sponsor slot (map panel) + advertise page ---------- */
+.sponsor { margin: 8px 12px; padding: 8px 10px; border: 1px dashed var(--line); border-radius: var(--radius-s); background: var(--surface-2); font-size: .86rem; }
+.sponsor p { margin: 0; }
+.sponsor__label { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px !important; }
+.sponsor__link { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
+.sponsor__link img { width: 96px; height: 32px; object-fit: contain; flex: none; }
+.sponsor__link:hover strong { color: var(--river); text-decoration: underline; }
+.price { font-size: 1.2rem; }

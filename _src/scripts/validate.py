@@ -18,6 +18,7 @@ from urllib.parse import urlsplit, unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 import icons  # noqa: E402
+import sponsors as SP  # noqa: E402
 
 SKIP_DIRS = {"_src", ".git", ".github"}
 
@@ -34,6 +35,8 @@ class _Links(HTMLParser):
         self.style_attrs = 0
         self.csp = None
         self._js = False
+        self.sponsor_rels: list[str] = []
+        self.sponsor_slots = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -45,6 +48,11 @@ class _Links(HTMLParser):
                 self.ext_scripts.append(a["src"])
         if tag == "form":
             self.forms += 1
+        cls = (a.get("class") or "").split()
+        if tag == "a" and "sponsor__link" in cls:
+            self.sponsor_rels.append(a.get("rel") or "")
+        if tag == "section" and "sponsor" in cls:
+            self.sponsor_slots += 1
         if "style" in a:
             self.style_attrs += 1
         if tag == "meta" and (a.get("http-equiv") or "").lower() == "content-security-policy":
@@ -117,6 +125,10 @@ def check_html(out: Path, errors: list[str]) -> int:
             errors.append(f"{rel}: has inline JavaScript (blocked by the CSP)")
         if p.style_attrs:
             errors.append(f"{rel}: has style= attributes (blocked by the CSP)")
+        if any(r != "sponsored noopener" for r in p.sponsor_rels):
+            errors.append(f"{rel}: sponsor link without rel=\"sponsored noopener\"")
+        if 'id="map-app"' in page.read_text(encoding="utf-8") and p.sponsor_slots != 1:
+            errors.append(f"{rel}: map panel should have exactly one Sponsored slot")
         csp = p.csp or ""
         if "script-src 'self'" not in csp or "unsafe-inline" in csp:
             errors.append(f"{rel}: missing or weak Content-Security-Policy")
@@ -450,6 +462,12 @@ def validate(out: Path, data_dir: Path = config.DATA_DIR) -> tuple[list[str], di
             if not (out / k / f).exists():
                 errors.append(f"{cfg['code']}: {f} missing")
     stats["html_pages"] = check_html(out, errors)
+    errors += SP.problems(SP.load(data_dir / "sponsors.json"))
+    adv = out / "advertise" / "index.html"
+    if not adv.exists():
+        errors.append("advertise page missing")
+    elif ('class="btn" href="https://' in adv.read_text(encoding="utf-8")) != bool(config.GUMROAD_SPONSOR_URL.strip()):
+        errors.append("advertise: Buy button must show only when GUMROAD_SPONSOR_URL is set")
     feeds = list(site_files(out, "feed.xml"))
     cals = list(site_files(out, "calendar.ics"))
     stats["rss_files"] = len(feeds)

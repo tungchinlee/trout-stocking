@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 import geo  # noqa: E402
 import icons  # noqa: E402
+import sponsors as SP  # noqa: E402
 
 E = html.escape
 STATE_RECENT_DAYS = 120  # rows shown on the state page and in the state feeds
@@ -175,7 +176,7 @@ def page(title: str, description: str, path: str, body: str, jsonld: list | None
 <p>Stocking data comes from official state agencies and is republished here unchanged except for formatting.
 Map locations come from agency maps where published, otherwise from USGS place names (marked approximate).
 Not affiliated with any agency. Always confirm with the agency before a trip. No tracking, no cookies.</p>
-<p><a href="{url('/about/')}">About &amp; sources</a> &middot; <a href="{config.FOOTER_LINK}">Free printable coloring pages</a></p>
+<p><a href="{url('/about/')}">About &amp; sources</a> &middot; <a href="{url('/advertise/')}">Advertise</a> &middot; <a href="{config.FOOTER_LINK}">Free printable coloring pages</a></p>
 </footer>"""
     main_open = '<main id="main">' if full else '<main id="main" class="wrap">'
     return f"""<!doctype html>
@@ -368,12 +369,29 @@ def map_app(states: list, heading: str, full: bool, lock: str = "") -> str:
 <div class="row-opts"><label><input type="checkbox" id="onlyvis" checked> Only what&rsquo;s on the map</label></div>
 </div>
 <div id="detail" class="detail" hidden></div>
+{sponsor_card()}
 <ul class="list" id="list" aria-label="Stocked waters">{static_items(rows)}</ul>
 </div>
 <div class="panel__foot">Data: {", ".join(E(st.cfg["short"]) for st in states)}. Verify before you go; dashed markers are approximate.
-<a href="{url('/about/')}">Sources</a> &middot; <a href="{config.FOOTER_LINK}">Free coloring pages</a></div>
+<a href="{url('/about/')}">Sources</a> &middot; <a href="{url('/advertise/')}">Advertise</a> &middot; <a href="{config.FOOTER_LINK}">Free coloring pages</a></div>
 </aside>
 </div>"""
+
+
+_SPONSOR: dict | None = None  # set by build() from data/sponsors.json for the build date
+
+
+def sponsor_card(sp: dict | None = None) -> str:
+    """Small 'Sponsored' card in the map panel: the active sponsor, or 'Your brand here'."""
+    sp = sp if sp is not None else _SPONSOR
+    if sp:
+        return (f'<section class="sponsor" aria-label="Sponsored"><p class="sponsor__label">Sponsored</p>'
+                f'<a class="sponsor__link" href="{E(sp["url"])}" rel="sponsored noopener" target="_blank">'
+                f'<img src="{url("/assets/sponsors/" + sp["logo"])}" alt="{E(sp["name"])} logo" width="96" height="32" loading="lazy">'
+                f'<span><strong>{E(sp["name"])}</strong> {E(sp["line"])}</span></a></section>')
+    return ('<section class="sponsor sponsor--open" aria-label="Sponsored"><p class="sponsor__label">Sponsored</p>'
+            '<p><strong>Your brand here.</strong> Reach anglers checking where trout were just stocked. '
+            f'<a href="{url("/advertise/")}">Advertise</a></p></section>')
 
 
 def _decimate(part: list, max_pts: int = 250) -> list:
@@ -467,6 +485,9 @@ def copy_assets(out: Path) -> None:
     vend = config.ROOT / "vendor"
     if vend.exists():
         shutil.copytree(vend, out / "assets" / "vendor", dirs_exist_ok=True)
+    logos = web / "sponsors"
+    if logos.exists():
+        shutil.copytree(logos, out / "assets" / "sponsors", dirs_exist_ok=True, ignore=shutil.ignore_patterns(".*"))
 
 
 # --------------------------------------------------------------------------- pages
@@ -616,6 +637,50 @@ def build_about(states: list[State], out: Path) -> None:
     write(out / "about" / "index.html",
           page("About Trout Stocking Schedules: sources and method", "Where the stocking data comes from and how it is updated.",
                "/about/", body))
+
+
+def build_advertise(states: list[State], out: Path) -> None:
+    """/advertise/: audience, honest traffic status, what a sponsor gets, specs, price, Gumroad button."""
+    names = ", ".join(st.name for st in states)
+    waters = sum(len(st.waters) for st in states)
+    price, days = config.SPONSOR_PRICE, config.SPONSOR_DAYS
+    buy_url = (config.GUMROAD_SPONSOR_URL or "").strip()
+    buy = (f'<p><a class="btn" href="{E(buy_url)}" rel="noopener">Buy {days} days on Gumroad ({E(price)})</a></p>'
+           '<p class="muted">Checkout is handled by Gumroad. It asks for your brand name, link, one line of text and a logo URL.</p>'
+           ) if buy_url else '<p class="muted">The checkout link is coming soon.</p>'
+    now = (f"Current sponsor: {E(_SPONSOR['name'])} (until {E(_SPONSOR['end'])})." if _SPONSOR
+           else "The slot is open right now.")
+    body = (
+        "<h1>Advertise on Trout Stocking Schedules</h1>"
+        f"<p class=\"lede\">One sponsor at a time, for {days} days, in the panel next to the stocking map. {now}</p>"
+        "<h2>Who reads this site</h2>"
+        f"<p>Trout anglers in {E(names)} checking which waters were just stocked, usually right before a trip. "
+        f"The site tracks {waters:,} stocked waters from official state agency data, updated every day, with a map, "
+        "per-water history pages and calendar feeds. A good fit for fly shops, lure and tackle makers, guides, outfitters "
+        "and fishing apps.</p>"
+        "<h2>Traffic</h2>"
+        "<p><strong>New site, traffic numbers coming soon.</strong> We run no analytics or tracking today, so there are no "
+        "visitor numbers to publish yet, and we won't make any up. Once privacy-friendly stats are in place, monthly page views "
+        "will be posted here. Until then the price is set low.</p>"
+        "<h2>What you get</h2><ul>"
+        "<li>A &ldquo;Sponsored&rdquo; card in the map panel on the home page and on every state map.</li>"
+        f"<li>Exclusive: no other sponsor or ad network for those {days} days.</li>"
+        "<li>A direct link to your site, marked <code>rel=\"sponsored\"</code> as Google asks for paid links. Your logo is served "
+        "from this site, so readers aren't tracked.</li></ul>"
+        "<h2>Slot specs</h2><table><tbody>"
+        "<tr><th scope=\"row\">Logo</th><td>PNG, JPG or SVG, 192&times;64 px (shown at 96&times;32), transparent background preferred</td></tr>"
+        "<tr><th scope=\"row\">Name</th><td>Up to 30 characters</td></tr>"
+        f"<tr><th scope=\"row\">Line</th><td>Up to {SP.LINE_MAX} characters</td></tr>"
+        "<tr><th scope=\"row\">Link</th><td>One https URL (your own UTM tags are fine)</td></tr>"
+        f"<tr><th scope=\"row\">Run</th><td>{days} days, live within 2 business days of payment, removed automatically at the end</td></tr>"
+        "</tbody></table>"
+        f"<h2>Price</h2><p class=\"price\"><strong>{E(price)}</strong> for {days} days (launch price)</p>{buy}"
+        "<h2>What we don&rsquo;t accept</h2><p>Gambling, adult content, get-rich offers, crypto tokens, counterfeit gear, "
+        "and anything unrelated to fishing or the outdoors. Orders we can&rsquo;t run are refunded in full, and so is any order "
+        "that isn&rsquo;t live within 2 business days.</p>")
+    write(out / "advertise" / "index.html",
+          page("Advertise on Trout Stocking Schedules", f"Sponsor the trout stocking map: one exclusive slot for {days} days, {price}. "
+               "Audience: anglers checking recent stockings.", "/advertise/", body))
 
 
 # --------------------------------------------------------------------------- feeds
@@ -878,15 +943,18 @@ def build(out: Path = config.DEFAULT_OUT, data_dir: Path = config.DATA_DIR, now:
         p = data_dir / f"{k}.json"
         if p.exists():
             states.append(State(k, json.loads(p.read_text()), now, data_dir / "geo"))
+    global _SPONSOR
+    _SPONSOR = SP.active(SP.load(data_dir / "sponsors.json"), now.date())
     clear_out(out)
     year = now.year
     (out / "assets").mkdir(parents=True, exist_ok=True)
     copy_assets(out)
     write(out / ".nojekyll", "")
     write(out / ".gitignore", "__pycache__/\n*.pyc\n")
-    paths = ["/", "/about/"]
+    paths = ["/", "/about/", "/advertise/"]
     build_home(states, out, year, now)
     build_about(states, out)
+    build_advertise(states, out)
     for st in states:
         paths += build_state(st, out, year)
     write(out / "404.html", page("Page not found", "Page not found", "/404.html",

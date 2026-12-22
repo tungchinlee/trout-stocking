@@ -482,6 +482,7 @@ def copy_assets(out: Path) -> None:
     web = config.ROOT / "web"
     for f in ("app.css", "app.js"):
         shutil.copy2(web / f, out / "assets" / f)
+    shutil.copy2(web / "googlee57772db431dfd71.html", out / "googlee57772db431dfd71.html")  # Search Console ownership file
     vend = config.ROOT / "vendor"
     if vend.exists():
         shutil.copytree(vend, out / "assets" / "vendor", dirs_exist_ok=True)

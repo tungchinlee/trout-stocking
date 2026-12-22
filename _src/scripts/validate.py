@@ -112,6 +112,8 @@ def _has_null(v) -> bool:
 def check_html(out: Path, errors: list[str]) -> int:
     n = 0
     for page in site_files(out, "*.html"):
+        if re.fullmatch(r"google[0-9a-f]+\.html", page.name):
+            continue  # Search Console ownership file, not a page
         n += 1
         p = _Links()
         p.feed(page.read_text(encoding="utf-8"))

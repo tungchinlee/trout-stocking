@@ -1,5 +1,5 @@
-// trout-stocking service worker, build 20261222094852
-const SHELL_CACHE = "shell-20261222094852";
+// trout-stocking service worker, build 20261222095040
+const SHELL_CACHE = "shell-20261222095040";
 const PAGE_CACHE = "pages-v1";
 const SHELL = ["/trout-stocking/", "/trout-stocking/offline/", "/trout-stocking/assets/app.css", "/trout-stocking/assets/app.js", "/trout-stocking/manifest.webmanifest", "/trout-stocking/assets/icon-192.png", "/trout-stocking/assets/icon-512.png", "/trout-stocking/assets/vendor/leaflet/leaflet.js", "/trout-stocking/assets/vendor/leaflet/leaflet.css", "/trout-stocking/assets/vendor/markercluster/leaflet.markercluster.js", "/trout-stocking/assets/vendor/markercluster/MarkerCluster.css"];
 const OFFLINE = "/trout-stocking/offline/";
